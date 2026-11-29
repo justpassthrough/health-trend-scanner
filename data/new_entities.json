@@ -15,24 +15,6 @@
   "pharma_value": 4,
   "blog_position_y": 8073
  },
- "침향": {
-  "first_seen": "2026-09-18",
-  "seen_days": [
-   "2026-09-18",
-   "2026-09-21",
-   "2026-09-23",
-   "2026-09-26",
-   "2026-09-30"
-  ],
-  "last_seen": "2026-09-30",
-  "keyword": "침향환",
-  "search_volume": 64110,
-  "source": "shopping",
-  "shopping_rank": 334,
-  "shopping_move": null,
-  "pharma_value": 3,
-  "blog_position_y": 7463
- },
  "흑마늘": {
   "first_seen": "2026-09-18",
   "seen_days": [
@@ -84,22 +66,6 @@
   "shopping_move": null,
   "pharma_value": 1,
   "blog_position_y": 4681
- },
- "여성 탈모": {
-  "first_seen": "2026-09-18",
-  "seen_days": [
-   "2026-09-18",
-   "2026-09-23",
-   "2026-09-30"
-  ],
-  "last_seen": "2026-09-30",
-  "keyword": "여성 탈모약",
-  "search_volume": 7240,
-  "source": "news",
-  "shopping_rank": null,
-  "shopping_move": null,
-  "pharma_value": 5,
-  "blog_position_y": 3607
  },
  "마누카꿀": {
   "first_seen": "2026-09-18",
@@ -1044,16 +1010,17 @@
   "first_seen": "2026-09-28",
   "seen_days": [
    "2026-09-28",
-   "2026-10-23"
+   "2026-10-23",
+   "2026-11-30"
   ],
-  "last_seen": "2026-10-23",
-  "keyword": "비타민B 컴플렉스",
-  "search_volume": 6920,
+  "last_seen": "2026-11-30",
+  "keyword": "비타민b 컴플렉스",
+  "search_volume": 5110,
   "source": "shopping",
-  "shopping_rank": null,
+  "shopping_rank": 138,
   "shopping_move": null,
   "pharma_value": 4,
-  "blog_position_y": 7173
+  "blog_position_y": 8090
  },
  "인사돌": {
   "first_seen": "2026-09-29",
@@ -1168,20 +1135,6 @@
   "shopping_move": null,
   "pharma_value": 5,
   "blog_position_y": 4877
- },
- "츄어블 영양제": {
-  "first_seen": "2026-09-30",
-  "seen_days": [
-   "2026-09-30"
-  ],
-  "last_seen": "2026-09-30",
-  "keyword": "다이소 영양제",
-  "search_volume": 4180,
-  "source": "news",
-  "shopping_rank": null,
-  "shopping_move": null,
-  "pharma_value": 4,
-  "blog_position_y": 4674
  },
  "생식": {
   "first_seen": "2026-09-30",
@@ -4596,16 +4549,17 @@
    "2026-11-18",
    "2026-11-21",
    "2026-11-25",
-   "2026-11-27"
+   "2026-11-27",
+   "2026-11-30"
   ],
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-30",
   "keyword": "마테차",
-  "search_volume": 3640,
+  "search_volume": 3390,
   "source": "shopping",
   "shopping_rank": null,
   "shopping_move": null,
   "pharma_value": 3,
-  "blog_position_y": 7392
+  "blog_position_y": 7708
  },
  "마가목열매": {
   "first_seen": "2026-11-19",
@@ -5256,5 +5210,33 @@
   "shopping_move": "새 진입",
   "pharma_value": 2,
   "blog_position_y": 8026
+ },
+ "플라보노이드": {
+  "first_seen": "2026-11-30",
+  "seen_days": [
+   "2026-11-30"
+  ],
+  "last_seen": "2026-11-30",
+  "keyword": "플라보노이드",
+  "search_volume": 1880,
+  "source": "shopping",
+  "shopping_rank": null,
+  "shopping_move": null,
+  "pharma_value": 4,
+  "blog_position_y": null
+ },
+ "센트룸": {
+  "first_seen": "2026-11-30",
+  "seen_days": [
+   "2026-11-30"
+  ],
+  "last_seen": "2026-11-30",
+  "keyword": "센트룸",
+  "search_volume": 28590,
+  "source": "shopping",
+  "shopping_rank": 18,
+  "shopping_move": null,
+  "pharma_value": 3,
+  "blog_position_y": 10462
  }
 }

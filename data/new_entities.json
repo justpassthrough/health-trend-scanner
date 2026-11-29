@@ -694,16 +694,17 @@
   "seen_days": [
    "2026-09-23",
    "2026-11-03",
-   "2026-11-11"
+   "2026-11-11",
+   "2026-11-29"
   ],
-  "last_seen": "2026-11-11",
+  "last_seen": "2026-11-29",
   "keyword": "칼륨 많은 음식",
-  "search_volume": 16780,
+  "search_volume": 16080,
   "source": "shopping",
-  "shopping_rank": 259,
-  "shopping_move": "급상승",
+  "shopping_rank": null,
+  "shopping_move": null,
   "pharma_value": 5,
-  "blog_position_y": 4933
+  "blog_position_y": 3814
  },
  "베타글루칸": {
   "first_seen": "2026-09-24",
@@ -5213,5 +5214,47 @@
   "shopping_move": null,
   "pharma_value": 3,
   "blog_position_y": 8334
+ },
+ "판시딜": {
+  "first_seen": "2026-11-29",
+  "seen_days": [
+   "2026-11-29"
+  ],
+  "last_seen": "2026-11-29",
+  "keyword": "판시딜 가격",
+  "search_volume": 20430,
+  "source": "shopping",
+  "shopping_rank": 243,
+  "shopping_move": null,
+  "pharma_value": 4,
+  "blog_position_y": 5924
+ },
+ "대두 이소플라본": {
+  "first_seen": "2026-11-29",
+  "seen_days": [
+   "2026-11-29"
+  ],
+  "last_seen": "2026-11-29",
+  "keyword": "대두 이소플라본",
+  "search_volume": 320,
+  "source": "shopping",
+  "shopping_rank": null,
+  "shopping_move": null,
+  "pharma_value": 3,
+  "blog_position_y": 6321
+ },
+ "드림톨": {
+  "first_seen": "2026-11-29",
+  "seen_days": [
+   "2026-11-29"
+  ],
+  "last_seen": "2026-11-29",
+  "keyword": "수면 영양제",
+  "search_volume": 8950,
+  "source": "shopping",
+  "shopping_rank": 178,
+  "shopping_move": "새 진입",
+  "pharma_value": 2,
+  "blog_position_y": 8026
  }
 }

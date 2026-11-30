@@ -104,40 +104,6 @@
   "pharma_value": 5,
   "blog_position_y": 7370
  },
- "프로폴리스": {
-  "first_seen": "2026-09-18",
-  "seen_days": [
-   "2026-09-18",
-   "2026-09-21",
-   "2026-09-24",
-   "2026-09-27",
-   "2026-10-01"
-  ],
-  "last_seen": "2026-10-01",
-  "keyword": "프로폴리스",
-  "search_volume": 45910,
-  "source": "shopping",
-  "shopping_rank": 25,
-  "shopping_move": null,
-  "pharma_value": 3,
-  "blog_position_y": 9562
- },
- "설포라판": {
-  "first_seen": "2026-09-18",
-  "seen_days": [
-   "2026-09-18",
-   "2026-09-24",
-   "2026-10-01"
-  ],
-  "last_seen": "2026-10-01",
-  "keyword": "양배추즙 효능",
-  "search_volume": 8170,
-  "source": "news",
-  "shopping_rank": null,
-  "shopping_move": null,
-  "pharma_value": 5,
-  "blog_position_y": 9732
- },
  "도라지": {
   "first_seen": "2026-09-19",
   "seen_days": [
@@ -206,24 +172,6 @@
   "shopping_move": "급상승",
   "pharma_value": 3,
   "blog_position_y": 7461
- },
- "맥주효모": {
-  "first_seen": "2026-09-19",
-  "seen_days": [
-   "2026-09-19",
-   "2026-09-21",
-   "2026-09-25",
-   "2026-09-28",
-   "2026-10-01"
-  ],
-  "last_seen": "2026-10-01",
-  "keyword": "맥주효모",
-  "search_volume": 16750,
-  "source": "shopping",
-  "shopping_rank": 72,
-  "shopping_move": null,
-  "pharma_value": 3,
-  "blog_position_y": 8454
  },
  "녹용": {
   "first_seen": "2026-09-20",
@@ -943,21 +891,6 @@
   "pharma_value": 5,
   "blog_position_y": 1646
  },
- "캡슐레이션효소": {
-  "first_seen": "2026-09-28",
-  "seen_days": [
-   "2026-09-28",
-   "2026-10-01"
-  ],
-  "last_seen": "2026-10-01",
-  "keyword": "캡슐레이션 효소",
-  "search_volume": 91540,
-  "source": "shopping",
-  "shopping_rank": 9,
-  "shopping_move": null,
-  "pharma_value": 5,
-  "blog_position_y": 6223
- },
  "감마리놀렌산": {
   "first_seen": "2026-09-28",
   "seen_days": [
@@ -1044,16 +977,17 @@
    "2026-09-29",
    "2026-10-17",
    "2026-11-17",
-   "2026-11-19"
+   "2026-11-19",
+   "2026-12-01"
   ],
-  "last_seen": "2026-11-19",
+  "last_seen": "2026-12-01",
   "keyword": "퀘르포민정",
-  "search_volume": 15200,
+  "search_volume": 15550,
   "source": "shopping",
-  "shopping_rank": 33,
+  "shopping_rank": 78,
   "shopping_move": null,
   "pharma_value": 2,
-  "blog_position_y": 6169
+  "blog_position_y": 6141
  },
  "스피루리나": {
   "first_seen": "2026-09-29",
@@ -1287,20 +1221,6 @@
   "shopping_move": "급상승",
   "pharma_value": 4,
   "blog_position_y": 8030
- },
- "헛개나무": {
-  "first_seen": "2026-10-01",
-  "seen_days": [
-   "2026-10-01"
-  ],
-  "last_seen": "2026-10-01",
-  "keyword": "헛개나무 열매",
-  "search_volume": 3450,
-  "source": "shopping",
-  "shopping_rank": null,
-  "shopping_move": null,
-  "pharma_value": 4,
-  "blog_position_y": 7568
  },
  "프리바이오틱스": {
   "first_seen": "2026-10-01",
@@ -4466,16 +4386,17 @@
  "텐텐": {
   "first_seen": "2026-11-17",
   "seen_days": [
-   "2026-11-17"
+   "2026-11-17",
+   "2026-12-01"
   ],
-  "last_seen": "2026-11-17",
+  "last_seen": "2026-12-01",
   "keyword": "텐텐",
-  "search_volume": 49320,
+  "search_volume": 37280,
   "source": "shopping",
-  "shopping_rank": 118,
+  "shopping_rank": 67,
   "shopping_move": null,
   "pharma_value": 3,
-  "blog_position_y": 6644
+  "blog_position_y": 8126
  },
  "올리브잎추출물": {
   "first_seen": "2026-11-17",
@@ -5257,5 +5178,19 @@
   "shopping_move": "급상승",
   "pharma_value": 4,
   "blog_position_y": 8444
+ },
+ "오쏘몰이뮨": {
+  "first_seen": "2026-12-01",
+  "seen_days": [
+   "2026-12-01"
+  ],
+  "last_seen": "2026-12-01",
+  "keyword": "오쏘몰 이뮨",
+  "search_volume": 28470,
+  "source": "shopping",
+  "shopping_rank": 92,
+  "shopping_move": null,
+  "pharma_value": 4,
+  "blog_position_y": 8702
  }
 }

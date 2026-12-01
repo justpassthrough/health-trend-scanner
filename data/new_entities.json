@@ -162,16 +162,17 @@
   "first_seen": "2026-09-19",
   "seen_days": [
    "2026-09-19",
-   "2026-10-28"
+   "2026-10-28",
+   "2026-12-01"
   ],
-  "last_seen": "2026-10-28",
+  "last_seen": "2026-12-01",
   "keyword": "새싹보리",
-  "search_volume": 4000,
+  "search_volume": 7240,
   "source": "shopping",
-  "shopping_rank": 256,
+  "shopping_rank": 261,
   "shopping_move": "급상승",
   "pharma_value": 3,
-  "blog_position_y": 7461
+  "blog_position_y": 6246
  },
  "녹용": {
   "first_seen": "2026-09-20",
@@ -5192,5 +5193,33 @@
   "shopping_move": null,
   "pharma_value": 4,
   "blog_position_y": 8702
+ },
+ "호관원": {
+  "first_seen": "2026-12-01",
+  "seen_days": [
+   "2026-12-01"
+  ],
+  "last_seen": "2026-12-01",
+  "keyword": "호관원",
+  "search_volume": 19060,
+  "source": "shopping",
+  "shopping_rank": 129,
+  "shopping_move": "급상승",
+  "pharma_value": 3,
+  "blog_position_y": 7792
+ },
+ "구강붕해정": {
+  "first_seen": "2026-12-01",
+  "seen_days": [
+   "2026-12-01"
+  ],
+  "last_seen": "2026-12-01",
+  "keyword": "구강붕해정",
+  "search_volume": 1160,
+  "source": "news",
+  "shopping_rank": null,
+  "shopping_move": null,
+  "pharma_value": 5,
+  "blog_position_y": 4419
  }
 }

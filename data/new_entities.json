@@ -845,22 +845,6 @@
   "pharma_value": 2,
   "blog_position_y": 4433
  },
- "라이코펜": {
-  "first_seen": "2026-09-27",
-  "seen_days": [
-   "2026-09-27",
-   "2026-09-30",
-   "2026-10-03"
-  ],
-  "last_seen": "2026-10-03",
-  "keyword": "라이코펜",
-  "search_volume": 49330,
-  "source": "news",
-  "shopping_rank": 296,
-  "shopping_move": null,
-  "pharma_value": 5,
-  "blog_position_y": 5495
- },
  "상황버섯": {
   "first_seen": "2026-09-27",
   "seen_days": [
@@ -1342,34 +1326,6 @@
   "pharma_value": 4,
   "blog_position_y": null
  },
- "사워크라우트": {
-  "first_seen": "2026-10-03",
-  "seen_days": [
-   "2026-10-03"
-  ],
-  "last_seen": "2026-10-03",
-  "keyword": "양배추 절임",
-  "search_volume": 1810,
-  "source": "news",
-  "shopping_rank": null,
-  "shopping_move": null,
-  "pharma_value": 3,
-  "blog_position_y": 1395
- },
- "마이오카인": {
-  "first_seen": "2026-10-03",
-  "seen_days": [
-   "2026-10-03"
-  ],
-  "last_seen": "2026-10-03",
-  "keyword": "마이오카인",
-  "search_volume": 1670,
-  "source": "shopping",
-  "shopping_rank": 158,
-  "shopping_move": "새 진입",
-  "pharma_value": 4,
-  "blog_position_y": 3687
- },
  "아누카사과": {
   "first_seen": "2026-10-03",
   "seen_days": [
@@ -1385,20 +1341,6 @@
   "shopping_move": "급상승",
   "pharma_value": 4,
   "blog_position_y": 6072
- },
- "천연비타민C": {
-  "first_seen": "2026-10-03",
-  "seen_days": [
-   "2026-10-03"
-  ],
-  "last_seen": "2026-10-03",
-  "keyword": "천연비타민C",
-  "search_volume": 3650,
-  "source": "shopping",
-  "shopping_rank": null,
-  "shopping_move": null,
-  "pharma_value": 5,
-  "blog_position_y": 7793
  },
  "인삼": {
   "first_seen": "2026-10-04",
@@ -3459,16 +3401,17 @@
  "자색양파": {
   "first_seen": "2026-11-02",
   "seen_days": [
-   "2026-11-02"
+   "2026-11-02",
+   "2026-12-03"
   ],
-  "last_seen": "2026-11-02",
+  "last_seen": "2026-12-03",
   "keyword": "자색양파즙",
-  "search_volume": 2630,
+  "search_volume": 2030,
   "source": "shopping",
-  "shopping_rank": 159,
+  "shopping_rank": 144,
   "shopping_move": null,
   "pharma_value": 3,
-  "blog_position_y": 8399
+  "blog_position_y": 8450
  },
  "케일": {
   "first_seen": "2026-11-02",
@@ -3534,9 +3477,10 @@
    "2026-11-15",
    "2026-11-21",
    "2026-11-24",
-   "2026-11-27"
+   "2026-11-27",
+   "2026-12-03"
   ],
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-12-03",
   "keyword": "기생충 클렌즈",
   "search_volume": 20,
   "source": "news",
@@ -5255,5 +5199,33 @@
   "shopping_move": "급상승",
   "pharma_value": 1,
   "blog_position_y": 4552
+ },
+ "미인빛정": {
+  "first_seen": "2026-12-03",
+  "seen_days": [
+   "2026-12-03"
+  ],
+  "last_seen": "2026-12-03",
+  "keyword": "미인빛정",
+  "search_volume": 1310,
+  "source": "shopping",
+  "shopping_rank": 163,
+  "shopping_move": "최근 진입",
+  "pharma_value": 2,
+  "blog_position_y": 4144
+ },
+ "숙지황": {
+  "first_seen": "2026-12-03",
+  "seen_days": [
+   "2026-12-03"
+  ],
+  "last_seen": "2026-12-03",
+  "keyword": "숙지황 효능",
+  "search_volume": 2330,
+  "source": "news",
+  "shopping_rank": null,
+  "shopping_move": null,
+  "pharma_value": 3,
+  "blog_position_y": 3258
  }
 }

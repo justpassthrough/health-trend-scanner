@@ -1193,16 +1193,17 @@
   "first_seen": "2026-10-01",
   "seen_days": [
    "2026-10-01",
-   "2026-10-22"
+   "2026-10-22",
+   "2026-12-02"
   ],
-  "last_seen": "2026-10-22",
-  "keyword": "캡슐레이션 효소",
-  "search_volume": 135420,
+  "last_seen": "2026-12-02",
+  "keyword": "소화효소",
+  "search_volume": 8830,
   "source": "shopping",
-  "shopping_rank": 433,
-  "shopping_move": null,
-  "pharma_value": 5,
-  "blog_position_y": 6059
+  "shopping_rank": 165,
+  "shopping_move": "급상승",
+  "pharma_value": 4,
+  "blog_position_y": 1695
  },
  "난각막": {
   "first_seen": "2026-10-01",
@@ -3299,16 +3300,17 @@
    "2026-11-02",
    "2026-11-06",
    "2026-11-24",
-   "2026-11-28"
+   "2026-11-28",
+   "2026-12-02"
   ],
-  "last_seen": "2026-11-28",
+  "last_seen": "2026-12-02",
   "keyword": "호박즙",
-  "search_volume": 9650,
+  "search_volume": 10160,
   "source": "shopping",
-  "shopping_rank": 111,
+  "shopping_rank": 62,
   "shopping_move": null,
-  "pharma_value": 4,
-  "blog_position_y": 8311
+  "pharma_value": 3,
+  "blog_position_y": 8175
  },
  "레티놀": {
   "first_seen": "2026-10-30",
@@ -5197,5 +5199,61 @@
   "shopping_move": null,
   "pharma_value": 4,
   "blog_position_y": 8793
+ },
+ "저포드맵": {
+  "first_seen": "2026-12-02",
+  "seen_days": [
+   "2026-12-02"
+  ],
+  "last_seen": "2026-12-02",
+  "keyword": "저포드맵 식단",
+  "search_volume": 6120,
+  "source": "shopping",
+  "shopping_rank": null,
+  "shopping_move": null,
+  "pharma_value": 4,
+  "blog_position_y": 4066
+ },
+ "백수오": {
+  "first_seen": "2026-12-02",
+  "seen_days": [
+   "2026-12-02"
+  ],
+  "last_seen": "2026-12-02",
+  "keyword": "백수오 효능",
+  "search_volume": 1170,
+  "source": "shopping",
+  "shopping_rank": null,
+  "shopping_move": null,
+  "pharma_value": 4,
+  "blog_position_y": 5126
+ },
+ "칡즙": {
+  "first_seen": "2026-12-02",
+  "seen_days": [
+   "2026-12-02"
+  ],
+  "last_seen": "2026-12-02",
+  "keyword": "칡즙 효능",
+  "search_volume": 7300,
+  "source": "shopping",
+  "shopping_rank": 76,
+  "shopping_move": null,
+  "pharma_value": 3,
+  "blog_position_y": 7243
+ },
+ "빌모어": {
+  "first_seen": "2026-12-02",
+  "seen_days": [
+   "2026-12-02"
+  ],
+  "last_seen": "2026-12-02",
+  "keyword": "빌모어",
+  "search_volume": 5550,
+  "source": "shopping",
+  "shopping_rank": 22,
+  "shopping_move": "급상승",
+  "pharma_value": 1,
+  "blog_position_y": 4552
  }
 }

@@ -1,20 +1,4 @@
 {
- "매스틱검": {
-  "first_seen": "2026-09-17",
-  "seen_days": [
-   "2026-09-17",
-   "2026-09-19",
-   "2026-10-04"
-  ],
-  "last_seen": "2026-10-04",
-  "keyword": "매스틱",
-  "search_volume": 52840,
-  "source": "shopping",
-  "shopping_rank": 158,
-  "shopping_move": null,
-  "pharma_value": 4,
-  "blog_position_y": 8073
- },
  "흑마늘": {
   "first_seen": "2026-09-18",
   "seen_days": [
@@ -429,23 +413,6 @@
   "pharma_value": 4,
   "blog_position_y": 5623
  },
- "산후 영양제": {
-  "first_seen": "2026-09-21",
-  "seen_days": [
-   "2026-09-21",
-   "2026-09-24",
-   "2026-09-27",
-   "2026-10-04"
-  ],
-  "last_seen": "2026-10-04",
-  "keyword": "출산 후 영양제",
-  "search_volume": 3170,
-  "source": "news",
-  "shopping_rank": null,
-  "shopping_move": null,
-  "pharma_value": 4,
-  "blog_position_y": 3903
- },
  "아세로라": {
   "first_seen": "2026-09-22",
   "seen_days": [
@@ -743,21 +710,6 @@
   "pharma_value": 5,
   "blog_position_y": 3309
  },
- "고양이 요로": {
-  "first_seen": "2026-09-25",
-  "seen_days": [
-   "2026-09-25",
-   "2026-10-04"
-  ],
-  "last_seen": "2026-10-04",
-  "keyword": "고양이 방광염",
-  "search_volume": 1350,
-  "source": "news",
-  "shopping_rank": null,
-  "shopping_move": null,
-  "pharma_value": 3,
-  "blog_position_y": 11109
- },
  "헤어볼": {
   "first_seen": "2026-09-26",
   "seen_days": [
@@ -859,22 +811,6 @@
   "shopping_move": null,
   "pharma_value": 3,
   "blog_position_y": 7722
- },
- "은행잎추출물": {
-  "first_seen": "2026-09-27",
-  "seen_days": [
-   "2026-09-27",
-   "2026-09-29",
-   "2026-10-04"
-  ],
-  "last_seen": "2026-10-04",
-  "keyword": "은행잎추출물 효능",
-  "search_volume": 1860,
-  "source": "shopping",
-  "shopping_rank": null,
-  "shopping_move": null,
-  "pharma_value": 5,
-  "blog_position_y": 1646
  },
  "감마리놀렌산": {
   "first_seen": "2026-09-28",
@@ -1375,20 +1311,6 @@
   "shopping_move": null,
   "pharma_value": 2,
   "blog_position_y": 5829
- },
- "LF300": {
-  "first_seen": "2026-10-04",
-  "seen_days": [
-   "2026-10-04"
-  ],
-  "last_seen": "2026-10-04",
-  "keyword": "lf300 영양제",
-  "search_volume": 6150,
-  "source": "shopping",
-  "shopping_rank": 47,
-  "shopping_move": null,
-  "pharma_value": 1,
-  "blog_position_y": 6865
  },
  "낙산균": {
   "first_seen": "2026-10-04",
@@ -2631,16 +2553,17 @@
   "seen_days": [
    "2026-10-20",
    "2026-11-10",
-   "2026-11-23"
+   "2026-11-23",
+   "2026-12-04"
   ],
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-12-04",
   "keyword": "퀘르포민정",
-  "search_volume": 15420,
+  "search_volume": 15670,
   "source": "shopping",
-  "shopping_rank": 66,
+  "shopping_rank": 50,
   "shopping_move": null,
   "pharma_value": 2,
-  "blog_position_y": 6283
+  "blog_position_y": 6525
  },
  "근육이완제": {
   "first_seen": "2026-10-20",
@@ -5244,5 +5167,19 @@
   "shopping_move": "급상승",
   "pharma_value": 2,
   "blog_position_y": 6668
+ },
+ "렉틴": {
+  "first_seen": "2026-12-04",
+  "seen_days": [
+   "2026-12-04"
+  ],
+  "last_seen": "2026-12-04",
+  "keyword": "렉틴",
+  "search_volume": 450,
+  "source": "news",
+  "shopping_rank": null,
+  "shopping_move": null,
+  "pharma_value": 3,
+  "blog_position_y": 3560
  }
 }

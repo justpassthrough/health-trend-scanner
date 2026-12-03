@@ -978,16 +978,17 @@
   "first_seen": "2026-09-29",
   "seen_days": [
    "2026-09-29",
-   "2026-10-30"
+   "2026-10-30",
+   "2026-12-03"
   ],
-  "last_seen": "2026-10-30",
+  "last_seen": "2026-12-03",
   "keyword": "스피루리나",
-  "search_volume": 7540,
+  "search_volume": 5770,
   "source": "shopping",
-  "shopping_rank": 295,
+  "shopping_rank": 166,
   "shopping_move": "급상승",
-  "pharma_value": 3,
-  "blog_position_y": 7386
+  "pharma_value": 4,
+  "blog_position_y": 8410
  },
  "비타민K2": {
   "first_seen": "2026-09-29",
@@ -2300,16 +2301,17 @@
   "seen_days": [
    "2026-10-16",
    "2026-11-16",
-   "2026-11-30"
+   "2026-11-30",
+   "2026-12-03"
   ],
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-03",
   "keyword": "홍화씨 효능",
-  "search_volume": 7230,
+  "search_volume": 7540,
   "source": "shopping",
-  "shopping_rank": 139,
+  "shopping_rank": 198,
   "shopping_move": "급상승",
   "pharma_value": 4,
-  "blog_position_y": 3863
+  "blog_position_y": 3107
  },
  "블랙커민": {
   "first_seen": "2026-10-16",
@@ -3677,16 +3679,17 @@
    "2026-11-09",
    "2026-11-12",
    "2026-11-17",
-   "2026-11-30"
+   "2026-11-30",
+   "2026-12-03"
   ],
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-03",
   "keyword": "나드플러스",
-  "search_volume": 3810,
+  "search_volume": 4460,
   "source": "shopping",
-  "shopping_rank": 87,
+  "shopping_rank": null,
   "shopping_move": null,
   "pharma_value": 5,
-  "blog_position_y": 4820
+  "blog_position_y": 3807
  },
  "가물치": {
   "first_seen": "2026-11-07",
@@ -5227,5 +5230,19 @@
   "shopping_move": null,
   "pharma_value": 3,
   "blog_position_y": 3258
+ },
+ "리프틴정": {
+  "first_seen": "2026-12-03",
+  "seen_days": [
+   "2026-12-03"
+  ],
+  "last_seen": "2026-12-03",
+  "keyword": "리프틴정",
+  "search_volume": 5670,
+  "source": "shopping",
+  "shopping_rank": 277,
+  "shopping_move": "급상승",
+  "pharma_value": 2,
+  "blog_position_y": 6668
  }
 }

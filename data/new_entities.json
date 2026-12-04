@@ -4105,16 +4105,17 @@
  "밀배유": {
   "first_seen": "2026-11-15",
   "seen_days": [
-   "2026-11-15"
+   "2026-11-15",
+   "2026-12-04"
   ],
-  "last_seen": "2026-11-15",
-  "keyword": "옥타코사놀",
-  "search_volume": 2580,
+  "last_seen": "2026-12-04",
+  "keyword": "밀배유추출물",
+  "search_volume": 4650,
   "source": "shopping",
-  "shopping_rank": 203,
-  "shopping_move": "새 진입",
+  "shopping_rank": 110,
+  "shopping_move": null,
   "pharma_value": 3,
-  "blog_position_y": 8374
+  "blog_position_y": 7529
  },
  "송침유": {
   "first_seen": "2026-11-15",
@@ -5181,5 +5182,19 @@
   "shopping_move": null,
   "pharma_value": 3,
   "blog_position_y": 3560
+ },
+ "미라클베리": {
+  "first_seen": "2026-12-04",
+  "seen_days": [
+   "2026-12-04"
+  ],
+  "last_seen": "2026-12-04",
+  "keyword": "미라클베리",
+  "search_volume": 1540,
+  "source": "shopping",
+  "shopping_rank": 241,
+  "shopping_move": "새 진입",
+  "pharma_value": 2,
+  "blog_position_y": 5594
  }
 }

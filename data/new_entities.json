@@ -1002,16 +1002,17 @@
   "first_seen": "2026-09-30",
   "seen_days": [
    "2026-09-30",
-   "2026-11-15"
+   "2026-11-15",
+   "2026-12-05"
   ],
-  "last_seen": "2026-11-15",
+  "last_seen": "2026-12-05",
   "keyword": "뮤코다당단백",
-  "search_volume": 2890,
+  "search_volume": 2370,
   "source": "shopping",
   "shopping_rank": null,
   "shopping_move": null,
   "pharma_value": 4,
-  "blog_position_y": 8317
+  "blog_position_y": 6908
  },
  "크레노필": {
   "first_seen": "2026-10-01",
@@ -1101,16 +1102,17 @@
   "seen_days": [
    "2026-10-01",
    "2026-10-05",
-   "2026-11-18"
+   "2026-11-18",
+   "2026-12-05"
   ],
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-05",
   "keyword": "프리바이오틱스",
-  "search_volume": 7980,
+  "search_volume": 9420,
   "source": "shopping",
-  "shopping_rank": 134,
-  "shopping_move": "급상승",
+  "shopping_rank": 136,
+  "shopping_move": null,
   "pharma_value": 3,
-  "blog_position_y": 9029
+  "blog_position_y": 8147
  },
  "고양이 하부요로질환": {
   "first_seen": "2026-10-01",
@@ -5109,5 +5111,47 @@
   "shopping_move": "새 진입",
   "pharma_value": 2,
   "blog_position_y": 5594
+ },
+ "블러다인": {
+  "first_seen": "2026-12-05",
+  "seen_days": [
+   "2026-12-05"
+  ],
+  "last_seen": "2026-12-05",
+  "keyword": "블러다인",
+  "search_volume": 1290,
+  "source": "shopping",
+  "shopping_rank": 154,
+  "shopping_move": "최근 진입",
+  "pharma_value": 2,
+  "blog_position_y": 4474
+ },
+ "비오레놀": {
+  "first_seen": "2026-12-05",
+  "seen_days": [
+   "2026-12-05"
+  ],
+  "last_seen": "2026-12-05",
+  "keyword": "비오레놀",
+  "search_volume": 2140,
+  "source": "shopping",
+  "shopping_rank": 217,
+  "shopping_move": "새 진입",
+  "pharma_value": 2,
+  "blog_position_y": 3708
+ },
+ "회화나무열매추출물": {
+  "first_seen": "2026-12-05",
+  "seen_days": [
+   "2026-12-05"
+  ],
+  "last_seen": "2026-12-05",
+  "keyword": "갱년기 영양제 추천",
+  "search_volume": 630,
+  "source": "shopping",
+  "shopping_rank": null,
+  "shopping_move": null,
+  "pharma_value": 4,
+  "blog_position_y": 3317
  }
 }

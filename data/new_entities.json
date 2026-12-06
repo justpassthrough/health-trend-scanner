@@ -2329,16 +2329,17 @@
   "seen_days": [
    "2026-10-19",
    "2026-11-09",
-   "2026-11-12"
+   "2026-11-12",
+   "2026-12-06"
   ],
-  "last_seen": "2026-11-12",
+  "last_seen": "2026-12-06",
   "keyword": "초석잠",
-  "search_volume": 12120,
+  "search_volume": 16550,
   "source": "shopping",
-  "shopping_rank": 166,
-  "shopping_move": "급상승",
-  "pharma_value": 3,
-  "blog_position_y": 7677
+  "shopping_rank": 77,
+  "shopping_move": null,
+  "pharma_value": 2,
+  "blog_position_y": 7162
  },
  "코로솔산": {
   "first_seen": "2026-10-19",
@@ -3224,15 +3225,16 @@
    "2026-11-21",
    "2026-11-24",
    "2026-11-27",
-   "2026-12-03"
+   "2026-12-03",
+   "2026-12-06"
   ],
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-06",
   "keyword": "기생충 클렌즈",
   "search_volume": 20,
   "source": "news",
   "shopping_rank": null,
   "shopping_move": null,
-  "pharma_value": 4,
+  "pharma_value": 3,
   "blog_position_y": null
  },
  "레스큐민": {
@@ -5079,5 +5081,19 @@
   "shopping_move": null,
   "pharma_value": 4,
   "blog_position_y": 1028
+ },
+ "잇몸약": {
+  "first_seen": "2026-12-06",
+  "seen_days": [
+   "2026-12-06"
+  ],
+  "last_seen": "2026-12-06",
+  "keyword": "잇몸약",
+  "search_volume": 5530,
+  "source": "shopping",
+  "shopping_rank": 169,
+  "shopping_move": "급상승",
+  "pharma_value": 4,
+  "blog_position_y": 8871
  }
 }

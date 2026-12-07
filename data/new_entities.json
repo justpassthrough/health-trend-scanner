@@ -2725,16 +2725,17 @@
  "호로파": {
   "first_seen": "2026-10-26",
   "seen_days": [
-   "2026-10-26"
+   "2026-10-26",
+   "2026-12-07"
   ],
-  "last_seen": "2026-10-26",
-  "keyword": "호로파",
-  "search_volume": 1900,
+  "last_seen": "2026-12-07",
+  "keyword": "호로파 효능",
+  "search_volume": 1480,
   "source": "shopping",
   "shopping_rank": null,
   "shopping_move": null,
   "pharma_value": 4,
-  "blog_position_y": 8984
+  "blog_position_y": 5672
  },
  "비타민젤리": {
   "first_seen": "2026-10-26",
@@ -4980,5 +4981,33 @@
   "shopping_move": "최근 진입",
   "pharma_value": 1,
   "blog_position_y": 3082
+ },
+ "호박씨오일": {
+  "first_seen": "2026-12-07",
+  "seen_days": [
+   "2026-12-07"
+  ],
+  "last_seen": "2026-12-07",
+  "keyword": "호박씨오일",
+  "search_volume": 2670,
+  "source": "shopping",
+  "shopping_rank": 154,
+  "shopping_move": "급상승",
+  "pharma_value": 4,
+  "blog_position_y": 6483
+ },
+ "셀트락센": {
+  "first_seen": "2026-12-07",
+  "seen_days": [
+   "2026-12-07"
+  ],
+  "last_seen": "2026-12-07",
+  "keyword": "셀트락센",
+  "search_volume": 1600,
+  "source": "shopping",
+  "shopping_rank": 220,
+  "shopping_move": "최근 진입",
+  "pharma_value": 2,
+  "blog_position_y": 4976
  }
 }

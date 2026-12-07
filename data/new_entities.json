@@ -18,23 +18,6 @@
   "pharma_value": 4,
   "blog_position_y": 6945
  },
- "산삼배양근": {
-  "first_seen": "2026-09-18",
-  "seen_days": [
-   "2026-09-18",
-   "2026-09-24",
-   "2026-10-05",
-   "2026-10-08"
-  ],
-  "last_seen": "2026-10-08",
-  "keyword": "산삼배양근",
-  "search_volume": 9570,
-  "source": "shopping",
-  "shopping_rank": null,
-  "shopping_move": null,
-  "pharma_value": 4,
-  "blog_position_y": 5904
- },
  "쿠드로닌": {
   "first_seen": "2026-09-18",
   "seen_days": [
@@ -896,16 +879,17 @@
   "seen_days": [
    "2026-09-30",
    "2026-11-15",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-08"
   ],
-  "last_seen": "2026-12-05",
+  "last_seen": "2026-12-08",
   "keyword": "뮤코다당단백",
-  "search_volume": 2370,
+  "search_volume": 2260,
   "source": "shopping",
   "shopping_rank": null,
   "shopping_move": null,
   "pharma_value": 4,
-  "blog_position_y": 6908
+  "blog_position_y": 6988
  },
  "크레노필": {
   "first_seen": "2026-10-01",
@@ -1176,21 +1160,6 @@
   "pharma_value": 5,
   "blog_position_y": 1403
  },
- "지리델피아": {
-  "first_seen": "2026-10-04",
-  "seen_days": [
-   "2026-10-04",
-   "2026-10-08"
-  ],
-  "last_seen": "2026-10-08",
-  "keyword": "지리델피아",
-  "search_volume": 2460,
-  "source": "shopping",
-  "shopping_rank": 195,
-  "shopping_move": "최근 진입",
-  "pharma_value": 2,
-  "blog_position_y": 4155
- },
  "타마플렉스": {
   "first_seen": "2026-10-05",
   "seen_days": [
@@ -1392,48 +1361,6 @@
   "shopping_move": null,
   "pharma_value": 5,
   "blog_position_y": 8434
- },
- "당뇨식": {
-  "first_seen": "2026-10-08",
-  "seen_days": [
-   "2026-10-08"
-  ],
-  "last_seen": "2026-10-08",
-  "keyword": "당뇨 환자 음료",
-  "search_volume": 150,
-  "source": "shopping",
-  "shopping_rank": null,
-  "shopping_move": null,
-  "pharma_value": 4,
-  "blog_position_y": 1297
- },
- "강아지 기관지": {
-  "first_seen": "2026-10-08",
-  "seen_days": [
-   "2026-10-08"
-  ],
-  "last_seen": "2026-10-08",
-  "keyword": "강아지 기관지 영양제",
-  "search_volume": 4310,
-  "source": "news",
-  "shopping_rank": null,
-  "shopping_move": null,
-  "pharma_value": 3,
-  "blog_position_y": 7450
- },
- "효소 영양제": {
-  "first_seen": "2026-10-08",
-  "seen_days": [
-   "2026-10-08"
-  ],
-  "last_seen": "2026-10-08",
-  "keyword": "캡슐레이션 효소",
-  "search_volume": 99640,
-  "source": "shopping",
-  "shopping_rank": 14,
-  "shopping_move": null,
-  "pharma_value": 5,
-  "blog_position_y": 6424
  },
  "루버스오일": {
   "first_seen": "2026-10-08",
@@ -3266,16 +3193,17 @@
    "2026-11-25",
    "2026-11-28",
    "2026-12-02",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-08"
   ],
-  "last_seen": "2026-12-05",
-  "keyword": "단백질 하루 섭취량",
-  "search_volume": 470,
+  "last_seen": "2026-12-08",
+  "keyword": "단백질 보충제",
+  "search_volume": 26570,
   "source": "news",
   "shopping_rank": null,
   "shopping_move": null,
   "pharma_value": 3,
-  "blog_position_y": 1282
+  "blog_position_y": 9823
  },
  "엉겅퀴": {
   "first_seen": "2026-11-06",
@@ -5009,5 +4937,61 @@
   "shopping_move": "최근 진입",
   "pharma_value": 2,
   "blog_position_y": 4976
+ },
+ "에스트로지": {
+  "first_seen": "2026-12-08",
+  "seen_days": [
+   "2026-12-08"
+  ],
+  "last_seen": "2026-12-08",
+  "keyword": "에스트로지",
+  "search_volume": 790,
+  "source": "shopping",
+  "shopping_rank": null,
+  "shopping_move": null,
+  "pharma_value": 4,
+  "blog_position_y": 1580
+ },
+ "화애락": {
+  "first_seen": "2026-12-08",
+  "seen_days": [
+   "2026-12-08"
+  ],
+  "last_seen": "2026-12-08",
+  "keyword": "화애락",
+  "search_volume": 3270,
+  "source": "shopping",
+  "shopping_rank": null,
+  "shopping_move": null,
+  "pharma_value": 3,
+  "blog_position_y": 8670
+ },
+ "균형영양식": {
+  "first_seen": "2026-12-08",
+  "seen_days": [
+   "2026-12-08"
+  ],
+  "last_seen": "2026-12-08",
+  "keyword": "균형영양식",
+  "search_volume": 250,
+  "source": "shopping",
+  "shopping_rank": null,
+  "shopping_move": null,
+  "pharma_value": 4,
+  "blog_position_y": 8024
+ },
+ "근감소증": {
+  "first_seen": "2026-12-08",
+  "seen_days": [
+   "2026-12-08"
+  ],
+  "last_seen": "2026-12-08",
+  "keyword": "근감소증 증상",
+  "search_volume": 1130,
+  "source": "news",
+  "shopping_rank": null,
+  "shopping_move": null,
+  "pharma_value": 3,
+  "blog_position_y": 1883
  }
 }

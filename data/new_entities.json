@@ -95,16 +95,17 @@
    "2026-09-19",
    "2026-10-21",
    "2026-11-14",
-   "2026-11-17"
+   "2026-11-17",
+   "2026-12-09"
   ],
-  "last_seen": "2026-11-17",
+  "last_seen": "2026-12-09",
   "keyword": "테아닌",
-  "search_volume": 17290,
+  "search_volume": 15200,
   "source": "shopping",
-  "shopping_rank": 72,
-  "shopping_move": "급상승",
-  "pharma_value": 4,
-  "blog_position_y": 9481
+  "shopping_rank": 141,
+  "shopping_move": null,
+  "pharma_value": 3,
+  "blog_position_y": 9260
  },
  "여주": {
   "first_seen": "2026-09-19",
@@ -927,16 +928,17 @@
   "first_seen": "2026-10-01",
   "seen_days": [
    "2026-10-01",
-   "2026-10-16"
+   "2026-10-16",
+   "2026-12-09"
   ],
-  "last_seen": "2026-10-16",
+  "last_seen": "2026-12-09",
   "keyword": "파로효소",
-  "search_volume": 11620,
+  "search_volume": 13090,
   "source": "shopping",
-  "shopping_rank": 156,
-  "shopping_move": "급상승",
+  "shopping_rank": null,
+  "shopping_move": null,
   "pharma_value": 4,
-  "blog_position_y": 6807
+  "blog_position_y": 7827
  },
  "소화효소": {
   "first_seen": "2026-10-01",
@@ -990,21 +992,6 @@
   "shopping_move": null,
   "pharma_value": 3,
   "blog_position_y": 8147
- },
- "고양이 하부요로질환": {
-  "first_seen": "2026-10-01",
-  "seen_days": [
-   "2026-10-01",
-   "2026-10-09"
-  ],
-  "last_seen": "2026-10-09",
-  "keyword": "고양이 방광염",
-  "search_volume": 1340,
-  "source": "news",
-  "shopping_rank": null,
-  "shopping_move": null,
-  "pharma_value": 3,
-  "blog_position_y": 10511
  },
  "산양삼": {
   "first_seen": "2026-10-02",
@@ -1166,16 +1153,17 @@
   "seen_days": [
    "2026-10-05",
    "2026-11-02",
-   "2026-11-06"
+   "2026-11-06",
+   "2026-12-09"
   ],
-  "last_seen": "2026-11-06",
+  "last_seen": "2026-12-09",
   "keyword": "타마플렉스",
-  "search_volume": 4660,
+  "search_volume": 3620,
   "source": "shopping",
-  "shopping_rank": 190,
+  "shopping_rank": 219,
   "shopping_move": "급상승",
   "pharma_value": 2,
-  "blog_position_y": 7249
+  "blog_position_y": 7782
  },
  "캡슐레이션 효소": {
   "first_seen": "2026-10-05",
@@ -1377,34 +1365,6 @@
   "shopping_move": "최근 진입",
   "pharma_value": 2,
   "blog_position_y": 6006
- },
- "젤라토닌": {
-  "first_seen": "2026-10-09",
-  "seen_days": [
-   "2026-10-09"
-  ],
-  "last_seen": "2026-10-09",
-  "keyword": "젤라토닌",
-  "search_volume": 9960,
-  "source": "shopping",
-  "shopping_rank": 82,
-  "shopping_move": "급상승",
-  "pharma_value": 4,
-  "blog_position_y": 4541
- },
- "인지력 영양제": {
-  "first_seen": "2026-10-09",
-  "seen_days": [
-   "2026-10-09"
-  ],
-  "last_seen": "2026-10-09",
-  "keyword": "기억력 영양제",
-  "search_volume": 3520,
-  "source": "shopping",
-  "shopping_rank": null,
-  "shopping_move": null,
-  "pharma_value": 4,
-  "blog_position_y": 8134
  },
  "종합비타민": {
   "first_seen": "2026-10-09",
@@ -5134,5 +5094,47 @@
   "shopping_move": null,
   "pharma_value": 4,
   "blog_position_y": null
+ },
+ "음양곽": {
+  "first_seen": "2026-12-09",
+  "seen_days": [
+   "2026-12-09"
+  ],
+  "last_seen": "2026-12-09",
+  "keyword": "음양곽",
+  "search_volume": 1620,
+  "source": "shopping",
+  "shopping_rank": 184,
+  "shopping_move": "최근 진입",
+  "pharma_value": 4,
+  "blog_position_y": 7261
+ },
+ "키토산": {
+  "first_seen": "2026-12-09",
+  "seen_days": [
+   "2026-12-09"
+  ],
+  "last_seen": "2026-12-09",
+  "keyword": "키토산",
+  "search_volume": 2840,
+  "source": "shopping",
+  "shopping_rank": 239,
+  "shopping_move": "새 진입",
+  "pharma_value": 4,
+  "blog_position_y": 6216
+ },
+ "미슬토": {
+  "first_seen": "2026-12-09",
+  "seen_days": [
+   "2026-12-09"
+  ],
+  "last_seen": "2026-12-09",
+  "keyword": "미슬토",
+  "search_volume": 6840,
+  "source": "shopping",
+  "shopping_rank": 244,
+  "shopping_move": "새 진입",
+  "pharma_value": 5,
+  "blog_position_y": 6447
  }
 }

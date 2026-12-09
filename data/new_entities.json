@@ -23,16 +23,17 @@
   "seen_days": [
    "2026-09-18",
    "2026-10-28",
-   "2026-11-01"
+   "2026-11-01",
+   "2026-12-10"
   ],
-  "last_seen": "2026-11-01",
+  "last_seen": "2026-12-10",
   "keyword": "쿠드로닌",
-  "search_volume": 5360,
+  "search_volume": 4010,
   "source": "shopping",
-  "shopping_rank": 123,
+  "shopping_rank": 52,
   "shopping_move": null,
-  "pharma_value": 1,
-  "blog_position_y": 4681
+  "pharma_value": 2,
+  "blog_position_y": 4208
  },
  "마누카꿀": {
   "first_seen": "2026-09-18",
@@ -375,24 +376,6 @@
   "pharma_value": 3,
   "blog_position_y": null
  },
- "공진단": {
-  "first_seen": "2026-09-22",
-  "seen_days": [
-   "2026-09-22",
-   "2026-09-24",
-   "2026-09-27",
-   "2026-10-04",
-   "2026-10-10"
-  ],
-  "last_seen": "2026-10-10",
-  "keyword": "공진단",
-  "search_volume": 48950,
-  "source": "shopping",
-  "shopping_rank": 110,
-  "shopping_move": null,
-  "pharma_value": 3,
-  "blog_position_y": 7943
- },
  "뇌영양제": {
   "first_seen": "2026-09-23",
   "seen_days": [
@@ -637,21 +620,6 @@
   "shopping_move": null,
   "pharma_value": 2,
   "blog_position_y": 7787
- },
- "탱자": {
-  "first_seen": "2026-09-27",
-  "seen_days": [
-   "2026-09-27",
-   "2026-10-10"
-  ],
-  "last_seen": "2026-10-10",
-  "keyword": "탱자 효능",
-  "search_volume": 9590,
-  "source": "shopping",
-  "shopping_rank": 108,
-  "shopping_move": "급상승",
-  "pharma_value": 2,
-  "blog_position_y": 4433
  },
  "감마리놀렌산": {
   "first_seen": "2026-09-28",
@@ -1380,48 +1348,6 @@
   "shopping_move": null,
   "pharma_value": 3,
   "blog_position_y": 7475
- },
- "새싹인삼": {
-  "first_seen": "2026-10-10",
-  "seen_days": [
-   "2026-10-10"
-  ],
-  "last_seen": "2026-10-10",
-  "keyword": "새싹인삼",
-  "search_volume": 710,
-  "source": "shopping",
-  "shopping_rank": 275,
-  "shopping_move": "새 진입",
-  "pharma_value": 3,
-  "blog_position_y": 7057
- },
- "솔리논필": {
-  "first_seen": "2026-10-10",
-  "seen_days": [
-   "2026-10-10"
-  ],
-  "last_seen": "2026-10-10",
-  "keyword": "솔리논필",
-  "search_volume": 14720,
-  "source": "shopping",
-  "shopping_rank": 95,
-  "shopping_move": "급상승",
-  "pharma_value": 2,
-  "blog_position_y": 4699
- },
- "고양이 영양제": {
-  "first_seen": "2026-10-10",
-  "seen_days": [
-   "2026-10-10"
-  ],
-  "last_seen": "2026-10-10",
-  "keyword": "고양이 영양제",
-  "search_volume": 3080,
-  "source": "news",
-  "shopping_rank": null,
-  "shopping_move": null,
-  "pharma_value": 3,
-  "blog_position_y": 7537
  },
  "레시틴": {
   "first_seen": "2026-10-10",
@@ -2985,15 +2911,16 @@
    "2026-11-24",
    "2026-11-27",
    "2026-12-03",
-   "2026-12-06"
+   "2026-12-06",
+   "2026-12-10"
   ],
-  "last_seen": "2026-12-06",
+  "last_seen": "2026-12-10",
   "keyword": "기생충 클렌즈",
   "search_volume": 20,
   "source": "news",
   "shopping_rank": null,
   "shopping_move": null,
-  "pharma_value": 3,
+  "pharma_value": 4,
   "blog_position_y": null
  },
  "레스큐민": {
@@ -5166,5 +5093,61 @@
   "shopping_move": null,
   "pharma_value": 3,
   "blog_position_y": null
+ },
+ "콜린": {
+  "first_seen": "2026-12-10",
+  "seen_days": [
+   "2026-12-10"
+  ],
+  "last_seen": "2026-12-10",
+  "keyword": "콜린 이노시톨",
+  "search_volume": 2070,
+  "source": "shopping",
+  "shopping_rank": null,
+  "shopping_move": null,
+  "pharma_value": 4,
+  "blog_position_y": 7163
+ },
+ "마테판": {
+  "first_seen": "2026-12-10",
+  "seen_days": [
+   "2026-12-10"
+  ],
+  "last_seen": "2026-12-10",
+  "keyword": "마테판 효능",
+  "search_volume": 15080,
+  "source": "shopping",
+  "shopping_rank": 58,
+  "shopping_move": null,
+  "pharma_value": 2,
+  "blog_position_y": 1900
+ },
+ "흑초": {
+  "first_seen": "2026-12-10",
+  "seen_days": [
+   "2026-12-10"
+  ],
+  "last_seen": "2026-12-10",
+  "keyword": "흑초 효능",
+  "search_volume": 680,
+  "source": "news",
+  "shopping_rank": null,
+  "shopping_move": null,
+  "pharma_value": 3,
+  "blog_position_y": 176
+ },
+ "로즈마리 오일": {
+  "first_seen": "2026-12-10",
+  "seen_days": [
+   "2026-12-10"
+  ],
+  "last_seen": "2026-12-10",
+  "keyword": "로즈마리 오일",
+  "search_volume": 2000,
+  "source": "news",
+  "shopping_rank": null,
+  "shopping_move": null,
+  "pharma_value": 4,
+  "blog_position_y": 7865
  }
 }

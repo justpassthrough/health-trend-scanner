@@ -3101,16 +3101,17 @@
   "seen_days": [
    "2026-11-06",
    "2026-11-22",
-   "2026-12-06"
+   "2026-12-06",
+   "2026-12-09"
   ],
-  "last_seen": "2026-12-06",
+  "last_seen": "2026-12-09",
   "keyword": "벌나무 효능",
-  "search_volume": 4660,
+  "search_volume": 4610,
   "source": "shopping",
   "shopping_rank": null,
   "shopping_move": null,
   "pharma_value": 3,
-  "blog_position_y": 5612
+  "blog_position_y": 5380
  },
  "야관문": {
   "first_seen": "2026-11-06",
@@ -4846,16 +4847,17 @@
  "잇몸약": {
   "first_seen": "2026-12-06",
   "seen_days": [
-   "2026-12-06"
+   "2026-12-06",
+   "2026-12-09"
   ],
-  "last_seen": "2026-12-06",
+  "last_seen": "2026-12-09",
   "keyword": "잇몸약",
-  "search_volume": 5530,
+  "search_volume": 5620,
   "source": "shopping",
-  "shopping_rank": 169,
+  "shopping_rank": 288,
   "shopping_move": "급상승",
   "pharma_value": 4,
-  "blog_position_y": 8871
+  "blog_position_y": 9281
  },
  "레모네스트": {
   "first_seen": "2026-12-07",
@@ -5136,5 +5138,33 @@
   "shopping_move": "새 진입",
   "pharma_value": 5,
   "blog_position_y": 6447
+ },
+ "임팩타민": {
+  "first_seen": "2026-12-09",
+  "seen_days": [
+   "2026-12-09"
+  ],
+  "last_seen": "2026-12-09",
+  "keyword": "임팩타민",
+  "search_volume": 16980,
+  "source": "shopping",
+  "shopping_rank": 171,
+  "shopping_move": "급상승",
+  "pharma_value": 4,
+  "blog_position_y": 7371
+ },
+ "볼루필린": {
+  "first_seen": "2026-12-09",
+  "seen_days": [
+   "2026-12-09"
+  ],
+  "last_seen": "2026-12-09",
+  "keyword": "볼루필린",
+  "search_volume": 20,
+  "source": "news",
+  "shopping_rank": null,
+  "shopping_move": null,
+  "pharma_value": 3,
+  "blog_position_y": null
  }
 }

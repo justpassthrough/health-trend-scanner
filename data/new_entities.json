@@ -725,16 +725,17 @@
   "seen_days": [
    "2026-09-29",
    "2026-10-30",
-   "2026-12-03"
+   "2026-12-03",
+   "2026-12-10"
   ],
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-10",
   "keyword": "스피루리나",
-  "search_volume": 5770,
+  "search_volume": 6080,
   "source": "shopping",
-  "shopping_rank": 166,
-  "shopping_move": "급상승",
+  "shopping_rank": null,
+  "shopping_move": null,
   "pharma_value": 4,
-  "blog_position_y": 8410
+  "blog_position_y": 8643
  },
  "비타민K2": {
   "first_seen": "2026-09-29",
@@ -2014,16 +2015,17 @@
    "2026-10-19",
    "2026-11-09",
    "2026-11-12",
-   "2026-12-06"
+   "2026-12-06",
+   "2026-12-10"
   ],
-  "last_seen": "2026-12-06",
+  "last_seen": "2026-12-10",
   "keyword": "초석잠",
-  "search_volume": 16550,
+  "search_volume": 16480,
   "source": "shopping",
-  "shopping_rank": 77,
+  "shopping_rank": 146,
   "shopping_move": null,
-  "pharma_value": 2,
-  "blog_position_y": 7162
+  "pharma_value": 3,
+  "blog_position_y": 7394
  },
  "코로솔산": {
   "first_seen": "2026-10-19",
@@ -4212,16 +4214,17 @@
  "알레논필": {
   "first_seen": "2026-11-25",
   "seen_days": [
-   "2026-11-25"
+   "2026-11-25",
+   "2026-12-10"
   ],
-  "last_seen": "2026-11-25",
+  "last_seen": "2026-12-10",
   "keyword": "알레논필",
-  "search_volume": 2350,
+  "search_volume": 8400,
   "source": "shopping",
-  "shopping_rank": 298,
-  "shopping_move": "새 진입",
+  "shopping_rank": 54,
+  "shopping_move": "급상승",
   "pharma_value": 2,
-  "blog_position_y": 6818
+  "blog_position_y": 6783
  },
  "니코틴파우치": {
   "first_seen": "2026-11-25",
@@ -5149,5 +5152,19 @@
   "shopping_move": null,
   "pharma_value": 4,
   "blog_position_y": 7865
+ },
+ "라이신": {
+  "first_seen": "2026-12-10",
+  "seen_days": [
+   "2026-12-10"
+  ],
+  "last_seen": "2026-12-10",
+  "keyword": "고양이 허피스 영양제",
+  "search_volume": 220,
+  "source": "news",
+  "shopping_rank": null,
+  "shopping_move": null,
+  "pharma_value": 4,
+  "blog_position_y": 6517
  }
 }

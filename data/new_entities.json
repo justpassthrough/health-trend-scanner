@@ -628,16 +628,17 @@
   "seen_days": [
    "2026-09-28",
    "2026-11-21",
-   "2026-11-26"
+   "2026-11-26",
+   "2026-12-11"
   ],
-  "last_seen": "2026-11-26",
+  "last_seen": "2026-12-11",
   "keyword": "황기 효능",
-  "search_volume": 7780,
+  "search_volume": 8620,
   "source": "shopping",
-  "shopping_rank": 204,
-  "shopping_move": null,
+  "shopping_rank": 146,
+  "shopping_move": "급상승",
   "pharma_value": 3,
-  "blog_position_y": 5664
+  "blog_position_y": 5642
  },
  "돈태반": {
   "first_seen": "2026-09-28",
@@ -2973,16 +2974,17 @@
    "2026-11-06",
    "2026-11-22",
    "2026-12-06",
-   "2026-12-09"
+   "2026-12-09",
+   "2026-12-11"
   ],
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-11",
   "keyword": "벌나무 효능",
-  "search_volume": 4610,
+  "search_volume": 4700,
   "source": "shopping",
   "shopping_rank": null,
   "shopping_move": null,
   "pharma_value": 3,
-  "blog_position_y": 5380
+  "blog_position_y": 5422
  },
  "야관문": {
   "first_seen": "2026-11-06",
@@ -5031,15 +5033,16 @@
  "볼루필린": {
   "first_seen": "2026-12-09",
   "seen_days": [
-   "2026-12-09"
+   "2026-12-09",
+   "2026-12-11"
   ],
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-11",
   "keyword": "볼루필린",
   "search_volume": 20,
   "source": "news",
   "shopping_rank": null,
   "shopping_move": null,
-  "pharma_value": 3,
+  "pharma_value": 4,
   "blog_position_y": null
  },
  "콜린": {
@@ -5153,5 +5156,19 @@
   "shopping_move": null,
   "pharma_value": 3,
   "blog_position_y": 7156
+ },
+ "노르다인": {
+  "first_seen": "2026-12-11",
+  "seen_days": [
+   "2026-12-11"
+  ],
+  "last_seen": "2026-12-11",
+  "keyword": "노르다인",
+  "search_volume": 4480,
+  "source": "shopping",
+  "shopping_rank": 268,
+  "shopping_move": "새 진입",
+  "pharma_value": 1,
+  "blog_position_y": 7010
  }
 }

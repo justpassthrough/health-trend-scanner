@@ -108,25 +108,6 @@
   "pharma_value": 3,
   "blog_position_y": 9260
  },
- "여주": {
-  "first_seen": "2026-09-19",
-  "seen_days": [
-   "2026-09-19",
-   "2026-09-27",
-   "2026-10-03",
-   "2026-10-06",
-   "2026-10-10",
-   "2026-10-13"
-  ],
-  "last_seen": "2026-10-13",
-  "keyword": "여주 효능",
-  "search_volume": 15470,
-  "source": "shopping",
-  "shopping_rank": null,
-  "shopping_move": null,
-  "pharma_value": 4,
-  "blog_position_y": 6442
- },
  "새싹보리": {
   "first_seen": "2026-09-19",
   "seen_days": [
@@ -213,24 +194,6 @@
   "shopping_move": null,
   "pharma_value": 3,
   "blog_position_y": 7250
- },
- "구기자": {
-  "first_seen": "2026-09-20",
-  "seen_days": [
-   "2026-09-20",
-   "2026-09-25",
-   "2026-09-28",
-   "2026-10-07",
-   "2026-10-13"
-  ],
-  "last_seen": "2026-10-13",
-  "keyword": "구기자 효능",
-  "search_volume": 5230,
-  "source": "shopping",
-  "shopping_rank": 74,
-  "shopping_move": null,
-  "pharma_value": 4,
-  "blog_position_y": 1700
  },
  "차가버섯": {
   "first_seen": "2026-09-21",
@@ -869,16 +832,17 @@
   "seen_days": [
    "2026-10-01",
    "2026-10-16",
-   "2026-12-09"
+   "2026-12-09",
+   "2026-12-13"
   ],
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-13",
   "keyword": "파로효소",
-  "search_volume": 13090,
+  "search_volume": 12910,
   "source": "shopping",
-  "shopping_rank": null,
+  "shopping_rank": 353,
   "shopping_move": null,
   "pharma_value": 4,
-  "blog_position_y": 7827
+  "blog_position_y": 8082
  },
  "소화효소": {
   "first_seen": "2026-10-01",
@@ -1423,34 +1387,6 @@
   "pharma_value": 4,
   "blog_position_y": 4212
  },
- "구미 영양제": {
-  "first_seen": "2026-10-13",
-  "seen_days": [
-   "2026-10-13"
-  ],
-  "last_seen": "2026-10-13",
-  "keyword": "젤리 비타민",
-  "search_volume": 740,
-  "source": "news",
-  "shopping_rank": null,
-  "shopping_move": null,
-  "pharma_value": 5,
-  "blog_position_y": 5429
- },
- "강아지 기관지협착": {
-  "first_seen": "2026-10-13",
-  "seen_days": [
-   "2026-10-13"
-  ],
-  "last_seen": "2026-10-13",
-  "keyword": "강아지 기관지 영양제",
-  "search_volume": 4040,
-  "source": "news",
-  "shopping_rank": null,
-  "shopping_move": null,
-  "pharma_value": 3,
-  "blog_position_y": 7182
- },
  "비타민B12": {
   "first_seen": "2026-10-13",
   "seen_days": [
@@ -1470,34 +1406,6 @@
   "shopping_move": null,
   "pharma_value": 5,
   "blog_position_y": 10750
- },
- "아스코르브산 분말": {
-  "first_seen": "2026-10-13",
-  "seen_days": [
-   "2026-10-13"
-  ],
-  "last_seen": "2026-10-13",
-  "keyword": "비타민c 가루",
-  "search_volume": 3760,
-  "source": "shopping",
-  "shopping_rank": 285,
-  "shopping_move": null,
-  "pharma_value": 3,
-  "blog_position_y": 6433
- },
- "숨채움": {
-  "first_seen": "2026-10-13",
-  "seen_days": [
-   "2026-10-13"
-  ],
-  "last_seen": "2026-10-13",
-  "keyword": "숨채움",
-  "search_volume": 6590,
-  "source": "shopping",
-  "shopping_rank": 195,
-  "shopping_move": "급상승",
-  "pharma_value": 2,
-  "blog_position_y": 6421
  },
  "여정자": {
   "first_seen": "2026-10-13",
@@ -4137,16 +4045,17 @@
   "first_seen": "2026-11-25",
   "seen_days": [
    "2026-11-25",
-   "2026-12-10"
+   "2026-12-10",
+   "2026-12-13"
   ],
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-13",
   "keyword": "알레논필",
-  "search_volume": 8400,
+  "search_volume": 10650,
   "source": "shopping",
-  "shopping_rank": 54,
+  "shopping_rank": 97,
   "shopping_move": "급상승",
-  "pharma_value": 2,
-  "blog_position_y": 6783
+  "pharma_value": 3,
+  "blog_position_y": 6457
  },
  "니코틴파우치": {
   "first_seen": "2026-11-25",
@@ -4263,16 +4172,17 @@
  "미토비타": {
   "first_seen": "2026-11-27",
   "seen_days": [
-   "2026-11-27"
+   "2026-11-27",
+   "2026-12-13"
   ],
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-12-13",
   "keyword": "미토비타",
-  "search_volume": 2060,
+  "search_volume": 1890,
   "source": "shopping",
-  "shopping_rank": 292,
+  "shopping_rank": 256,
   "shopping_move": "급상승",
   "pharma_value": 3,
-  "blog_position_y": 3964
+  "blog_position_y": 4818
  },
  "아쉬와간다": {
   "first_seen": "2026-11-27",
@@ -5190,5 +5100,33 @@
   "shopping_move": null,
   "pharma_value": 4,
   "blog_position_y": 10792
+ },
+ "잠두": {
+  "first_seen": "2026-12-13",
+  "seen_days": [
+   "2026-12-13"
+  ],
+  "last_seen": "2026-12-13",
+  "keyword": "잠두",
+  "search_volume": 560,
+  "source": "news",
+  "shopping_rank": null,
+  "shopping_move": null,
+  "pharma_value": 5,
+  "blog_position_y": 7148
+ },
+ "디아코펜": {
+  "first_seen": "2026-12-13",
+  "seen_days": [
+   "2026-12-13"
+  ],
+  "last_seen": "2026-12-13",
+  "keyword": "디아코펜",
+  "search_volume": 1450,
+  "source": "shopping",
+  "shopping_rank": 246,
+  "shopping_move": "새 진입",
+  "pharma_value": 2,
+  "blog_position_y": 5461
  }
 }

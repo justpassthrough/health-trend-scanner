@@ -675,16 +675,17 @@
    "2026-09-29",
    "2026-10-30",
    "2026-12-03",
-   "2026-12-10"
+   "2026-12-10",
+   "2026-12-13"
   ],
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-13",
   "keyword": "스피루리나",
-  "search_volume": 6080,
+  "search_volume": 6130,
   "source": "shopping",
   "shopping_rank": null,
   "shopping_move": null,
   "pharma_value": 4,
-  "blog_position_y": 8643
+  "blog_position_y": 7501
  },
  "비타민K2": {
   "first_seen": "2026-09-29",
@@ -3874,16 +3875,17 @@
  "감초": {
   "first_seen": "2026-11-22",
   "seen_days": [
-   "2026-11-22"
+   "2026-11-22",
+   "2026-12-13"
   ],
-  "last_seen": "2026-11-22",
-  "keyword": "감초 부작용",
-  "search_volume": 280,
+  "last_seen": "2026-12-13",
+  "keyword": "감초추출물",
+  "search_volume": 530,
   "source": "shopping",
   "shopping_rank": null,
   "shopping_move": null,
   "pharma_value": 5,
-  "blog_position_y": 176
+  "blog_position_y": 6338
  },
  "송라": {
   "first_seen": "2026-11-22",
@@ -5128,5 +5130,47 @@
   "shopping_move": "새 진입",
   "pharma_value": 2,
   "blog_position_y": 5461
+ },
+ "돼지태반": {
+  "first_seen": "2026-12-13",
+  "seen_days": [
+   "2026-12-13"
+  ],
+  "last_seen": "2026-12-13",
+  "keyword": "태반 영양제",
+  "search_volume": 350,
+  "source": "shopping",
+  "shopping_rank": null,
+  "shopping_move": null,
+  "pharma_value": 4,
+  "blog_position_y": 6047
+ },
+ "참마": {
+  "first_seen": "2026-12-13",
+  "seen_days": [
+   "2026-12-13"
+  ],
+  "last_seen": "2026-12-13",
+  "keyword": "마즙 효능",
+  "search_volume": 7640,
+  "source": "shopping",
+  "shopping_rank": null,
+  "shopping_move": null,
+  "pharma_value": 3,
+  "blog_position_y": 4355
+ },
+ "비아렌": {
+  "first_seen": "2026-12-13",
+  "seen_days": [
+   "2026-12-13"
+  ],
+  "last_seen": "2026-12-13",
+  "keyword": "비아렌",
+  "search_volume": 8390,
+  "source": "shopping",
+  "shopping_rank": 121,
+  "shopping_move": "급상승",
+  "pharma_value": 2,
+  "blog_position_y": 5396
  }
 }

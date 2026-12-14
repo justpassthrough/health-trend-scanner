@@ -2247,16 +2247,17 @@
   "first_seen": "2026-10-26",
   "seen_days": [
    "2026-10-26",
-   "2026-12-07"
+   "2026-12-07",
+   "2026-12-14"
   ],
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-14",
   "keyword": "호로파 효능",
-  "search_volume": 1480,
+  "search_volume": 1770,
   "source": "shopping",
   "shopping_rank": null,
   "shopping_move": null,
   "pharma_value": 4,
-  "blog_position_y": 5672
+  "blog_position_y": 4577
  },
  "비타민젤리": {
   "first_seen": "2026-10-26",
@@ -3711,16 +3712,17 @@
    "2026-11-22",
    "2026-11-26",
    "2026-11-28",
-   "2026-11-30"
+   "2026-11-30",
+   "2026-12-14"
   ],
-  "last_seen": "2026-11-30",
-  "keyword": "리포좀 비타민B",
-  "search_volume": 240,
+  "last_seen": "2026-12-14",
+  "keyword": "고함량 비타민b",
+  "search_volume": 2140,
   "source": "shopping",
   "shopping_rank": null,
   "shopping_move": null,
   "pharma_value": 5,
-  "blog_position_y": 6357
+  "blog_position_y": 6094
  },
  "혈당영양제": {
   "first_seen": "2026-11-22",
@@ -5080,5 +5082,33 @@
   "shopping_move": null,
   "pharma_value": 2,
   "blog_position_y": 8907
+ },
+ "보이젠베리": {
+  "first_seen": "2026-12-14",
+  "seen_days": [
+   "2026-12-14"
+  ],
+  "last_seen": "2026-12-14",
+  "keyword": "보이젠베리",
+  "search_volume": 1710,
+  "source": "shopping",
+  "shopping_rank": 155,
+  "shopping_move": "새 진입",
+  "pharma_value": 3,
+  "blog_position_y": 7205
+ },
+ "베리치": {
+  "first_seen": "2026-12-14",
+  "seen_days": [
+   "2026-12-14"
+  ],
+  "last_seen": "2026-12-14",
+  "keyword": "베리치",
+  "search_volume": 4410,
+  "source": "shopping",
+  "shopping_rank": 6,
+  "shopping_move": "새 진입",
+  "pharma_value": 2,
+  "blog_position_y": 5778
  }
 }

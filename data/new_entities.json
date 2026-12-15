@@ -24,16 +24,17 @@
    "2026-09-18",
    "2026-10-28",
    "2026-11-01",
-   "2026-12-10"
+   "2026-12-10",
+   "2026-12-16"
   ],
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-16",
   "keyword": "쿠드로닌",
-  "search_volume": 4010,
+  "search_volume": 4420,
   "source": "shopping",
-  "shopping_rank": 52,
+  "shopping_rank": 92,
   "shopping_move": null,
   "pharma_value": 2,
-  "blog_position_y": 4208
+  "blog_position_y": 4509
  },
  "마누카꿀": {
   "first_seen": "2026-09-18",
@@ -535,16 +536,17 @@
   "first_seen": "2026-09-28",
   "seen_days": [
    "2026-09-28",
-   "2026-11-19"
+   "2026-11-19",
+   "2026-12-16"
   ],
-  "last_seen": "2026-11-19",
+  "last_seen": "2026-12-16",
   "keyword": "태반 영양제",
-  "search_volume": 870,
-  "source": "news",
+  "search_volume": 280,
+  "source": "shopping",
   "shopping_rank": null,
   "shopping_move": null,
   "pharma_value": 4,
-  "blog_position_y": 5756
+  "blog_position_y": 5375
  },
  "비타민B 컴플렉스": {
   "first_seen": "2026-09-28",
@@ -1342,20 +1344,6 @@
   "pharma_value": 4,
   "blog_position_y": 7552
  },
- "가네톡톡": {
-  "first_seen": "2026-10-16",
-  "seen_days": [
-   "2026-10-16"
-  ],
-  "last_seen": "2026-10-16",
-  "keyword": "가네톡톡",
-  "search_volume": 2080,
-  "source": "shopping",
-  "shopping_rank": 30,
-  "shopping_move": "새 진입",
-  "pharma_value": 2,
-  "blog_position_y": 1623
- },
  "비트": {
   "first_seen": "2026-10-16",
   "seen_days": [
@@ -1376,20 +1364,6 @@
   "shopping_move": null,
   "pharma_value": 4,
   "blog_position_y": 7143
- },
- "반려동물 관절 영양제": {
-  "first_seen": "2026-10-16",
-  "seen_days": [
-   "2026-10-16"
-  ],
-  "last_seen": "2026-10-16",
-  "keyword": "고양이 관절 영양제",
-  "search_volume": 1100,
-  "source": "news",
-  "shopping_rank": null,
-  "shopping_move": null,
-  "pharma_value": 3,
-  "blog_position_y": 7779
  },
  "실버 종합비타민": {
   "first_seen": "2026-10-17",
@@ -5022,5 +4996,33 @@
   "shopping_move": null,
   "pharma_value": 4,
   "blog_position_y": 8100
+ },
+ "네옵타이드": {
+  "first_seen": "2026-12-16",
+  "seen_days": [
+   "2026-12-16"
+  ],
+  "last_seen": "2026-12-16",
+  "keyword": "듀크레이 네옵타이드",
+  "search_volume": 1410,
+  "source": "news",
+  "shopping_rank": null,
+  "shopping_move": null,
+  "pharma_value": 3,
+  "blog_position_y": 6503
+ },
+ "순무": {
+  "first_seen": "2026-12-16",
+  "seen_days": [
+   "2026-12-16"
+  ],
+  "last_seen": "2026-12-16",
+  "keyword": "순무 효능",
+  "search_volume": 2250,
+  "source": "news",
+  "shopping_rank": null,
+  "shopping_move": null,
+  "pharma_value": 2,
+  "blog_position_y": 3112
  }
 }

@@ -731,16 +731,17 @@
    "2026-11-15",
    "2026-12-05",
    "2026-12-08",
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-16"
   ],
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-16",
   "keyword": "뮤코다당단백",
-  "search_volume": 2070,
+  "search_volume": 1890,
   "source": "shopping",
   "shopping_rank": null,
   "shopping_move": null,
   "pharma_value": 4,
-  "blog_position_y": 6729
+  "blog_position_y": 6936
  },
  "파로효소": {
   "first_seen": "2026-10-01",
@@ -3099,16 +3100,17 @@
  "니코셀": {
   "first_seen": "2026-11-14",
   "seen_days": [
-   "2026-11-14"
+   "2026-11-14",
+   "2026-12-16"
   ],
-  "last_seen": "2026-11-14",
+  "last_seen": "2026-12-16",
   "keyword": "니코셀",
-  "search_volume": 870,
+  "search_volume": 2210,
   "source": "shopping",
-  "shopping_rank": 197,
+  "shopping_rank": 141,
   "shopping_move": "급상승",
-  "pharma_value": 3,
-  "blog_position_y": 3940
+  "pharma_value": 2,
+  "blog_position_y": 4638
  },
  "태반": {
   "first_seen": "2026-11-14",
@@ -3141,16 +3143,17 @@
  "차즈기": {
   "first_seen": "2026-11-14",
   "seen_days": [
-   "2026-11-14"
+   "2026-11-14",
+   "2026-12-16"
   ],
-  "last_seen": "2026-11-14",
-  "keyword": "자소엽 효능",
-  "search_volume": 920,
+  "last_seen": "2026-12-16",
+  "keyword": "자소엽",
+  "search_volume": 1420,
   "source": "shopping",
   "shopping_rank": null,
   "shopping_move": null,
-  "pharma_value": 3,
-  "blog_position_y": 5098
+  "pharma_value": 4,
+  "blog_position_y": 7424
  },
  "알로에": {
   "first_seen": "2026-11-14",
@@ -5024,5 +5027,47 @@
   "shopping_move": null,
   "pharma_value": 2,
   "blog_position_y": 3112
+ },
+ "키토산올리고당": {
+  "first_seen": "2026-12-16",
+  "seen_days": [
+   "2026-12-16"
+  ],
+  "last_seen": "2026-12-16",
+  "keyword": "키토산올리고당",
+  "search_volume": 1110,
+  "source": "shopping",
+  "shopping_rank": 202,
+  "shopping_move": "급상승",
+  "pharma_value": 4,
+  "blog_position_y": 4613
+ },
+ "십전대보탕": {
+  "first_seen": "2026-12-16",
+  "seen_days": [
+   "2026-12-16"
+  ],
+  "last_seen": "2026-12-16",
+  "keyword": "십전대보탕",
+  "search_volume": 5840,
+  "source": "shopping",
+  "shopping_rank": null,
+  "shopping_move": null,
+  "pharma_value": 4,
+  "blog_position_y": 7272
+ },
+ "누에콩": {
+  "first_seen": "2026-12-16",
+  "seen_days": [
+   "2026-12-16"
+  ],
+  "last_seen": "2026-12-16",
+  "keyword": "누에콩",
+  "search_volume": 360,
+  "source": "news",
+  "shopping_rank": null,
+  "shopping_move": null,
+  "pharma_value": 5,
+  "blog_position_y": 6435
  }
 }

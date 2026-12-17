@@ -735,16 +735,17 @@
    "2026-10-01",
    "2026-10-16",
    "2026-12-09",
-   "2026-12-13"
+   "2026-12-13",
+   "2026-12-17"
   ],
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-17",
   "keyword": "파로효소",
-  "search_volume": 12910,
+  "search_volume": 13500,
   "source": "shopping",
-  "shopping_rank": 353,
+  "shopping_rank": 206,
   "shopping_move": null,
-  "pharma_value": 4,
-  "blog_position_y": 8082
+  "pharma_value": 3,
+  "blog_position_y": 7363
  },
  "소화효소": {
   "first_seen": "2026-10-01",
@@ -1034,16 +1035,17 @@
   "seen_days": [
    "2026-10-06",
    "2026-10-30",
-   "2026-11-09"
+   "2026-11-09",
+   "2026-12-17"
   ],
-  "last_seen": "2026-11-09",
+  "last_seen": "2026-12-17",
   "keyword": "바이오가이아",
-  "search_volume": 19000,
+  "search_volume": 17460,
   "source": "shopping",
-  "shopping_rank": 79,
+  "shopping_rank": 165,
   "shopping_move": null,
   "pharma_value": 4,
-  "blog_position_y": 7441
+  "blog_position_y": 8721
  },
  "아젤라산": {
   "first_seen": "2026-10-06",
@@ -2058,16 +2060,17 @@
   "seen_days": [
    "2026-10-26",
    "2026-12-07",
-   "2026-12-14"
+   "2026-12-14",
+   "2026-12-17"
   ],
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-17",
   "keyword": "호로파 효능",
-  "search_volume": 1770,
+  "search_volume": 1820,
   "source": "shopping",
   "shopping_rank": null,
   "shopping_move": null,
   "pharma_value": 4,
-  "blog_position_y": 4577
+  "blog_position_y": 5278
  },
  "비타민젤리": {
   "first_seen": "2026-10-26",
@@ -5057,5 +5060,33 @@
   "shopping_move": null,
   "pharma_value": 3,
   "blog_position_y": 8444
+ },
+ "복분자종자유": {
+  "first_seen": "2026-12-17",
+  "seen_days": [
+   "2026-12-17"
+  ],
+  "last_seen": "2026-12-17",
+  "keyword": "복분자종자유",
+  "search_volume": 1320,
+  "source": "shopping",
+  "shopping_rank": 146,
+  "shopping_move": "새 진입",
+  "pharma_value": 3,
+  "blog_position_y": 6499
+ },
+ "히드로퀴논": {
+  "first_seen": "2026-12-17",
+  "seen_days": [
+   "2026-12-17"
+  ],
+  "last_seen": "2026-12-17",
+  "keyword": "히드로퀴논",
+  "search_volume": 1590,
+  "source": "news",
+  "shopping_rank": null,
+  "shopping_move": null,
+  "pharma_value": 5,
+  "blog_position_y": 5106
  }
 }

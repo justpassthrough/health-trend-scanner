@@ -1,17 +1,17 @@
 {
-  "scan_id": "2026-12-17_1800",
-  "date": "2026-12-17",
-  "time": "18:00",
+  "scan_id": "2026-12-18_0515",
+  "date": "2026-12-18",
+  "time": "05:15",
   "today_pick": [
     {
-      "keyword": "바이오가이아",
+      "keyword": "감태",
       "track": "검색형",
       "reason": "검색형 최고 기회 (꾸준히 검색되는 글감)",
-      "why_now": "'바이오가이아'가 248위에서 165위로 올랐습니다. 영아산통 드롭으로 잘 알려진 L. reuteri DSM 17938 제품으로, 균주 하나에 근거가 몰린 드문 예입니다.",
-      "pharmacist_angle": "균수가 아니라 균주 번호를 봐야 하는 이유를 보여 줍니다. 모유 수유 아기 산통에서는 근거가 있지만 분유 수유 아기에서는 결과가 엇갈린다는 점을 나눠 설명합니다.",
-      "title_idea": "바이오가이아, 우는 아기에게 듣는지는 수유 방식에 따라 다릅니다",
-      "score": 11.6,
-      "search_volume": 17460,
+      "why_now": "제철인 감태를 김 대신 김밥에 쓰라는 기사가 나왔습니다. 감태 추출물(플로로탄닌)은 수면 개선 기능성 원료로도 팔리고 있어서, 음식으로서의 감태와 건강기능식품 원료로서의 감태가 함께 검색되는 주제입니다.",
+      "pharmacist_angle": "해조류인 만큼 요오드 양이 많아 갑상선 질환자나 레보티록신을 먹는 사람에게 어떤 의미인지, 수면 기능성으로 인정받은 근거의 수준이 어느 정도인지 짚을 수 있습니다.",
+      "title_idea": "감태 효능, 갑상선약 드시는 분이 김 대신 매일 말아 드신다면",
+      "score": 9.0,
+      "search_volume": 22190,
       "comp_idx": "높음",
       "opportunity_label": "포화(경쟁 높음)"
     },
@@ -19,460 +19,130 @@
       "keyword": "히알루로니다제",
       "track": "시의형",
       "reason": "시의형 최신 이슈 (지금 막 뜨는 주제)",
-      "why_now": "휴온스랩의 인간 히알루로니다제 '하이디자임주'가 식약처 허가를 받았습니다. 알테오젠과의 경쟁 구도로 보도가 쏟아졌습니다. 정맥주사를 피하주사로 바꾸는 기술은 DDS 연구자가 가장 잘 풀 수 있는 주제입니다.",
-      "pharmacist_angle": "피부 밑 히알루론산 그물을 잠시 풀어 큰 항체 약 수 mL를 한 번에 넣는 원리를 설명합니다. 환자에게는 병원에 머무는 시간이 몇 시간에서 몇 분으로 줄어드는 차이로 보여 줍니다. 필러 녹이는 주사와 같은 효소라는 점도 연결합니다.",
-      "title_idea": "히알루로니다제, 필러 녹이는 효소가 항암 주사 시간을 5분으로 줄입니다",
-      "score": 21.5,
-      "search_volume": 620,
+      "why_now": "휴온스랩의 인간 히알루로니다제 단독제품 '하이디자임주'가 12월 17일 식약처 허가를 받았고, 기사 수십 건이 나왔습니다. 2주 안에 제안했던 대상이지만 허가라는 새 소식이 생겼습니다. 알테오젠의 대항마라는 산업 뉴스이기도 합니다.",
+      "pharmacist_angle": "약물전달 연구자로서 정맥주사 항체약이 피하주사로 바뀌는 원리를 설명할 수 있습니다. 히알루로니다제가 피부밑 조직의 히알루론산을 잠시 풀어 큰 부피를 넣게 해 주는 것입니다. 환자 입장에서 바뀌는 점(주사 시간, 병원에 머무는 시간)까지 풀 수 있는 주제입니다.",
+      "title_idea": "하이디자임주, 두 시간 맞던 항암 주사가 5분짜리 배 주사로 바뀌는 원리",
+      "score": 18.7,
+      "search_volume": 630,
       "comp_idx": "중간",
       "opportunity_label": "보통"
     }
   ],
   "topics": [
     {
-      "keyword": "바이오가이아",
-      "entity": "락토바실러스 루테리",
+      "keyword": "감태",
+      "entity": "감태",
       "search_terms": [
-        "바이오가이아",
-        "루테리 유산균",
-        "바이오가이아 영아산통"
-      ],
-      "track": "검색형",
-      "source": "shopping",
-      "category": "영양제·성분",
-      "pharma_value": 4,
-      "trend_key": "루테리균",
-      "why_now": "'바이오가이아'가 248위에서 165위로 올랐습니다. 영아산통 드롭으로 잘 알려진 L. reuteri DSM 17938 제품으로, 균주 하나에 근거가 몰린 드문 예입니다.",
-      "pharmacist_angle": "균수가 아니라 균주 번호를 봐야 하는 이유를 보여 줍니다. 모유 수유 아기 산통에서는 근거가 있지만 분유 수유 아기에서는 결과가 엇갈린다는 점을 나눠 설명합니다.",
-      "title_idea": "바이오가이아, 우는 아기에게 듣는지는 수유 방식에 따라 다릅니다",
-      "already_covered": false,
-      "covered_posts": [],
-      "source_headlines": [],
-      "keyword_ai": "루테리유산균",
-      "grounded_by": "search_term",
-      "search_term_volumes": {
-        "바이오가이아": 17460,
-        "루테리 유산균": 110,
-        "바이오가이아 영아산통": 20,
-        "루테리유산균": 110
-      },
-      "news_count": 1635,
-      "news_headlines": [
-        {
-          "title": "[인터뷰]가이아비티 강윤경 대표 &quot;AI 신약개발, 출발점도 목적도 환자&quot;",
-          "link": "http://www.press9.kr/news/articleView.html?idxno=88235",
-          "date": "Mon, 14 Dec 2026 08:58:00 +0900"
-        },
-        {
-          "title": "[공시] 썸에이지 '거래정지', 에이전트AI·가이아코퍼레이션·애니메디...",
-          "link": "https://www.newstnt.com/news/articleView.html?idxno=731998",
-          "date": "Wed, 02 Dec 2026 21:20:00 +0900"
-        },
-        {
-          "title": "토스 행운퀴즈 '바이오가이아 브랜드세일' 정답…4월 28일",
-          "link": "https://www.gametoc.co.kr/news/articleView.html?idxno=108110",
-          "date": "Tue, 28 Apr 2026 10:10:00 +0900"
-        }
-      ],
-      "search_trend": {
-        "change_rate": 0.0,
-        "direction": "유지",
-        "weekly_avg": 0.0
-      },
-      "expert_gap": {
-        "total_blogs": 24228,
-        "expert_blogs": 729,
-        "gap_ratio": 33.2,
-        "label": "전문가 갭 큼"
-      },
-      "search_volume": 17460,
-      "comp_idx": "높음",
-      "pharma_value_calc": 5.2,
-      "serp": {
-        "checked_at": "2026-12-17T09:02:36.673Z",
-        "status": 200,
-        "blog_top": [
-          {
-            "blog": "aahh04",
-            "age_days": 2,
-            "title": "조리원부터 먹인 신생아 유산균 비타민D, 바이오가이아 4개 미리 쟁인 이유"
-          },
-          {
-            "blog": "bongbong_bubu",
-            "age_days": 2,
-            "title": "바이오가이아 공구 무스텔라 공구 아기 필수템 이번에도 역대급 사은품으로!"
-          },
-          {
-            "blog": "michaelhoi",
-            "age_days": 28,
-            "title": "잇몸 유산균, 온가족 구취제거 고민엔 바이오가이아 프로덴티스 구강유산균"
-          },
-          {
-            "blog": "dearordinary_b",
-            "age_days": 0,
-            "title": "'바이오가이아 베이비 드롭' 내돈내산 솔직후기"
-          },
-          {
-            "blog": "dalkiyunmi",
-            "age_days": 0,
-            "title": "<구강 유산균> 바이오가이아 프로텐티스"
-          },
-          {
-            "blog": "kimhyeji99",
-            "age_days": 2,
-            "title": "키즈유산균 추천, 구강유산균 바이오가이아 프로덴티스 키즈"
-          },
-          {
-            "blog": "tnsdl5631",
-            "age_days": 5,
-            "title": "출산준비 ⁴ | 신생아 영양제 / 바이오가이아 프로텍티스 이지드롭 프로바이오틱스 @biogaia"
-          }
-        ],
-        "median_age_days": 2,
-        "fresh_30d": 5,
-        "my_rank": null,
-        "first_blog_y": 8721,
-        "shop_y": 2089,
-        "ad_y": 2518,
-        "shop_above_blog": true
-      },
-      "position_mult": 0.92,
-      "opportunity_score": 10.1,
-      "opportunity_label": "포화(경쟁 높음)",
-      "news_recency": {},
-      "score": 11.6,
-      "consecutive_days": 1,
-      "previously_written": false,
-      "days_since_written": null,
-      "novelty": "새 영역",
-      "suggested_days_2w": 0,
-      "in_deep_dive_roots": false,
-      "shopping_rank": 165,
-      "novelty_mult": 1.15,
-      "is_new_topic": true,
-      "persistence_mult": 1.0,
-      "rank": 1
-    },
-    {
-      "keyword": "활성엽산",
-      "entity": "활성형엽산",
-      "search_terms": [
-        "활성엽산",
-        "메틸폴레이트",
-        "활성형엽산 차이"
-      ],
-      "track": "검색형",
-      "source": "shopping",
-      "category": "영양제·성분",
-      "pharma_value": 5,
-      "trend_key": "활성형엽산",
-      "why_now": "쇼핑 인기검색어에 116위로 새로 들어왔고, '임산부초기영양제'(262위)도 같이 새로 진입했습니다. 임신을 준비하는 사람들이 일반 엽산과 활성형(5-MTHF)을 놓고 고민하기 시작했다는 신호입니다. 블로그에 엽산을 따로 다룬 글은 아직 없습니다.",
-      "pharmacist_angle": "MTHFR 유전형 마케팅과 신경관결손 예방 근거(엽산 400μg 연구)가 어느 형태로 쌓였는지 나눠 보여 줍니다. 활성형이 '흡수가 잘 된다'는 문구가 실제로는 대사 단계를 건너뛴다는 뜻이라는 점을 DDS 관점에서 풀어 줍니다.",
-      "title_idea": "활성형엽산, 신경관결손 예방 연구는 대부분 일반 엽산으로 했습니다",
-      "already_covered": false,
-      "covered_posts": [],
-      "source_headlines": [],
-      "keyword_ai": "활성형엽산",
-      "grounded_by": "search_term",
-      "search_term_volumes": {
-        "활성엽산": 7250,
-        "메틸폴레이트": 50,
-        "활성형엽산 차이": 30,
-        "활성형엽산": 3760
-      },
-      "news_count": 6355,
-      "news_headlines": [
-        {
-          "title": "[칼럼] 신생아선별검사로도 놓칠 수 있는 희귀질환 '호모시스틴뇨증'",
-          "link": "https://www.koreahealthlog.com/news/articleView.html?idxno=60430",
-          "date": "Thu, 17 Dec 2026 09:08:00 +0900"
-        },
-        {
-          "title": "&quot;혈당 잡고 발암물질 배출 돕고&quot;… 방울양배추의 건강 효능 4가지",
-          "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71477",
-          "date": "Tue, 15 Dec 2026 22:00:00 +0900"
-        },
-        {
-          "title": "안국건강, '활성 엽산 800 미니' 출시… 임산부부터 예비 아빠까지 함께...",
-          "link": "https://www.ibabynews.com/news/articleView.html?idxno=155323",
-          "date": "Mon, 19 Oct 2026 13:08:00 +0900"
-        }
-      ],
-      "search_trend": {
-        "change_rate": 5.2,
-        "direction": "유지",
-        "weekly_avg": 80.8
-      },
-      "expert_gap": {
-        "total_blogs": 244129,
-        "expert_blogs": 16820,
-        "gap_ratio": 14.5,
-        "label": "전문가 부족"
-      },
-      "search_volume": 7250,
-      "comp_idx": "중간",
-      "pharma_value_calc": 5.5,
-      "serp": {
-        "checked_at": "2026-12-17T09:02:08.296Z",
-        "status": 200,
-        "blog_top": [
-          {
-            "blog": "ksj2572",
-            "age_days": 2,
-            "title": "활성 엽산, 둘째 임신 준 위한 임산부 영양제 엽산"
-          },
-          {
-            "blog": "joy61062",
-            "age_days": 7,
-            "title": "임산부 영양제 추천 엽산 효능부터 4세대 활성엽산 원료까지 비교한 이유"
-          },
-          {
-            "blog": "alswldi57",
-            "age_days": 7,
-            "title": "활성엽산, 임신 준비하는 여성이 먼저 챙기는 이유"
-          },
-          {
-            "blog": "yoyoyoya_",
-            "age_days": 7,
-            "title": "임신준비 엽산 효능과 먹는시기, 임산부 활성엽산 추천 이유"
-          },
-          {
-            "blog": "ddoni_mom",
-            "age_days": 21,
-            "title": "임신준비영양제 고르기 전 알아둘 활성형 엽산의 특징과 선택 기준"
-          },
-          {
-            "blog": "goodjoyful",
-            "age_days": 21,
-            "title": "임신초기 전에 준비하는 활성엽산, 잊지 않기 위한 엽산복용시간"
-          },
-          {
-            "blog": "goodjoyful",
-            "age_days": 28,
-            "title": "임산부영양제 활성엽산과 일반형의 차이, 임신준비엽산을 고르며 알아본 효능"
-          }
-        ],
-        "median_age_days": 7,
-        "fresh_30d": 5,
-        "my_rank": null,
-        "first_blog_y": 9752,
-        "shop_y": 1406,
-        "ad_y": 1813,
-        "shop_above_blog": true
-      },
-      "position_mult": 0.92,
-      "opportunity_score": 9.8,
-      "opportunity_label": "보통",
-      "news_recency": {},
-      "score": 9.8,
-      "consecutive_days": 1,
-      "previously_written": false,
-      "days_since_written": null,
-      "novelty": "기존 영역",
-      "suggested_days_2w": 0,
-      "in_deep_dive_roots": true,
-      "shopping_rank": 116,
-      "novelty_mult": 1.0,
-      "is_new_topic": true,
-      "persistence_mult": 1.0,
-      "rank": 2
-    },
-    {
-      "keyword": "철분제",
-      "entity": "철분제",
-      "search_terms": [
-        "철분제 추천",
-        "철분제 먹는법",
-        "철분제 변비"
-      ],
-      "track": "검색형",
-      "source": "shopping",
-      "category": "영양제·성분",
-      "pharma_value": 4,
-      "trend_key": "철분제",
-      "why_now": "'철분제'가 66위에서 23위로, '철분영양제'가 319위에서 181위로 함께 올랐습니다. 성인 철분제 글은 10-14 이후 두 달이 지나 다시 쓸 수 있습니다.",
-      "pharmacist_angle": "격일 복용이 흡수율을 높인다는 헵시딘 연구와 2가·3가 철, 헴철의 차이를 다룹니다. 갑상선약·제산제와 몇 시간 띄워야 하는지도 정리합니다.",
-      "title_idea": "철분제, 매일보다 이틀에 한 번이 더 많이 들어온다는 연구가 있습니다",
-      "already_covered": false,
-      "covered_posts": [
-        "어린이 철분제, 10kg 아이면 하루 30mg인데 영양제 한 알로 될까",
-        "[약 바로알기 35편] 임산부철분제, 밥 먹고 바로 먹으면 흡수가 절반까지 줄어요",
-        "철분제, 속 쓰려도 참고 매일 삼키는 게 성실한 복용일까요"
-      ],
-      "source_headlines": [],
-      "keyword_ai": "철분제",
-      "grounded_by": "search_term",
-      "search_term_volumes": {
-        "철분제 추천": 3390,
-        "철분제 먹는법": 20,
-        "철분제 변비": 1250,
-        "철분제": 27440
-      },
-      "news_count": 14032,
-      "news_headlines": [
-        {
-          "title": "&quot;철분제 먹어도 또 빈혈?&quot;…생리량부터 살펴야 [헬스톡]",
-          "link": "https://n.news.naver.com/mnews/article/014/0005619920?sid=103",
-          "date": "Wed, 16 Dec 2026 09:32:00 +0900"
-        },
-        {
-          "title": "철분제 훼모럼주·훼리탑캡슐 공급 중단 &quot;왜?&quot;",
-          "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018539",
-          "date": "Thu, 10 Dec 2026 06:00:00 +0900"
-        },
-        {
-          "title": "&quot;빈혈약 먹어도 핑 도는 어지럼증?&quot;…범인은 엉뚱한 '이곳'에 있었다",
-          "link": "https://www.greened.kr/news/articleView.html?idxno=357506",
-          "date": "Tue, 15 Dec 2026 12:23:00 +0900"
-        }
-      ],
-      "search_trend": {
-        "change_rate": 0.0,
-        "direction": "유지",
-        "weekly_avg": 0.0
-      },
-      "expert_gap": {
-        "total_blogs": 1606860,
-        "expert_blogs": 62206,
-        "gap_ratio": 25.8,
-        "label": "전문가 부족"
-      },
-      "search_volume": 27440,
-      "comp_idx": "중간",
-      "pharma_value_calc": 4.4,
-      "serp": {
-        "checked_at": "2026-12-17T09:02:57.812Z",
-        "status": 200,
-        "blog_top": [],
-        "median_age_days": null,
-        "fresh_30d": 0,
-        "my_rank": null,
-        "first_blog_y": null,
-        "shop_y": 1688,
-        "ad_y": 120,
-        "shop_above_blog": true
-      },
-      "position_mult": 0.92,
-      "opportunity_score": 9.0,
-      "opportunity_label": "보통",
-      "news_recency": {},
-      "score": 9.0,
-      "consecutive_days": 1,
-      "previously_written": true,
-      "days_since_written": 22,
-      "novelty": "기존 영역",
-      "suggested_days_2w": 1,
-      "in_deep_dive_roots": true,
-      "shopping_rank": 23,
-      "novelty_mult": 1.0,
-      "is_new_topic": true,
-      "persistence_mult": 1.0,
-      "rank": 3
-    },
-    {
-      "keyword": "히드로퀴논",
-      "entity": "히드로퀴논",
-      "search_terms": [
-        "히드로퀴논 크림",
-        "멜로덤크림",
-        "기미크림 히드로퀴논"
+        "감태 효능",
+        "감태 요오드",
+        "감태 추출물"
       ],
       "track": "검색형",
       "source": "news",
       "category": "영양제·성분",
-      "pharma_value": 5,
-      "trend_key": "히드로퀴논",
-      "why_now": "일동제약이 히드로퀴논 2% 일반의약품 '멜로덤크림'을 출시했습니다. 기미크림 글(11-17)은 바르는 방법을 다뤘고, 이번에는 성분 자체(2%와 4% 처방 차이, 사용 기간)를 다룰 수 있습니다.",
-      "pharmacist_angle": "허가사항에 있는 사용 기간 제한, 외인성 조갈증(오히려 검어짐), 과산화벤조일과 함께 바를 때 생기는 착색 같은 경고를 짚습니다. 트레티노인과 함께 쓰는 처방 조합과도 비교합니다.",
-      "title_idea": "히드로퀴논 2%, 두 달 넘게 발라도 그대로라면 멈추라는 신호입니다",
+      "pharma_value": 3,
+      "trend_key": "감태",
+      "why_now": "제철인 감태를 김 대신 김밥에 쓰라는 기사가 나왔습니다. 감태 추출물(플로로탄닌)은 수면 개선 기능성 원료로도 팔리고 있어서, 음식으로서의 감태와 건강기능식품 원료로서의 감태가 함께 검색되는 주제입니다.",
+      "pharmacist_angle": "해조류인 만큼 요오드 양이 많아 갑상선 질환자나 레보티록신을 먹는 사람에게 어떤 의미인지, 수면 기능성으로 인정받은 근거의 수준이 어느 정도인지 짚을 수 있습니다.",
+      "title_idea": "감태 효능, 갑상선약 드시는 분이 김 대신 매일 말아 드신다면",
       "already_covered": false,
       "covered_posts": [],
       "source_headlines": [
-        "일동제약, 기미·주근깨 치료제 '멜로덤크림 2%' 출시"
+        "김 대신 ‘감태’로 김밥 말아 보세요… 풍미·건강 두 마리 토끼 잡습..."
       ],
-      "keyword_ai": "히드로퀴논",
+      "keyword_ai": "감태",
       "grounded_by": "search_term",
       "search_term_volumes": {
-        "히드로퀴논 크림": 490,
-        "멜로덤크림": 280,
-        "기미크림 히드로퀴논": 20,
-        "히드로퀴논": 1590
+        "감태 효능": 4960,
+        "감태 요오드": 20,
+        "감태 추출물": 850,
+        "감태": 22190
       },
-      "news_count": 1124,
+      "news_count": 21069,
       "news_headlines": [
         {
-          "title": "일동제약, 히드로퀴논 함유 색소 침착 치료제 '멜로덤 크림 2%' 출시",
-          "link": "https://www.pharmnews.com/news/articleView.html?idxno=309045",
-          "date": "Thu, 17 Dec 2026 13:28:00 +0900"
+          "title": "김 대신 ‘감태’로 김밥 말아 보세요… 풍미·건강 두 마리 토끼 잡습...",
+          "link": "https://n.news.naver.com/mnews/article/346/0000120570?sid=103",
+          "date": "Fri, 18 Dec 2026 04:31:00 +0900"
         },
         {
-          "title": "일동제약, 기미·주근깨 치료제 '멜로덤크림 2%' 출시",
-          "link": "https://n.news.naver.com/mnews/article/421/0009350880?sid=103",
-          "date": "Thu, 17 Dec 2026 13:56:00 +0900"
+          "title": "[르포]&quot;오전 7시부터 줄 섰다&quot;…앱 밖으로 나온 컬리푸드페스타",
+          "link": "https://n.news.naver.com/mnews/article/018/0006427083?sid=101",
+          "date": "Thu, 17 Dec 2026 15:24:00 +0900"
         },
         {
-          "title": "일동제약, 기미·색소침착 치료제 '멜로덤 크림 2%' 출시",
-          "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7199363",
-          "date": "Thu, 17 Dec 2026 13:42:00 +0900"
+          "title": "&quot;면수 버리면 불법&quot; 파브리·김 도슨트까지…컬리푸드페스타 [현장+]",
+          "link": "https://n.news.naver.com/mnews/article/293/0000094973?sid=101",
+          "date": "Thu, 17 Dec 2026 15:40:00 +0900"
         }
       ],
       "search_trend": {
-        "change_rate": 0.0,
+        "change_rate": 9.8,
         "direction": "유지",
-        "weekly_avg": 0.0
+        "weekly_avg": 76.2
       },
       "expert_gap": {
-        "total_blogs": 9012,
-        "expert_blogs": 2694,
-        "gap_ratio": 3.3,
-        "label": "보통"
+        "total_blogs": 737324,
+        "expert_blogs": 3426,
+        "gap_ratio": 215.2,
+        "label": "전문가 갭 큼"
       },
-      "search_volume": 1590,
-      "comp_idx": "낮음",
-      "pharma_value_calc": 5.0,
+      "search_volume": 22190,
+      "comp_idx": "높음",
+      "pharma_value_calc": 3.9,
       "serp": {
-        "checked_at": "2026-12-17T09:02:49.862Z",
+        "checked_at": "2026-12-17T20:23:04.636Z",
         "status": 200,
         "blog_top": [
           {
-            "blog": "gunbo-blog",
-            "age_days": 0,
-            "title": "일동제약, 기미·색소침착 치료제 '멜로덤 크림 2%' 출시"
-          },
-          {
-            "blog": "sarangyaksa",
-            "age_days": 14,
-            "title": "도미나 vs 멜라노사 vs 멜라토닝 크림 비교 : 히드로퀴논 2% vs 4% 선택 가이드"
-          },
-          {
-            "blog": "pianojm1004",
+            "blog": "originutri",
             "age_days": 1,
-            "title": "기미 잡티 고민, 멜라노사 크림 - 히드로퀴논 4% 효능부터 부작용, 2~3개월 휴지기까지"
+            "title": "누워도 한참 뒤척인다면, 감태 효능은 반찬과 추출물이 다르다"
           },
           {
-            "blog": "podo22p",
-            "age_days": 21,
-            "title": "약국 기미크림 왜 이렇게 많아졌을까? 히드로퀴논 2% vs 4% 고르는 법 (도미나·멜라노사·멜라토닝)"
+            "blog": "yuyuo_d",
+            "age_days": 5,
+            "title": "감태 효능 먹는법, 겨울에 챙겨 먹으면 좋은 해조류"
           },
           {
-            "blog": "sinilpharm_official",
-            "age_days": 3,
-            "title": "[멜라루체크림] 약국 색소침착 크림｜기미, 주근깨 고민이라면? 히드로퀴논 2%로 관리"
+            "blog": "happy_pumpkin_vine",
+            "age_days": 0,
+            "title": "김처럼 먹는 감태, 수면에 좋을까? 식탁용 감태(가시파래) 효능·부작용·섭취 주의사항"
+          },
+          {
+            "blog": "readji_book",
+            "age_days": 1,
+            "title": "파래, 매생이인 줄 알았는데 감태? 해양수산부 자료가 짚은 '이 굵기' 하나로 갈린다"
+          },
+          {
+            "blog": "cocos_fridge",
+            "age_days": 1,
+            "title": "감태김과 일반 김, 바다 향과 씹는 맛이 다른 이유"
+          },
+          {
+            "blog": "nutri-note",
+            "age_days": 1,
+            "title": "감태 효능, 요오드 걱정 없이 먹어도 될까? 섭취량·부작용 정리"
+          },
+          {
+            "blog": "yuhanmedics",
+            "age_days": 1,
+            "title": "암 환자에 유익한 감태 조리법"
           }
         ],
-        "median_age_days": 3,
+        "median_age_days": 1,
         "fresh_30d": 5,
         "my_rank": null,
-        "first_blog_y": 5106,
-        "shop_y": null,
-        "ad_y": null,
-        "shop_above_blog": false
+        "first_blog_y": 9190,
+        "shop_y": 633,
+        "ad_y": 999,
+        "shop_above_blog": true
       },
-      "position_mult": 0.95,
-      "opportunity_score": 7.6,
-      "opportunity_label": "💎황금(수요多·경쟁低)",
+      "position_mult": 0.92,
+      "opportunity_score": 7.8,
+      "opportunity_label": "포화(경쟁 높음)",
       "news_recency": {},
-      "score": 8.7,
+      "score": 9.0,
       "consecutive_days": 1,
       "previously_written": false,
       "days_since_written": null,
@@ -483,326 +153,663 @@
       "novelty_mult": 1.15,
       "is_new_topic": true,
       "persistence_mult": 1.0,
+      "rank": 1
+    },
+    {
+      "keyword": "칡즙 효능",
+      "entity": "칡",
+      "search_terms": [
+        "칡즙 효능",
+        "칡즙 부작용",
+        "칡즙 갱년기"
+      ],
+      "track": "검색형",
+      "source": "shopping",
+      "category": "영양제·성분",
+      "pharma_value": 3,
+      "trend_key": "칡",
+      "why_now": "쇼핑 인기검색어 74위의 상위권인데 블로그에서는 칡즙을 다룬 적이 없습니다. 칡뿌리는 갈근탕 글에서 약재로만 언급했습니다. 숙취와 갱년기에 좋다고 알려져 꾸준히 찾는 식품입니다.",
+      "pharmacist_angle": "칡의 이소플라본(푸에라린 등)이 에스트로겐처럼 작용할 수 있어서, 유방암 병력이 있거나 호르몬 치료 중인 사람에게 주의가 필요하다는 점을 짚을 수 있습니다. 숙취 효과는 사람 근거가 약하다는 점도 다룹니다.",
+      "title_idea": "칡즙, 갱년기에 좋다는 성분이 유방암 치료 중인 분께는 걸립니다",
+      "already_covered": false,
+      "covered_posts": [],
+      "source_headlines": [],
+      "keyword_ai": "칡즙",
+      "grounded_by": "search_term",
+      "search_term_volumes": {
+        "칡즙 효능": 9870,
+        "칡즙 부작용": 20,
+        "칡즙 갱년기": 20,
+        "칡즙": 6400
+      },
+      "news_count": 648,
+      "news_headlines": [
+        {
+          "title": "파머대디 칡즙, &quot;강원도 암칡만을 갈아 넣어 높은 효능 담아&quot;",
+          "link": "http://www.joynews24.com/view/1310423",
+          "date": "Mon, 26 Oct 2020 10:41:00 +0900"
+        },
+        {
+          "title": "파머대디, 칡즙의 효능 위해 원료 공급부터 배송까지 원스톱 진행",
+          "link": "https://news.mtn.co.kr/newscenter/news_viewer.mtn?gidx=2020101516341690207",
+          "date": "Thu, 15 Oct 2020 16:41:00 +0900"
+        },
+        {
+          "title": "갱년기에 좋은 음식으로 알려진 에스트로겐이 풍부한 칡즙 효능과 부작...",
+          "link": "http://www.gokorea.kr/news/articleView.html?idxno=234372",
+          "date": "Thu, 13 Jun 2019 17:16:00 +0900"
+        }
+      ],
+      "search_trend": {
+        "change_rate": -11.7,
+        "direction": "하락",
+        "weekly_avg": 52.3
+      },
+      "expert_gap": {
+        "total_blogs": 32603,
+        "expert_blogs": 428,
+        "gap_ratio": 76.0,
+        "label": "전문가 갭 큼"
+      },
+      "search_volume": 9870,
+      "comp_idx": "높음",
+      "pharma_value_calc": 3.9,
+      "serp": {
+        "checked_at": "2026-12-17T20:22:51.015Z",
+        "status": 200,
+        "blog_top": [
+          {
+            "blog": "ykcompany0501",
+            "age_days": 28,
+            "title": "칡효능과 부작용, 칡차 티백으로 먹는방법"
+          },
+          {
+            "blog": "multizzang2",
+            "age_days": 5,
+            "title": "칡즙 효능 4가지 \"갱년기에 좋은 줄만 알았는데?\" 알고 보니"
+          },
+          {
+            "blog": "lightyellow01",
+            "age_days": 4,
+            "title": "명절선물세트 80대할머니선물 지강인 홍삼생알 칡즙효능"
+          },
+          {
+            "blog": "sjch481",
+            "age_days": 47,
+            "title": "2026.11.01."
+          }
+        ],
+        "median_age_days": 28,
+        "fresh_30d": 3,
+        "my_rank": null,
+        "first_blog_y": 7247,
+        "shop_y": 3077,
+        "ad_y": 3379,
+        "shop_above_blog": true
+      },
+      "position_mult": 0.92,
+      "opportunity_score": 7.2,
+      "opportunity_label": "포화(경쟁 높음)",
+      "news_recency": {},
+      "score": 8.3,
+      "consecutive_days": 1,
+      "previously_written": false,
+      "days_since_written": null,
+      "novelty": "새 영역",
+      "suggested_days_2w": 0,
+      "in_deep_dive_roots": false,
+      "shopping_rank": null,
+      "novelty_mult": 1.15,
+      "is_new_topic": true,
+      "persistence_mult": 1.0,
+      "rank": 2
+    },
+    {
+      "keyword": "블랙마카",
+      "entity": "마카",
+      "search_terms": [
+        "블랙마카 효능",
+        "마카 부작용",
+        "마카 아르기닌"
+      ],
+      "track": "검색형",
+      "source": "shopping",
+      "category": "영양제·성분",
+      "pharma_value": 3,
+      "trend_key": "마카",
+      "why_now": "'블랙마카아르기닌'이 481위에서 170위로 올랐습니다. 남성 활력 영양제로 마카와 아르기닌을 함께 넣은 제품이 늘고 있습니다. 블로그에서 아르기닌은 약국 간장약 비교 글로만 다뤘고, 마카는 다룬 적이 없습니다.",
+      "pharmacist_angle": "사람 연구의 규모와 결과를 따지고, 아르기닌이 혈압약·질산염·발기부전약과 함께 쓰일 때 혈압이 더 떨어질 수 있다는 점을 짚을 수 있습니다. 갑상선 질환이 있는 사람의 주의점도 함께 다룹니다.",
+      "title_idea": "블랙마카 아르기닌, 혈압약 드시는 남편분께 사 드리기 전에 확인할 한 가지",
+      "already_covered": false,
+      "covered_posts": [],
+      "source_headlines": [],
+      "keyword_ai": "블랙마카",
+      "grounded_by": "search_term",
+      "search_term_volumes": {
+        "블랙마카 효능": 5750,
+        "마카 부작용": null,
+        "마카 아르기닌": 160,
+        "블랙마카": 13720
+      },
+      "news_count": 3070,
+      "news_headlines": [
+        {
+          "title": "영양별곡, '블랙마카 아르기닌 루비샷' 3차 리뉴얼 출시",
+          "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69192",
+          "date": "Wed, 09 Dec 2026 11:12:00 +0900"
+        },
+        {
+          "title": "담을수록, '홀리데이+세일' 맞아 전 품목 최대 61% 할인",
+          "link": "https://www.enetnews.co.kr/news/articleView.html?idxno=57318",
+          "date": "Thu, 10 Dec 2026 09:14:00 +0900"
+        },
+        {
+          "title": "시그랩, 파라다이스그레인·호로파·블랙마카 배합한 '티맨파워' 출시",
+          "link": "https://www.ikunkang.com/news/articleView.html?idxno=51782",
+          "date": "Tue, 03 Nov 2026 10:28:00 +0900"
+        }
+      ],
+      "search_trend": {
+        "change_rate": -11.3,
+        "direction": "하락",
+        "weekly_avg": 62.6
+      },
+      "expert_gap": {
+        "total_blogs": 70090,
+        "expert_blogs": 1484,
+        "gap_ratio": 47.2,
+        "label": "전문가 갭 큼"
+      },
+      "search_volume": 13720,
+      "comp_idx": "중간",
+      "pharma_value_calc": 3.9,
+      "serp": {
+        "checked_at": "2026-12-17T20:22:30.723Z",
+        "status": 200,
+        "blog_top": [
+          {
+            "blog": "kaze_iro",
+            "age_days": 1,
+            "title": "마카효능 제대로 알기, 남자 여성 다르게 나타날까? 블랙마카 효능과 부작용까지"
+          },
+          {
+            "blog": "nova1979",
+            "age_days": 1,
+            "title": "블랙마카 추천, 젤라틴화 말고 20:1 추출물은 처음 봤어요 | 올데이 블랙마카"
+          },
+          {
+            "blog": "nutri-note",
+            "age_days": 1,
+            "title": "블랙마카 효능, 식약처가 인정한 건 따로 있을까? 섭취량·부작용 정리"
+          },
+          {
+            "blog": "diddusdk224",
+            "age_days": 1,
+            "title": "케어플랜 올데이 프리미엄 블랙마카 1053mg 120정 아르기닌 류신 원료 조합 추천"
+          },
+          {
+            "blog": "aoiaiko",
+            "age_days": 2,
+            "title": "광동블랙마카365, 요즘 활력이 필요했던 나에게(블랙마카후기)"
+          }
+        ],
+        "median_age_days": 1,
+        "fresh_30d": 5,
+        "my_rank": null,
+        "first_blog_y": 9066,
+        "shop_y": 1474,
+        "ad_y": 1754,
+        "shop_above_blog": true
+      },
+      "position_mult": 0.92,
+      "opportunity_score": 7.4,
+      "opportunity_label": "보통",
+      "news_recency": {},
+      "score": 7.4,
+      "consecutive_days": 1,
+      "previously_written": false,
+      "days_since_written": null,
+      "novelty": "기존 영역",
+      "suggested_days_2w": 0,
+      "in_deep_dive_roots": true,
+      "shopping_rank": 128,
+      "novelty_mult": 1.0,
+      "is_new_topic": true,
+      "persistence_mult": 1.0,
+      "rank": 3
+    },
+    {
+      "keyword": "도라지배즙",
+      "entity": "도라지",
+      "search_terms": [
+        "도라지배즙 효능",
+        "도라지 기침",
+        "도라지배즙 당뇨"
+      ],
+      "track": "검색형",
+      "source": "shopping",
+      "category": "소비자건강",
+      "pharma_value": 3,
+      "trend_key": "도라지",
+      "why_now": "도라지배즙이 243위에서 53위로, 배즙이 478위에서 90위로 크게 올랐습니다. 독감이 다시 퍼지면서 기침이 나는 집에서 찾는 것으로 보입니다. 도라지정과 글(11-11)은 명절 선물이 주제여서 기침에 쓰는 쪽은 새 영역입니다.",
+      "pharmacist_angle": "도라지 사포닌이 가래를 묽게 한다는 근거와 시판 진액 한 포의 당 함량을 함께 봅니다. 기침이 3주 넘게 이어지거나 열이 나면 즙이 아니라 진료가 먼저라는 기준을 이미 쓴 기침 글들과 연결할 수 있습니다.",
+      "title_idea": "도라지배즙, 기침하는 아이에게 하루 세 포 주고 계셨다면 당부터 세어 보세요",
+      "already_covered": false,
+      "covered_posts": [
+        "도라지정과, 당뇨 있는 부모님 명절 선물로 고르고 계셨다면"
+      ],
+      "source_headlines": [
+        "독감 다시 확산하자 유산균도 달라졌다…6000억원대 시장, 균수보다 생..."
+      ],
+      "keyword_ai": "도라지배즙",
+      "grounded_by": "search_term",
+      "search_term_volumes": {
+        "도라지배즙 효능": 1270,
+        "도라지 기침": 40,
+        "도라지배즙 당뇨": 20,
+        "도라지배즙": 10870
+      },
+      "news_count": 7754,
+      "news_headlines": [
+        {
+          "title": "전남광주농기원, 무도라지즙·진액스틱 개발",
+          "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000088830",
+          "date": "Wed, 02 Dec 2026 09:43:00 +0900"
+        },
+        {
+          "title": "전남광주농기원, 무도라지즙·진액스틱 개발…기술이전 추진",
+          "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4122312",
+          "date": "Wed, 02 Dec 2026 09:14:00 +0900"
+        },
+        {
+          "title": "전남광주농기원, 무도라지즙·진액스틱 개발...기술이전 추진",
+          "link": "https://n.news.naver.com/mnews/article/660/0000122699?sid=102",
+          "date": "Wed, 02 Dec 2026 10:39:00 +0900"
+        }
+      ],
+      "search_trend": {
+        "change_rate": -14.7,
+        "direction": "하락",
+        "weekly_avg": 48.3
+      },
+      "expert_gap": {
+        "total_blogs": 207263,
+        "expert_blogs": 2035,
+        "gap_ratio": 101.8,
+        "label": "전문가 갭 큼"
+      },
+      "search_volume": 10870,
+      "comp_idx": "높음",
+      "pharma_value_calc": 3.9,
+      "serp": {
+        "checked_at": "2026-12-17T20:22:44.235Z",
+        "status": 200,
+        "blog_top": [
+          {
+            "blog": "e_qde2_m",
+            "age_days": 0,
+            "title": "물 없이 통으로 갈아 만든 도라지배즙 아이용 30포 한 달 사용기"
+          },
+          {
+            "blog": "supersavzak",
+            "age_days": 1,
+            "title": "연말단체선물 추천 고급스러운 보자기 포장의 지강인 도라지배즙"
+          },
+          {
+            "blog": "luko8mar",
+            "age_days": 1,
+            "title": "배도라지스틱 가방에 한 포씩 챙기기 쉬운 브리드타임 도라지배즙 사용 후기"
+          },
+          {
+            "blog": "thdgk8406",
+            "age_days": 1,
+            "title": "아기 도라지배즙 추천 지강인, 도라지추출물 82%인데도 안 쓴 겨울철 필수템"
+          },
+          {
+            "blog": "qp929",
+            "age_days": 1,
+            "title": "예진원 국내산 도라지배즙 환절기 목 관리 내돈내산 찐후기"
+          }
+        ],
+        "median_age_days": 1,
+        "fresh_30d": 5,
+        "my_rank": null,
+        "first_blog_y": 10108,
+        "shop_y": 1222,
+        "ad_y": 1609,
+        "shop_above_blog": true
+      },
+      "position_mult": 0.92,
+      "opportunity_score": 7.2,
+      "opportunity_label": "포화(경쟁 높음)",
+      "news_recency": {},
+      "score": 7.2,
+      "consecutive_days": 1,
+      "previously_written": true,
+      "days_since_written": 37,
+      "novelty": "기존 영역",
+      "suggested_days_2w": 0,
+      "in_deep_dive_roots": true,
+      "shopping_rank": 53,
+      "novelty_mult": 1.0,
+      "is_new_topic": true,
+      "persistence_mult": 1.0,
       "rank": 4
     },
     {
-      "keyword": "간영양제",
-      "entity": "간영양제",
+      "keyword": "라이신 영양제",
+      "entity": "라이신",
       "search_terms": [
-        "간영양제 추천",
-        "간에 좋은 영양제",
-        "간영양제 성분"
+        "라이신 효능",
+        "라이신 부작용",
+        "라이신 영양제"
       ],
       "track": "검색형",
       "source": "shopping",
       "category": "영양제·성분",
       "pharma_value": 4,
-      "trend_key": "간영양제",
-      "why_now": "'간영양제'가 73위로 올랐고 '간에좋은영양제'(40위), '간약추천'(89위)도 상위권입니다. 연말 술자리 시즌이고, 같은 주제의 약사 칼럼 기사도 나왔습니다.",
-      "pharmacist_angle": "밀크씨슬, UDCA, 비타민B군, 아르기닌이 각각 무엇을 겨냥하는지 한 장으로 나눠 보여 줍니다. 연말 숙취와 지방간 걱정, 간 수치 이상처럼 상황별로 무엇을 먼저 할지를 정리합니다.",
-      "title_idea": "간영양제, 연말에 한 통 사기 전 병원 약사가 세 갈래로 나눠 봅니다",
+      "trend_key": "라이신",
+      "why_now": "쇼핑 인기검색어에서 295위에서 124위로 올랐고, 상위권 목록에도 있는데 블로그에서는 아직 다룬 적이 없습니다. 중국 바이오 발효 뉴스에서도 라이신 생산량이 언급됐습니다. 입술 물집(헤르페스) 예방이나 탈모에 좋다는 말 때문에 찾는 사람이 많은 성분입니다.",
+      "pharmacist_angle": "입술 물집 재발 예방 근거는 용량과 연구에 따라 엇갈립니다. 실제 치료제인 아시클로버 계열 연고·알약과 쓰임이 어떻게 다른지, 신장 기능이 떨어진 사람이나 칼슘 보충제를 함께 먹는 사람이 주의할 점을 짚을 수 있습니다.",
+      "title_idea": "라이신, 입술 물집 날 때마다 몇 알 더 드시고 계셨다면",
       "already_covered": false,
-      "covered_posts": [
-        "[약 고르기 28편] 약국피로회복제, 간 영양제 두 통째인데 피로가 그대로라면"
-      ],
+      "covered_posts": [],
       "source_headlines": [
-        "간 영양제, 많이 먹을수록 좋을까?… 약사가 알려주는 성분보다 중요한..."
+        "中 바이오 제조 산업 251조원 돌파…글로벌 생산기지 입지 강화"
       ],
-      "keyword_ai": "간영양제",
+      "keyword_ai": "라이신",
       "grounded_by": "search_term",
       "search_term_volumes": {
-        "간영양제 추천": 1020,
-        "간에 좋은 영양제": 5710,
-        "간영양제 성분": 20,
-        "간영양제": 13640
+        "라이신 효능": 1660,
+        "라이신 부작용": 80,
+        "라이신 영양제": 3270,
+        "라이신": 4250
       },
-      "news_count": 29949,
+      "news_count": 402,
       "news_headlines": [
         {
-          "title": "영양제만 믿다간 큰코다친다…무릎 통증 잡는 진짜 비결은?",
-          "link": "https://n.news.naver.com/mnews/article/081/0003709379?sid=102",
-          "date": "Wed, 16 Dec 2026 13:21:00 +0900"
+          "title": "전문 의료진이 공동개발한 영양제 '헬르엔'... 소비자 수요 이어져 5차 ...",
+          "link": "https://www.ikunkang.com/news/articleView.html?idxno=51967",
+          "date": "Fri, 04 Dec 2026 14:44:00 +0900"
         },
         {
-          "title": "영양제, 많이 먹으면 좋은 줄 알았는데…이 장기에는 치명적 [김효경의...",
-          "link": "https://n.news.naver.com/mnews/article/119/0003166342?sid=103",
-          "date": "Tue, 15 Dec 2026 04:00:00 +0900"
+          "title": "대상펫라이프, '2026 케이펫페어 부산 시즌2' 참가",
+          "link": "http://www.finomy.com/news/articleView.html?idxno=269561",
+          "date": "Thu, 10 Dec 2026 17:32:00 +0900"
         },
         {
-          "title": "피로 풀려고 영양제 먹었는데 '간손상'?…간수치 오르는 이유는",
-          "link": "https://n.news.naver.com/mnews/article/008/0005454391?sid=103",
-          "date": "Sat, 12 Dec 2026 09:30:00 +0900"
+          "title": "대상펫라이프, 11~13일 부산 케이펫페어 참가…신제품 선보여",
+          "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=306849",
+          "date": "Thu, 10 Dec 2026 09:38:00 +0900"
         }
       ],
       "search_trend": {
-        "change_rate": 0.0,
-        "direction": "유지",
-        "weekly_avg": 0.0
+        "change_rate": 23.1,
+        "direction": "상승",
+        "weekly_avg": 50.5
       },
       "expert_gap": {
-        "total_blogs": 4081173,
-        "expert_blogs": 156311,
-        "gap_ratio": 26.1,
+        "total_blogs": 70931,
+        "expert_blogs": 3176,
+        "gap_ratio": 22.3,
         "label": "전문가 부족"
       },
-      "search_volume": 13640,
+      "search_volume": 3270,
       "comp_idx": "높음",
       "pharma_value_calc": 4.4,
       "serp": {
-        "checked_at": "2026-12-17T09:03:05.040Z",
+        "checked_at": "2026-12-17T20:22:16.303Z",
         "status": 200,
         "blog_top": [
           {
-            "blog": "rose2000m",
-            "age_days": 0,
-            "title": "밀크씨슬 효능, 간에 좋은 영양제로 불리는 이유"
+            "blog": "multizzang2",
+            "age_days": 2,
+            "title": "헤르페스 2형 성병? 1형 차이, 라이신 영양제 후기"
+          },
+          {
+            "blog": "nutri-note",
+            "age_days": 1,
+            "title": "라이신 영양제, 아르기닌이랑 같이 먹어도 될까? 섭취량·부작용 정리"
+          },
+          {
+            "blog": "kdy610410",
+            "age_days": 2,
+            "title": "헤르톡스 라이신 내돈내산 후기 입술포진 입술물집 관리하려고 구매한 L-라이신영양제"
+          },
+          {
+            "blog": "2842482",
+            "age_days": 28,
+            "title": "라이신 영양제, 입술 물집이 자주 생기는 사람이 기대할 수 있는 범위"
+          },
+          {
+            "blog": "csh12881",
+            "age_days": 28,
+            "title": "헤르톡스 헤르페스 수포 고민으로 알아본 L-라이신 영양 관리 후기"
           }
         ],
-        "median_age_days": 0,
-        "fresh_30d": 1,
+        "median_age_days": 2,
+        "fresh_30d": 5,
         "my_rank": null,
-        "first_blog_y": 9492,
-        "shop_y": 1927,
-        "ad_y": 120,
+        "first_blog_y": 8235,
+        "shop_y": 139,
+        "ad_y": 546,
         "shop_above_blog": true
       },
       "position_mult": 0.92,
-      "opportunity_score": 8.4,
+      "opportunity_score": 7.1,
       "opportunity_label": "포화(경쟁 높음)",
       "news_recency": {},
-      "score": 8.4,
+      "score": 7.1,
       "consecutive_days": 1,
-      "previously_written": true,
-      "days_since_written": 17,
-      "novelty": "기존 영역",
-      "suggested_days_2w": 2,
+      "previously_written": false,
+      "days_since_written": null,
+      "novelty": "새 영역(다시 제안)",
+      "suggested_days_2w": 3,
       "in_deep_dive_roots": false,
-      "shopping_rank": 73,
+      "shopping_rank": 124,
       "novelty_mult": 1.0,
       "is_new_topic": true,
       "persistence_mult": 1.0,
       "rank": 5
     },
     {
-      "keyword": "파로효소",
-      "entity": "파로효소",
+      "keyword": "천마 효능",
+      "entity": "천마",
       "search_terms": [
-        "파로효소",
-        "파로효소 효능",
-        "카무트효소 파로효소 차이"
+        "천마 효능",
+        "천마 부작용",
+        "천마지황 효능"
       ],
       "track": "검색형",
       "source": "shopping",
       "category": "영양제·성분",
       "pharma_value": 3,
-      "trend_key": "곡물효소",
-      "why_now": "'100만파로효소'가 쇼핑 11위로 최상위권인데 블로그에서 아직 다루지 않았습니다. 카무트효소 글이 이미 있어서 이어 쓰기 쉽습니다.",
-      "pharmacist_angle": "'100만 역가'라는 효소 단위가 무엇을 재는 숫자인지, 그리고 단백질인 효소가 위산을 지난 뒤 어떻게 되는지를 약물전달 관점에서 설명합니다.",
-      "title_idea": "파로효소 100만 역가, 그 숫자는 몸속이 아니라 시험관에서 잰 값입니다",
+      "trend_key": "천마",
+      "why_now": "쇼핑 인기검색어에서 206위에서 112위로 올랐습니다. 천마와 지황을 섞은 한방 진액 계열로 보이며, 부모님 선물용으로 연말에 찾는 사람이 늘 때입니다. 블로그에서 천마와 지황은 아직 한 번도 다루지 않았습니다.",
+      "pharmacist_angle": "천마는 어지럼·두통에 쓰는 한약재인데, 진액 제품은 '어지럼에 좋다'는 이미지로 팔립니다. 부모님의 어지럼이 혈압약이나 기립성 저혈압 때문일 수 있다는 점, 숙지황이 위장이 약한 사람에게 맞지 않을 수 있다는 점을 짚을 수 있습니다.",
+      "title_idea": "천마 효능, 어지러운 부모님께 진액부터 드리기 전에 혈압약 봉투를 보세요",
       "already_covered": false,
       "covered_posts": [],
       "source_headlines": [],
-      "keyword_ai": "파로효소",
+      "keyword_ai": "천마지황",
       "grounded_by": "search_term",
       "search_term_volumes": {
-        "파로효소": 13500,
-        "파로효소 효능": 4690,
-        "카무트효소 파로효소 차이": 30
+        "천마 효능": 3730,
+        "천마 부작용": 130,
+        "천마지황 효능": 190,
+        "천마지황": 620
       },
-      "news_count": 714,
+      "news_count": 1227,
       "news_headlines": [
         {
-          "title": "엘리큐어, ‘허브이오 파로 효소’ 인체적용 연구계획 IRB 승인",
-          "link": "https://n.news.naver.com/mnews/article/366/0001212031?sid=101",
-          "date": "Wed, 16 Dec 2026 11:10:00 +0900"
+          "title": "이원택 전북지사, 무주 천마·반딧불 사과 현장 점검…농업인 소통 강화",
+          "link": "http://www.jeollailbo.com/news/articleView.html?idxno=814164",
+          "date": "Tue, 20 Oct 2026 13:58:00 +0900"
         },
         {
-          "title": "그레인온, '파로' 유래 식이섬유 소재 美 FDA 통보 절차 완료…미국 시...",
-          "link": "https://n.news.naver.com/mnews/article/015/0005363240?sid=101",
-          "date": "Tue, 08 Dec 2026 11:26:00 +0900"
+          "title": "섬장 오용환 '천마사향과 마시는 낫또' 펴내",
+          "link": "http://www.gndomin.com/news/articleView.html?idxno=494349",
+          "date": "Tue, 27 Oct 2026 17:55:00 +0900"
         },
         {
-          "title": "‘포켓 양배추환·파로효소’가 2000원… 하이생, 서울숲 플리마켓 참가",
-          "link": "https://n.news.naver.com/mnews/article/081/0003694152?sid=102",
-          "date": "Fri, 30 Oct 2026 09:37:00 +0900"
+          "title": "무주천마사업단, 유튜브 채널과 협업 통해 ‘천마’ 알리기 나서",
+          "link": "http://www.segyebiz.com/newsView/20250613512912?OutUrl=naver",
+          "date": "Fri, 13 Jun 2025 16:48:00 +0900"
         }
       ],
       "search_trend": {
-        "change_rate": -11.7,
-        "direction": "하락",
-        "weekly_avg": 72.7
+        "change_rate": 71.0,
+        "direction": "급상승",
+        "weekly_avg": 55.4
       },
       "expert_gap": {
-        "total_blogs": 10661,
-        "expert_blogs": 260,
-        "gap_ratio": 40.8,
+        "total_blogs": 35512,
+        "expert_blogs": 842,
+        "gap_ratio": 42.1,
         "label": "전문가 갭 큼"
       },
-      "search_volume": 13500,
+      "search_volume": 3730,
       "comp_idx": "높음",
       "pharma_value_calc": 3.9,
       "serp": {
-        "checked_at": "2026-12-17T09:02:28.869Z",
+        "checked_at": "2026-12-17T20:22:23.732Z",
         "status": 200,
         "blog_top": [
           {
-            "blog": "plm3334",
+            "blog": "smjaseng00",
             "age_days": 14,
-            "title": "그레인온 골드 파로효소 캡슐레이션 장까지효소 요즘 챙기는 이너뷰티"
+            "title": "천마 효능, 어떤 점이 알려져 있을까요? 섭취 전 확인할 사항"
           },
           {
-            "blog": "endless13",
-            "age_days": 7,
-            "title": "그레인온 골드 파로효소 캡슐레이션 효소, 나의 식사루틴!"
+            "blog": "wednesdxx",
+            "age_days": 66,
+            "title": "2026.10.13."
           },
           {
-            "blog": "kes434",
-            "age_days": 14,
-            "title": "식후 루틴 추천, 그레인온 골드 파로효소 캡슐레이션 고소한 고구마맛 후기~"
-          },
-          {
-            "blog": "yanghyeri89",
-            "age_days": 28,
-            "title": "밥 먹고 나면 하나씩, 그레인온 골드 파로효소 캡슐레이션 효소 챙기는 요즘"
-          },
-          {
-            "blog": "ideal_piano",
-            "age_days": 21,
-            "title": "발효효소 추천! 엄마가 1년 넘게 챙긴 그레인온 골드 파로효소 캡슐레이션, 효소효능·기능"
-          },
-          {
-            "blog": "modern_archive28",
-            "age_days": null,
-            "title": "파로 효소 효능 궁금하다면 파로 곡물과 뭐가 다른지 확인"
-          },
-          {
-            "blog": "red_anne_hdmr",
-            "age_days": 0,
-            "title": "[유산균효소/그레인온/파로효소레드캡슐레이션/이지혜유산균/골드파로효소]"
+            "blog": "dlwjdwn1101",
+            "age_days": 71,
+            "title": "2026.10.08."
           }
         ],
-        "median_age_days": 14,
-        "fresh_30d": 5,
+        "median_age_days": 66,
+        "fresh_30d": 1,
         "my_rank": null,
-        "first_blog_y": 7363,
-        "shop_y": 1488,
-        "ad_y": 1955,
-        "shop_above_blog": true
+        "first_blog_y": 4391,
+        "shop_y": null,
+        "ad_y": null,
+        "shop_above_blog": false
       },
-      "position_mult": 0.92,
-      "opportunity_score": 7.4,
+      "position_mult": 1.0,
+      "opportunity_score": 7.0,
       "opportunity_label": "포화(경쟁 높음)",
       "news_recency": {},
-      "score": 7.4,
+      "score": 7.0,
       "consecutive_days": 1,
       "previously_written": false,
       "days_since_written": null,
       "novelty": "새 영역(다시 제안)",
-      "suggested_days_2w": 2,
+      "suggested_days_2w": 1,
       "in_deep_dive_roots": false,
-      "shopping_rank": 206,
+      "shopping_rank": null,
       "novelty_mult": 1.0,
       "is_new_topic": true,
       "persistence_mult": 1.0,
       "rank": 6
     },
     {
-      "keyword": "호로파 효능",
-      "entity": "호로파",
+      "keyword": "콜린",
+      "entity": "콜린",
       "search_terms": [
-        "호로파 효능",
-        "호로파 추출물",
-        "호로파 부작용"
+        "콜린 효능",
+        "콜린 많은 음식",
+        "콜린 영양제"
       ],
       "track": "검색형",
-      "source": "shopping",
+      "source": "news",
       "category": "영양제·성분",
-      "pharma_value": 4,
-      "trend_key": "호로파",
-      "why_now": "'호로파추출물900'이 쇼핑 상위권(123위)인데 블로그에서 한 번도 다루지 않았습니다. 혈당과 남성 활력, 수유 쪽으로 팔리는 성분이어서 검색 수요가 꾸준합니다.",
-      "pharmacist_angle": "혈당 시험의 용량(씨앗 가루 g 단위)과 추출물 900mg의 차이를 비교합니다. 당뇨약과 같이 먹을 때의 저혈당 위험, 땅콩·콩 알레르기와의 교차반응도 짚습니다.",
-      "title_idea": "호로파 추출물, 혈당 연구 속 용량은 캡슐 몇 알이었을까",
+      "pharma_value": 3,
+      "trend_key": "콜린",
+      "why_now": "60대 이상에게 달걀을 권하며 뇌 건강 성분으로 콜린을 내세운 기사가 나왔습니다. 콜린알포세레이트가 급여에서 빠진 이슈와 이어지는 성분인데, 블로그에서는 아직 다루지 않았습니다.",
+      "pharmacist_angle": "음식에 든 콜린과 전문의약품 콜린알포세레이트(글리아티린 계열)의 차이, 치매 예방 근거의 한계를 짚습니다. 콜린이 장에서 TMAO로 바뀌는 문제도 다룰 수 있습니다.",
+      "title_idea": "콜린, 달걀 한 개와 처방 뇌영양제 한 알은 같은 이야기가 아닙니다",
       "already_covered": false,
       "covered_posts": [],
-      "source_headlines": [],
-      "keyword_ai": "호로파",
+      "source_headlines": [
+        "“60대 이상이면 꼭 먹어라”… 눈·뇌·근육 모두에 좋은 ‘식재료’ ..."
+      ],
+      "keyword_ai": "콜린",
       "grounded_by": "search_term",
       "search_term_volumes": {
-        "호로파 효능": 1820,
-        "호로파 추출물": 50,
-        "호로파 부작용": 50,
-        "호로파": 1790
+        "콜린 효능": 200,
+        "콜린 많은 음식": 70,
+        "콜린 영양제": 920,
+        "콜린": 3160
       },
-      "news_count": 164,
+      "news_count": 131553,
       "news_headlines": [
         {
-          "title": "&quot;흑삼·호로파, 남성갱년기에 효능&quot;",
-          "link": "https://n.news.naver.com/mnews/article/277/0003632201?sid=101",
-          "date": "Tue, 24 Nov 2015 11:00:00 +0900"
+          "title": "글항아리 이은혜 &quot;평생 속죄&quot;…AI 번역 논란에 &quot;이번 책 단 한 번&quot;",
+          "link": "https://n.news.naver.com/mnews/article/003/0014380079?sid=103",
+          "date": "Sun, 13 Dec 2026 11:45:00 +0900"
         },
         {
-          "title": "식품·조미료·의약품에 널리 쓰이는 호로파…효능은?",
-          "link": "http://www.asiatoday.co.kr/view.php?key=20160414002208359",
-          "date": "Thu, 14 Apr 2016 22:20:00 +0900"
+          "title": "“60대 이상이면 꼭 먹어라”… 눈·뇌·근육 모두에 좋은 ‘식재료’ ...",
+          "link": "https://n.news.naver.com/mnews/article/346/0000120563?sid=103",
+          "date": "Fri, 18 Dec 2026 01:01:00 +0900"
         },
         {
-          "title": "[대학人] (40) &quot;호로파를 아세요?&quot;…국제논문 써낸 한의과 학생들",
-          "link": "https://n.news.naver.com/mnews/article/001/0014262591?sid=102",
-          "date": "Sun, 15 Oct 2023 07:00:00 +0900"
+          "title": "콜린알포 환수계약 무효소송 2심 선고, 결국 해 넘긴다",
+          "link": "https://www.dailypharm.com/user/news/345851?REFERER=NP",
+          "date": "Thu, 17 Dec 2026 12:02:00 +0900"
         }
       ],
       "search_trend": {
-        "change_rate": -12.1,
-        "direction": "하락",
-        "weekly_avg": 66.3
+        "change_rate": -4.7,
+        "direction": "유지",
+        "weekly_avg": 54.9
       },
       "expert_gap": {
-        "total_blogs": 9611,
-        "expert_blogs": 483,
-        "gap_ratio": 19.9,
-        "label": "전문가 부족"
+        "total_blogs": 479036,
+        "expert_blogs": 11888,
+        "gap_ratio": 40.3,
+        "label": "전문가 갭 큼"
       },
-      "search_volume": 1820,
+      "search_volume": 3160,
       "comp_idx": "높음",
-      "pharma_value_calc": 4.4,
+      "pharma_value_calc": 3.9,
       "serp": {
-        "checked_at": "2026-12-17T09:02:22.027Z",
+        "checked_at": "2026-12-17T20:23:11.696Z",
         "status": 200,
         "blog_top": [
           {
-            "blog": "farody63",
-            "age_days": 2,
-            "title": "아마씨 효능 보려고 가루 먹는 50대 여성, 남편 갱년기는 뭘 챙길까"
+            "blog": "rfiennes",
+            "age_days": 109,
+            "title": "2026.08.31."
           },
           {
-            "blog": "multizzang2",
-            "age_days": 311,
-            "title": "2026.02.10."
-          },
-          {
-            "blog": "gaogirl",
-            "age_days": 323,
-            "title": "2026.01.29."
+            "blog": "amote082044",
+            "age_days": 14,
+            "title": "359. 달걀 한 알의 노른자를 빼놓지 말아야 할 이유??? '콜린과 간 지방 정체 해소·세포막 재생'!!!"
           }
         ],
-        "median_age_days": 311,
+        "median_age_days": 109,
         "fresh_30d": 1,
         "my_rank": null,
-        "first_blog_y": 5278,
+        "first_blog_y": 5391,
         "shop_y": null,
         "ad_y": null,
         "shop_above_blog": false
       },
       "position_mult": 0.95,
-      "opportunity_score": 6.8,
+      "opportunity_score": 6.5,
       "opportunity_label": "포화(경쟁 높음)",
       "news_recency": {},
-      "score": 6.8,
+      "score": 6.5,
       "consecutive_days": 1,
       "previously_written": false,
       "days_since_written": null,
       "novelty": "새 영역(다시 제안)",
-      "suggested_days_2w": 2,
+      "suggested_days_2w": 1,
       "in_deep_dive_roots": false,
       "shopping_rank": null,
       "novelty_mult": 1.0,
@@ -811,170 +818,290 @@
       "rank": 7
     },
     {
-      "keyword": "파랙틴",
-      "entity": "안드로그라피스",
+      "keyword": "황기 효능",
+      "entity": "황기",
       "search_terms": [
-        "파랙틴",
-        "안드로그라피스",
-        "천심련 효능"
+        "황기 효능",
+        "황기 부작용",
+        "황기차"
       ],
       "track": "검색형",
       "source": "shopping",
       "category": "영양제·성분",
-      "pharma_value": 4,
-      "trend_key": "안드로그라피스",
-      "why_now": "'파랙틴'이 134위로 새로 진입했습니다. ParActin은 안드로그라피스(천심련) 추출물의 원료 이름으로 보이며, 감기철 면역과 관절 제품에 쓰입니다. 정체 확인 필요: 국내 제품 원료 표기를 확인해야 합니다.",
-      "pharmacist_angle": "천심련은 감기 증상 시험이 있지만 알레르기 반응, 혈압약·항응고제와의 상호작용 경고가 있습니다. 원료 브랜드 이름과 실제 성분(안드로그라폴라이드 함량)을 구분해 읽는 법을 알려 줍니다.",
-      "title_idea": "파랙틴, 처음 보는 이름인데 성분은 감기 한약재 천심련이었습니다",
+      "pharma_value": 3,
+      "trend_key": "황기",
+      "why_now": "쇼핑 인기검색어 상위권(117위)에 계속 있는데 블로그에서는 다룬 적이 없습니다. 겨울에 삼계탕 재료나 기력 보충용 차로 많이 찾습니다.",
+      "pharmacist_angle": "'면역을 올린다'는 말이 자가면역질환 환자나 면역억제제를 먹는 환자에게는 오히려 걸릴 수 있다는 점, 황기차를 물처럼 매일 마시는 습관에 대해 병원 약사의 관점에서 짚을 수 있습니다.",
+      "title_idea": "황기차, 면역 올린다는 말이 면역억제제 드시는 분께는 반대로 들립니다",
       "already_covered": false,
       "covered_posts": [],
       "source_headlines": [],
-      "keyword_ai": "파랙틴",
+      "keyword_ai": "황기",
       "grounded_by": "search_term",
       "search_term_volumes": {
-        "파랙틴": 2030,
-        "안드로그라피스": 40,
-        "천심련 효능": 260
+        "황기 효능": 8860,
+        "황기 부작용": 280,
+        "황기차": 2940,
+        "황기": 7210
       },
-      "news_count": 174,
+      "news_count": 2940,
       "news_headlines": [
         {
-          "title": "촬영 끝난 드라마도 '광고 무대'로...CJ ENM, 'AI'로 광고 사업 확장",
-          "link": "https://www.techm.kr/news/articleView.html?idxno=157771",
-          "date": "Wed, 25 Nov 2026 14:20:00 +0900"
+          "title": "[르포] 수천 종의 천연물이 신약·화장품으로…강릉 천연물연구소 가보...",
+          "link": "https://www.ajunews.com/view/20261121154257046",
+          "date": "Sun, 22 Nov 2026 15:54:00 +0900"
         },
         {
-          "title": "에이스바이옴 '아나파랙틴', 2026 코리아 러닝 엑스포 참가",
-          "link": "https://www.eroun.net/news/articleView.html?idxno=93864",
-          "date": "Fri, 30 Oct 2026 16:04:00 +0900"
+          "title": "사라지는 약초를 지키는 연구&lt;2&gt;황기",
+          "link": "https://www.farmnmarket.com/news/article.html?no=27791",
+          "date": "Sat, 12 Sep 2026 14:20:00 +0900"
         },
         {
-          "title": "에이스바이옴, '2026 코리아 러닝 엑스포' 참가…아나파랙틴 체험 부스...",
-          "link": "https://www.gukjenews.com/news/articleView.html?idxno=3737561",
-          "date": "Fri, 30 Oct 2026 12:40:00 +0900"
+          "title": "잔뇨감 없이 가뿐하게…'참당귀·황기 전립선 건강의 새 해법",
+          "link": "https://n.news.naver.com/mnews/article/015/0005321968?sid=103",
+          "date": "Tue, 18 Aug 2026 15:45:00 +0900"
         }
       ],
       "search_trend": {
-        "change_rate": 459.4,
-        "direction": "급상승",
-        "weekly_avg": 15.6
+        "change_rate": 1.2,
+        "direction": "유지",
+        "weekly_avg": 34.1
       },
       "expert_gap": {
-        "total_blogs": 1822,
-        "expert_blogs": 60,
-        "gap_ratio": 29.9,
+        "total_blogs": 128692,
+        "expert_blogs": 4314,
+        "gap_ratio": 29.8,
         "label": "전문가 부족"
       },
-      "search_volume": 2030,
-      "comp_idx": "중간",
-      "pharma_value_calc": 4.4,
+      "search_volume": 8860,
+      "comp_idx": "높음",
+      "pharma_value_calc": 3.3,
       "serp": {
-        "checked_at": "2026-12-17T09:02:15.364Z",
+        "checked_at": "2026-12-17T20:22:37.337Z",
         "status": 200,
         "blog_top": [
           {
-            "blog": "llszllnu012",
-            "age_days": 6,
-            "title": "관절영양제 추천 관절건강식품 관절엔 아나파랙틴"
+            "blog": "usjaseng",
+            "age_days": null,
+            "title": "환절기 건강관리, 황기·생강·대추 등 한약재의 효능과 섭취 시 주의사항"
           },
           {
-            "blog": "ddoni_mom",
-            "age_days": 21,
-            "title": "관절 영양제 관절엔 아나파랙틴, 천심련 추출물 효능 알아보고 부모님 선물 후기"
+            "blog": "lee700415",
+            "age_days": 44,
+            "title": "2026.11.04."
           },
           {
-            "blog": "choi__bb",
-            "age_days": 21,
-            "title": "천심련 추출물 파랙틴 효능 관절영양제 관리 방법 후기"
+            "blog": "iskorea-",
+            "age_days": 28,
+            "title": "황기 추출물 효능, 키 크는 영양제에 들어가는 이유"
           },
           {
-            "blog": "ksmiksmi",
-            "age_days": 32,
-            "title": "2026.11.16."
+            "blog": "multizzang2",
+            "age_days": 54,
+            "title": "2026.10.25."
           },
           {
-            "blog": "anarche69",
-            "age_days": 48,
-            "title": "2026.10.31."
-          },
-          {
-            "blog": "n_oo_x",
-            "age_days": 1,
-            "title": "리커버리크림 추천 아나파랙틴 밤 휴대용 필수템"
-          },
-          {
-            "blog": "live1k0",
-            "age_days": 5,
-            "title": "관절건강식품 추천 관절엔 아나파랙틴 섭취후기"
+            "blog": "wednesdxx",
+            "age_days": 28,
+            "title": "제천 약초시장 단골 약재의 정체, 황기효능과 차 마시는 법"
           }
         ],
-        "median_age_days": 21,
-        "fresh_30d": 3,
+        "median_age_days": 44,
+        "fresh_30d": 2,
         "my_rank": null,
-        "first_blog_y": 9401,
-        "shop_y": 2622,
-        "ad_y": 3047,
-        "shop_above_blog": true
+        "first_blog_y": 5375,
+        "shop_y": null,
+        "ad_y": null,
+        "shop_above_blog": false
       },
-      "position_mult": 0.92,
-      "opportunity_score": 6.7,
-      "opportunity_label": "보통",
+      "position_mult": 0.95,
+      "opportunity_score": 6.2,
+      "opportunity_label": "포화(경쟁 높음)",
       "news_recency": {},
-      "score": 6.7,
+      "score": 6.2,
       "consecutive_days": 1,
       "previously_written": false,
       "days_since_written": null,
-      "novelty": "기존 영역",
-      "suggested_days_2w": 0,
-      "in_deep_dive_roots": true,
-      "shopping_rank": 134,
+      "novelty": "새 영역(다시 제안)",
+      "suggested_days_2w": 1,
+      "in_deep_dive_roots": false,
+      "shopping_rank": 117,
       "novelty_mult": 1.0,
       "is_new_topic": true,
       "persistence_mult": 1.0,
       "rank": 8
     },
     {
-      "keyword": "복분자종자유",
-      "entity": "복분자종자유",
+      "keyword": "수면 영양제",
+      "entity": "멜라드림",
       "search_terms": [
-        "복분자종자유",
-        "복분자씨유 효능",
-        "라즈베리씨드오일"
+        "멜라드림",
+        "멜라드림 성분",
+        "수면 영양제"
       ],
       "track": "검색형",
       "source": "shopping",
       "category": "영양제·성분",
-      "pharma_value": 3,
-      "trend_key": "복분자종자유",
-      "why_now": "146위로 새로 진입했습니다. 대마종자유, 보라지유처럼 '씨앗 기름' 캡슐 유행이 이어지는 흐름입니다.",
-      "pharmacist_angle": "주성분이 오메가6(리놀레산)라는 점과 '자외선 차단' 같은 화장품 원료 주장이 먹는 제품으로 넘어온 과정을 짚습니다. 기존 대마종자유 글과 묶을 수 있습니다.",
-      "title_idea": "복분자종자유, 캡슐 속 기름 절반 이상은 식용유에도 있는 지방산입니다",
+      "pharma_value": 2,
+      "trend_key": "멜라드림",
+      "why_now": "쇼핑 인기검색어에 86위로 새로 들어왔습니다. 이름으로 보아 수면 보조 식품으로 짐작되지만 정체 확인이 필요합니다. 멜라토닌이 국내에서 전문의약품이라 '식품 멜라토닌' 계열일 가능성이 있습니다.",
+      "pharmacist_angle": "성분이 확인되면 이미 쓴 식물성 멜라토닌 글(10-07)과 연결합니다. 식품에 실제로 들어 있는 양과 처방 멜라토닌(서방형 2mg)의 차이를 비교할 수 있습니다.",
+      "title_idea": "멜라드림, 상자 뒷면의 멜라토닌 양을 처방약 2mg과 나란히 놓아 보면",
       "already_covered": false,
       "covered_posts": [],
       "source_headlines": [],
-      "keyword_ai": "복분자종자유",
+      "keyword_ai": "멜라드림",
       "grounded_by": "search_term",
       "search_term_volumes": {
-        "복분자종자유": 1320,
-        "복분자씨유 효능": 20,
-        "라즈베리씨드오일": 20
+        "멜라드림": 970,
+        "멜라드림 성분": 20,
+        "수면 영양제": 6520
       },
-      "news_count": 60,
+      "news_count": 9645,
       "news_headlines": [
         {
-          "title": "[2026 한국소비자평가 1위] 혈행·활력 건강식품 브랜드, 더복력",
-          "link": "https://n.news.naver.com/mnews/article/050/0000113328?sid=101",
-          "date": "Tue, 17 Nov 2026 09:01:00 +0900"
+          "title": "[단독]‘서울대’ 간판 단 위바이옴 수험생 두뇌영양제…알고 보니 노인...",
+          "link": "https://n.news.naver.com/mnews/article/018/0006426052?sid=101",
+          "date": "Wed, 16 Dec 2026 08:03:00 +0900"
         },
         {
-          "title": "'더복력' 복분자 '종자유'에 주목… 혈액 건강 원료 차별화 나서",
-          "link": "http://www.bokuennews.com/news/article.html?no=281189",
-          "date": "Mon, 13 Jul 2026 10:16:00 +0900"
+          "title": "직장인 자기계발 지출 연 345만원…AI 공부하고 수영·수면 관리한다",
+          "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065590773233715",
+          "date": "Thu, 17 Dec 2026 14:28:00 +0900"
         },
         {
-          "title": "(주)지앤지365, 혈행관리와 활력회복 돕는 복분자종자유 오일 ‘더복력...",
-          "link": "https://www.livesnews.com/news/article.html?no=55482",
-          "date": "Fri, 17 Oct 2025 17:56:00 +0900"
+          "title": "2027년 직장인 자기계발 예산 연 345만 원…'AI·수영·수면 관리' 뜬다",
+          "link": "https://www.cstimes.com/news/articleView.html?idxno=732425",
+          "date": "Thu, 17 Dec 2026 17:22:00 +0900"
+        }
+      ],
+      "search_trend": {
+        "change_rate": -38.1,
+        "direction": "하락",
+        "weekly_avg": 21.4
+      },
+      "expert_gap": {
+        "total_blogs": 2051813,
+        "expert_blogs": 84568,
+        "gap_ratio": 24.3,
+        "label": "전문가 부족"
+      },
+      "search_volume": 6520,
+      "comp_idx": "중간",
+      "pharma_value_calc": 2.2,
+      "serp": {
+        "checked_at": "2026-12-17T20:22:57.835Z",
+        "status": 200,
+        "blog_top": [
+          {
+            "blog": "mask101",
+            "age_days": 14,
+            "title": "수면영양제 종류 효과 부작용, 멜라토닌은 기능성 인정받았을까?"
+          },
+          {
+            "blog": "originutri",
+            "age_days": 14,
+            "title": "숙면 영양제 고를 때 수면 기능성 인정 원료가 먼저인 이유"
+          },
+          {
+            "blog": "ddoni_mom",
+            "age_days": 28,
+            "title": "수면영양제 고르기 전, 식물성 멜라토닌 성분과 함량을 비교해 본 후기"
+          },
+          {
+            "blog": "hohos87",
+            "age_days": 28,
+            "title": "수면영양제 종류 효과 부작용, 매일 먹어도 괜찮을까?"
+          },
+          {
+            "blog": "alsyffl2",
+            "age_days": 28,
+            "title": "수면 영양제 추천, 슬리플러스 딥 슬립 유자맛 수면음료 선택 후기"
+          },
+          {
+            "blog": "endorphin2_2",
+            "age_days": 1,
+            "title": "️ [연령별 영양제 가이드 ④ 40대 편] \"건강검진 수치가 달라졌다면?\" 40대가 꼭 챙겨야 할 핵심 영."
+          },
+          {
+            "blog": "oksk1018",
+            "age_days": 5,
+            "title": "밤에 눈은 감기는데 머리가 안 꺼진다면? 테아닌·마그네슘·감태추출물 수면·스트레스 영양제 3...."
+          }
+        ],
+        "median_age_days": 28,
+        "fresh_30d": 5,
+        "my_rank": null,
+        "first_blog_y": 8169,
+        "shop_y": 1302,
+        "ad_y": 1669,
+        "shop_above_blog": true
+      },
+      "position_mult": 0.92,
+      "opportunity_score": 3.9,
+      "opportunity_label": "보통",
+      "news_recency": {},
+      "score": 4.5,
+      "consecutive_days": 1,
+      "previously_written": false,
+      "days_since_written": null,
+      "novelty": "새 영역",
+      "suggested_days_2w": 0,
+      "in_deep_dive_roots": false,
+      "shopping_rank": 86,
+      "novelty_mult": 1.15,
+      "is_new_topic": true,
+      "persistence_mult": 1.0,
+      "rank": 9
+    },
+    {
+      "keyword": "안구건조증 오메가3",
+      "entity": "오메가3",
+      "search_terms": [
+        "안구건조증 오메가3",
+        "오메가3 눈 건조",
+        "안구건조증 영양제"
+      ],
+      "track": "검색형",
+      "source": "news",
+      "category": "영양제·성분",
+      "pharma_value": 4,
+      "trend_key": "오메가3",
+      "why_now": "미국 국립안연구소(NEI)가 지원한 임상시험에서 1년간 오메가3를 먹은 사람이 가짜약을 먹은 사람과 큰 차이가 없었다는 기사가 나왔습니다. 오메가3 글은 많지만 모두 함량·형태·상호작용 이야기였고, 눈 건조 효과를 정면으로 다룬 글은 없습니다.",
+      "pharmacist_angle": "가짜약 군도 12.5점 좋아졌다는 숫자를 풀어서 왜 '먹고 나아진 느낌'이 생기는지 설명합니다. 인공눈물·사이클로스포린 점안제처럼 근거가 있는 치료로 넘어가야 할 기준을 제시할 수 있습니다.",
+      "title_idea": "안구건조증 오메가3, 1년 먹은 사람과 가짜약 먹은 사람의 점수 차이",
+      "already_covered": true,
+      "covered_posts": [
+        "알티지 오메가3, 웃돈 낸 만큼 몸이 더 좋아진다는 연구는 아직 없습니다",
+        "오메가3, rTG 124%, EE 73%인데도 EE가 돈 낭비가 아닌 이유",
+        "오메가3 1,000mg이라고 다 들어오지 않아요, 약사가 먼저 보는 숫자"
+      ],
+      "source_headlines": [
+        "눈 뻑뻑해 ‘오메가3’ 1년 먹었는데…가짜약과 큰 차이 없었다고?"
+      ],
+      "keyword_ai": "안구건조증 오메가3",
+      "grounded_by": null,
+      "search_term_volumes": {
+        "안구건조증 오메가3": null,
+        "오메가3 눈 건조": null,
+        "안구건조증 영양제": null
+      },
+      "news_count": 1782,
+      "news_headlines": [
+        {
+          "title": "눈 뻑뻑해 ‘오메가3’ 1년 먹었는데…가짜약과 큰 차이 없었다고?",
+          "link": "https://n.news.naver.com/mnews/article/022/0004183975?sid=103",
+          "date": "Fri, 18 Dec 2026 05:02:00 +0900"
+        },
+        {
+          "title": "&quot;인공눈물 넣어도 그때뿐&quot;… 안구건조증에 좋은 식품 총정리",
+          "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71269",
+          "date": "Mon, 14 Dec 2026 18:00:00 +0900"
+        },
+        {
+          "title": "안과 문전 약사가 제일 많이 받는 질문 베스트 7 ②",
+          "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=546250",
+          "date": "Wed, 21 Oct 2026 05:56:00 +0900"
         }
       ],
       "search_trend": {
@@ -983,109 +1110,62 @@
         "weekly_avg": 0.0
       },
       "expert_gap": {
-        "total_blogs": 5020,
-        "expert_blogs": 321,
-        "gap_ratio": 15.6,
+        "total_blogs": 92277,
+        "expert_blogs": 4230,
+        "gap_ratio": 21.8,
         "label": "전문가 부족"
       },
-      "search_volume": 1320,
-      "comp_idx": "중간",
-      "pharma_value_calc": 3.3,
-      "serp": {
-        "checked_at": "2026-12-17T09:02:43.329Z",
-        "status": 200,
-        "blog_top": [
-          {
-            "blog": "noctunnel_official",
-            "age_days": 28,
-            "title": "더복력? 루버스오일 복분자종자유 100% 한 번에 정리"
-          },
-          {
-            "blog": "everyweb365",
-            "age_days": 0,
-            "title": "더복력 가격비교 한달 섭취 후기 장윤정 오일 공식 구매방법 (복분자 씨앗 루버스오일 효능)"
-          },
-          {
-            "blog": "in116091",
-            "age_days": 0,
-            "title": "더복력 가격비교 루버스 오일 효능 복분자종자유 성분 섭취 전후 기록 후기!"
-          },
-          {
-            "blog": "sjch481",
-            "age_days": 65,
-            "title": "2026.10.14."
-          },
-          {
-            "blog": "bukiyodo198931",
-            "age_days": 0,
-            "title": "더복력 가격 성분 루버스오일, 복분자종자유 구매 방법 후기"
-          },
-          {
-            "blog": "nhx65sfmyi",
-            "age_days": 0,
-            "title": "뇌졸중에 좋은 음식 복분자종자유 성분 알아보기"
-          },
-          {
-            "blog": "57j58f0ugi",
-            "age_days": 0,
-            "title": "중장년 건강식품 루버스오일 처음 알게 된 사실"
-          }
-        ],
-        "median_age_days": 0,
-        "fresh_30d": 4,
-        "my_rank": null,
-        "first_blog_y": 6499,
-        "shop_y": 139,
-        "ad_y": 401,
-        "shop_above_blog": true
-      },
-      "position_mult": 0.92,
-      "opportunity_score": 4.7,
-      "opportunity_label": "보통",
+      "search_volume": null,
+      "comp_idx": null,
+      "pharma_value_calc": 4.4,
+      "serp": null,
+      "position_mult": 1.0,
+      "opportunity_score": null,
+      "opportunity_label": null,
       "news_recency": {},
-      "score": 5.4,
+      "score": 4.4,
       "consecutive_days": 1,
-      "previously_written": false,
-      "days_since_written": null,
-      "novelty": "새 영역",
-      "suggested_days_2w": 0,
-      "in_deep_dive_roots": false,
-      "shopping_rank": 146,
-      "novelty_mult": 1.15,
-      "is_new_topic": true,
+      "previously_written": true,
+      "days_since_written": 13,
+      "novelty": "기존 영역",
+      "suggested_days_2w": 7,
+      "in_deep_dive_roots": true,
+      "shopping_rank": 2,
+      "novelty_mult": 1.0,
+      "is_new_topic": false,
       "persistence_mult": 1.0,
-      "rank": 9
+      "rank": 10
     },
     {
       "keyword": "히알루로니다제",
       "entity": "히알루로니다제",
       "search_terms": [
+        "하이디자임주",
         "히알루로니다제",
-        "피하주사 전환",
-        "하이디자임"
+        "피하주사 제형"
       ],
       "track": "시의형",
       "source": "news",
       "category": "약업계·정책",
       "pharma_value": 5,
       "trend_key": "히알루로니다제",
-      "why_now": "휴온스랩의 인간 히알루로니다제 '하이디자임주'가 식약처 허가를 받았습니다. 알테오젠과의 경쟁 구도로 보도가 쏟아졌습니다. 정맥주사를 피하주사로 바꾸는 기술은 DDS 연구자가 가장 잘 풀 수 있는 주제입니다.",
-      "pharmacist_angle": "피부 밑 히알루론산 그물을 잠시 풀어 큰 항체 약 수 mL를 한 번에 넣는 원리를 설명합니다. 환자에게는 병원에 머무는 시간이 몇 시간에서 몇 분으로 줄어드는 차이로 보여 줍니다. 필러 녹이는 주사와 같은 효소라는 점도 연결합니다.",
-      "title_idea": "히알루로니다제, 필러 녹이는 효소가 항암 주사 시간을 5분으로 줄입니다",
+      "why_now": "휴온스랩의 인간 히알루로니다제 단독제품 '하이디자임주'가 12월 17일 식약처 허가를 받았고, 기사 수십 건이 나왔습니다. 2주 안에 제안했던 대상이지만 허가라는 새 소식이 생겼습니다. 알테오젠의 대항마라는 산업 뉴스이기도 합니다.",
+      "pharmacist_angle": "약물전달 연구자로서 정맥주사 항체약이 피하주사로 바뀌는 원리를 설명할 수 있습니다. 히알루로니다제가 피부밑 조직의 히알루론산을 잠시 풀어 큰 부피를 넣게 해 주는 것입니다. 환자 입장에서 바뀌는 점(주사 시간, 병원에 머무는 시간)까지 풀 수 있는 주제입니다.",
+      "title_idea": "하이디자임주, 두 시간 맞던 항암 주사가 5분짜리 배 주사로 바뀌는 원리",
       "already_covered": false,
       "covered_posts": [],
       "source_headlines": [
         "휴온스랩, 인간 히알루로니다제 '하이디자임주' 식약처 품목허가",
         "휴온스랩, '하이디자임주' 품목허가 획득…알테오젠 대항마 급부상"
       ],
-      "keyword_ai": "히알루로니다제",
+      "keyword_ai": "하이디자임주",
       "grounded_by": "search_term",
       "search_term_volumes": {
-        "히알루로니다제": 620,
-        "피하주사 전환": 20,
-        "하이디자임": 20
+        "하이디자임주": 30,
+        "히알루로니다제": 630,
+        "피하주사 제형": 20
       },
-      "news_count": 8537,
+      "news_count": 8542,
       "news_headlines": [
         {
           "title": "휴온스랩, 인간 히알루로니다제 '하이디자임주' 품목허가",
@@ -1104,17 +1184,17 @@
         }
       ],
       "search_trend": {
-        "change_rate": 0.0,
-        "direction": "유지",
-        "weekly_avg": 0.0
+        "change_rate": -12.7,
+        "direction": "하락",
+        "weekly_avg": 30.5
       },
       "expert_gap": {
-        "total_blogs": 18683,
-        "expert_blogs": 282,
-        "gap_ratio": 66.0,
+        "total_blogs": 18700,
+        "expert_blogs": 281,
+        "gap_ratio": 66.3,
         "label": "전문가 갭 큼"
       },
-      "search_volume": 620,
+      "search_volume": 630,
       "comp_idx": "중간",
       "pharma_value_calc": 6.5,
       "serp": null,
@@ -1126,46 +1206,129 @@
         "count_24h": 30,
         "count_48h": 30
       },
-      "score": 21.5,
-      "consecutive_days": 1,
+      "score": 18.7,
+      "consecutive_days": 2,
       "previously_written": false,
       "days_since_written": null,
       "novelty": "새 영역(다시 제안)",
-      "suggested_days_2w": 1,
+      "suggested_days_2w": 2,
       "in_deep_dive_roots": false,
       "shopping_rank": null,
       "novelty_mult": 1.0,
       "is_new_topic": true,
-      "timeliness_score": 21.5,
+      "timeliness_score": 18.7,
       "rank": 1
     },
     {
+      "keyword": "레타트루타이드",
+      "entity": "레타트루타이드",
+      "search_terms": [
+        "레타트루타이드",
+        "레타트루타이드 부작용",
+        "삼중작용 비만약"
+      ],
+      "track": "시의형",
+      "source": "news",
+      "category": "질환·치료",
+      "pharma_value": 4,
+      "trend_key": "레타트루타이드",
+      "why_now": "미국에서 승인되지 않은 레타트루타이드를 구해 쓴 사람들의 게시물을 AI로 분석했더니 식욕이 오히려 폭발했다는 보고가 나왔습니다. 한미약품의 삼중작용제 소식과 맞물려 '차세대 비만약' 관심이 큰 시점이며, 블로그의 마운자로·위고비 독자층과 바로 겹칩니다.",
+      "pharmacist_angle": "GLP-1·GIP·글루카곤 삼중작용의 원리를 설명합니다. 승인 전 약을 '연구용 펩타이드'로 직구해 쓸 때 함량과 무균 상태를 보장할 수 없다는 점, 마운자로에서 갈아타려는 사람이 착각하는 부분을 짚을 수 있습니다.",
+      "title_idea": "레타트루타이드, 마운자로 다음 약이라며 직구 펩타이드를 찾고 계셨다면",
+      "already_covered": false,
+      "covered_posts": [],
+      "source_headlines": [
+        "몸무게 30% 빠진다더니 오히려 식욕폭발?…차세대 비만약의 정체 [매일..."
+      ],
+      "keyword_ai": "레타트루타이드",
+      "grounded_by": "search_term",
+      "search_term_volumes": {
+        "레타트루타이드": 6620,
+        "레타트루타이드 부작용": 20,
+        "삼중작용 비만약": 20
+      },
+      "news_count": 1343,
+      "news_headlines": [
+        {
+          "title": "메타비아 &quot;대사치료제 임상 1상 추가 결과 발표&quot;",
+          "link": "https://n.news.naver.com/mnews/article/003/0014388988?sid=102",
+          "date": "Thu, 17 Dec 2026 10:08:00 +0900"
+        },
+        {
+          "title": "간 지방 68% 감소…동아ST·메타비아 '신약 승부수'",
+          "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065612737404829",
+          "date": "Thu, 17 Dec 2026 20:34:00 +0900"
+        },
+        {
+          "title": "몸무게 30% 빠진다더니 오히려 식욕폭발?…차세대 비만약의 정체 [매일...",
+          "link": "https://n.news.naver.com/mnews/article/088/0001046569?sid=103",
+          "date": "Thu, 17 Dec 2026 18:31:00 +0900"
+        }
+      ],
+      "search_trend": {
+        "change_rate": 66.8,
+        "direction": "급상승",
+        "weekly_avg": 48.6
+      },
+      "expert_gap": {
+        "total_blogs": 4111,
+        "expert_blogs": 132,
+        "gap_ratio": 30.9,
+        "label": "전문가 갭 큼"
+      },
+      "search_volume": 6620,
+      "comp_idx": "낮음",
+      "pharma_value_calc": 5.2,
+      "serp": null,
+      "position_mult": 1.0,
+      "opportunity_score": 11.9,
+      "opportunity_label": "💎황금(수요多·경쟁低)",
+      "news_recency": {
+        "newest_hours": 8.8,
+        "count_24h": 3,
+        "count_48h": 4
+      },
+      "score": 16.7,
+      "consecutive_days": 1,
+      "previously_written": false,
+      "days_since_written": null,
+      "novelty": "새 영역(다시 제안)",
+      "suggested_days_2w": 3,
+      "in_deep_dive_roots": false,
+      "shopping_rank": null,
+      "novelty_mult": 1.0,
+      "is_new_topic": true,
+      "timeliness_score": 16.7,
+      "rank": 2
+    },
+    {
       "keyword": "노안 안약",
-      "entity": "필로카르핀",
+      "entity": "노아넨점안액",
       "search_terms": [
         "노안 안약",
-        "노안 점안제",
-        "필로카르핀 안약"
+        "노안 점안액",
+        "노아넨"
       ],
       "track": "시의형",
       "source": "news",
       "category": "약업계·정책",
-      "pharma_value": 5,
-      "trend_key": "노안 점안제",
-      "why_now": "대웅제약, 제테마 등이 노안 점안제 허가를 연달아 받았고 알보젠도 내년 상반기 출시를 준비합니다. 곧 소비자 문의가 몰릴 주제입니다.",
-      "pharmacist_angle": "동공을 줄여 초점 깊이를 늘리는 원리, 효과가 몇 시간 가는지, 밤 운전 때 어두워 보이는 문제, 망막박리 위험 경고를 짚습니다. 안약 체류 시간을 늘리는 제형 기술(DDS)도 다룹니다.",
-      "title_idea": "노안 안약, 돋보기 대신 넣는 순간 밤 운전은 어두워집니다",
+      "pharma_value": 4,
+      "trend_key": "노안점안제",
+      "why_now": "제테마의 '노아넨점안액1.2%'가 12월 15일 허가를 받았고, 대웅제약과 알보젠도 뒤따라 출시하면서 노안 점안제 경쟁이 예고됐습니다. 필로카르핀은 앞서 제안했지만, 국내 제품의 허가와 출시라는 새 소식입니다.",
+      "pharmacist_angle": "동공을 좁혀 초점 깊이를 늘리는 원리라서 효과가 몇 시간뿐이라는 점을 설명합니다. 밤 운전 시 어두워 보일 수 있다는 점, 망막박리 위험군이나 녹내장 환자의 주의점을 짚을 수 있습니다. 렌즈를 끼는 사람의 점안 시간 간격도 다룹니다.",
+      "title_idea": "노안 안약, 돋보기 대신 넣고 밤길 운전하면 생기는 일",
       "already_covered": false,
       "covered_posts": [],
       "source_headlines": [
+        "제테마, 노안 치료제 '노아넨점안액1.2%' 식약처 품목허가 받아",
         "[숏폼] 대웅제약·제테마 등 '노안 점안제' 잇단 허가…시장 경쟁 예고"
       ],
       "keyword_ai": "노안 안약",
       "grounded_by": "search_term",
       "search_term_volumes": {
-        "노안 안약": 20310,
-        "노안 점안제": 2330,
-        "필로카르핀 안약": 130
+        "노안 안약": 21290,
+        "노안 점안액": 1990,
+        "노아넨": 20
       },
       "news_count": 1457,
       "news_headlines": [
@@ -1186,29 +1349,29 @@
         }
       ],
       "search_trend": {
-        "change_rate": 0.0,
-        "direction": "유지",
-        "weekly_avg": 0.0
+        "change_rate": 173.6,
+        "direction": "급상승",
+        "weekly_avg": 84.7
       },
       "expert_gap": {
-        "total_blogs": 47453,
-        "expert_blogs": 619,
-        "gap_ratio": 76.5,
+        "total_blogs": 47529,
+        "expert_blogs": 622,
+        "gap_ratio": 76.3,
         "label": "전문가 갭 큼"
       },
-      "search_volume": 20310,
+      "search_volume": 21290,
       "comp_idx": "높음",
-      "pharma_value_calc": 6.5,
+      "pharma_value_calc": 5.2,
       "serp": null,
       "position_mult": 1.0,
-      "opportunity_score": 11.2,
+      "opportunity_score": 9.0,
       "opportunity_label": "포화(경쟁 높음)",
       "news_recency": {
-        "newest_hours": 0.4,
+        "newest_hours": 11.7,
         "count_24h": 1,
         "count_48h": 2
       },
-      "score": 15.8,
+      "score": 15.2,
       "consecutive_days": 1,
       "previously_written": false,
       "days_since_written": null,
@@ -1218,244 +1381,165 @@
       "shopping_rank": null,
       "novelty_mult": 1.15,
       "is_new_topic": true,
-      "timeliness_score": 15.8,
-      "rank": 2
-    },
-    {
-      "keyword": "아조비",
-      "entity": "프레마네주맙",
-      "search_terms": [
-        "아조비",
-        "편두통 예방주사",
-        "소아 편두통"
-      ],
-      "track": "시의형",
-      "source": "news",
-      "category": "질환·치료",
-      "pharma_value": 4,
-      "trend_key": "CGRP 주사",
-      "why_now": "한독테바가 소아·청소년 편두통 인식 개선 자료를 냈습니다. 아조비는 45kg 이상 6~17세 적응증을 받아 부모 검색이 늘 수 있습니다.",
-      "pharmacist_angle": "기존 편두통 글(한 달 9일 이상 진통제)에 이어, 언제 예방 치료로 넘어가는지와 CGRP 항체가 월 1회·분기 1회 주사로 가능한 이유(항체 반감기)를 설명합니다.",
-      "title_idea": "아조비, 시험 기간마다 두통약 먹는 중학생이라면 예방 주사 기준부터",
-      "already_covered": false,
-      "covered_posts": [],
-      "source_headlines": [
-        "한독테바, 소아·청소년 편두통 인식 개선 인포그래픽 공개"
-      ],
-      "keyword_ai": "아조비",
-      "grounded_by": "search_term",
-      "search_term_volumes": {
-        "아조비": 760,
-        "편두통 예방주사": 210,
-        "소아 편두통": 120
-      },
-      "news_count": 1493,
-      "news_headlines": [
-        {
-          "title": "한독테바, 소아·청소년 편두통 조기 진단 필요성 알린다",
-          "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632230",
-          "date": "Thu, 17 Dec 2026 10:20:00 +0900"
-        },
-        {
-          "title": "편두통 CGRP 표적치료, 조기 시작 중요···난치성 환자 최대 6개월 평...",
-          "link": "https://www.monews.co.kr/news/articleView.html?idxno=415922",
-          "date": "Tue, 08 Dec 2026 12:02:00 +0900"
-        },
-        {
-          "title": "고교생 14%는 편두통, 늦은 진단 · 오진이 걸림돌",
-          "link": "http://www.medical-tribune.co.kr/news/articleView.html?idxno=216404",
-          "date": "Thu, 17 Dec 2026 17:32:00 +0900"
-        }
-      ],
-      "search_trend": {
-        "change_rate": 0.0,
-        "direction": "유지",
-        "weekly_avg": 0.0
-      },
-      "expert_gap": {
-        "total_blogs": 1602,
-        "expert_blogs": 84,
-        "gap_ratio": 18.8,
-        "label": "전문가 부족"
-      },
-      "search_volume": 760,
-      "comp_idx": "낮음",
-      "pharma_value_calc": 4.4,
-      "serp": null,
-      "position_mult": 1.0,
-      "opportunity_score": 7.6,
-      "opportunity_label": "💎황금(수요多·경쟁低)",
-      "news_recency": {
-        "newest_hours": 0.5,
-        "count_24h": 5,
-        "count_48h": 5
-      },
-      "score": 11.8,
-      "consecutive_days": 1,
-      "previously_written": false,
-      "days_since_written": null,
-      "novelty": "새 영역",
-      "suggested_days_2w": 0,
-      "in_deep_dive_roots": false,
-      "shopping_rank": null,
-      "novelty_mult": 1.15,
-      "is_new_topic": true,
-      "timeliness_score": 11.8,
+      "timeliness_score": 15.2,
       "rank": 3
     },
     {
-      "keyword": "탈모 신약",
-      "entity": "ABS-201",
+      "keyword": "리투오",
+      "entity": "PDRN",
       "search_terms": [
-        "AI 탈모 치료제",
-        "ABS-201",
-        "탈모 신약"
-      ],
-      "track": "시의형",
-      "source": "news",
-      "category": "질환·치료",
-      "pharma_value": 3,
-      "trend_key": "탈모 신약",
-      "why_now": "앱사이가 AI로 설계한 탈모 후보물질 ABS-201의 26주 임상 결과(굵은 모발 증가)를 발표했습니다. 탈모약 선택지가 넓어진다는 국내 기사도 같은 날 나왔습니다.",
-      "pharmacist_angle": "'굵은 모발 수' 같은 지표가 피나스테리드·미녹시딜 시험의 지표와 어떻게 다른지 비교합니다. 2상 결과가 출시까지 몇 년 걸리는지도 짚습니다.",
-      "title_idea": "AI가 만든 탈모약, 26주 결과를 미녹시딜 성적표와 나란히 놓아 보면",
-      "already_covered": false,
-      "covered_posts": [],
-      "source_headlines": [
-        "'AI가 진짜 탈모 치료제 만들었나'…26주 만에 굵은 모발 증가했는데...",
-        "바르기 편하게 용량은 낮게… 탈모약 선택지 확대"
-      ],
-      "keyword_ai": "ABS-201",
-      "grounded_by": "search_term",
-      "search_term_volumes": {
-        "AI 탈모 치료제": 20,
-        "ABS-201": 20,
-        "탈모 신약": 790
-      },
-      "news_count": 15817,
-      "news_headlines": [
-        {
-          "title": "머리카락 늘었다는데 주가 33% 폭락…탈모 신약에 무슨 일? [오기자의 미...",
-          "link": "https://n.news.naver.com/mnews/article/015/0005366302?sid=101",
-          "date": "Wed, 16 Dec 2026 10:22:00 +0900"
-        },
-        {
-          "title": "차의학연구원 내년 전략은?…AI신약·세포치료제",
-          "link": "https://n.news.naver.com/mnews/article/003/0014387502?sid=102",
-          "date": "Wed, 16 Dec 2026 15:06:00 +0900"
-        },
-        {
-          "title": "JW중외제약 'JW0061', 탈모 신약 기대감 속 효능 입증은 과제",
-          "link": "https://www.ezyeconomy.com/news/articleView.html?idxno=243004",
-          "date": "Thu, 17 Dec 2026 17:32:00 +0900"
-        }
-      ],
-      "search_trend": {
-        "change_rate": 0.0,
-        "direction": "유지",
-        "weekly_avg": 0.0
-      },
-      "expert_gap": {
-        "total_blogs": 40579,
-        "expert_blogs": 1974,
-        "gap_ratio": 20.5,
-        "label": "전문가 부족"
-      },
-      "search_volume": 790,
-      "comp_idx": "낮음",
-      "pharma_value_calc": 3.3,
-      "serp": null,
-      "position_mult": 1.0,
-      "opportunity_score": 5.7,
-      "opportunity_label": "💎황금(수요多·경쟁低)",
-      "news_recency": {
-        "newest_hours": 0.5,
-        "count_24h": 16,
-        "count_48h": 30
-      },
-      "score": 11.2,
-      "consecutive_days": 1,
-      "previously_written": false,
-      "days_since_written": null,
-      "novelty": "새 영역",
-      "suggested_days_2w": 0,
-      "in_deep_dive_roots": false,
-      "shopping_rank": null,
-      "novelty_mult": 1.15,
-      "is_new_topic": true,
-      "timeliness_score": 11.2,
-      "rank": 4
-    },
-    {
-      "keyword": "미프진",
-      "entity": "미페프리스톤",
-      "search_terms": [
-        "미프진",
-        "임신중지약 가격",
-        "미페프리스톤"
+        "리쥬란",
+        "리투오",
+        "리쥬란 리투오 차이"
       ],
       "track": "시의형",
       "source": "news",
       "category": "약업계·정책",
       "pharma_value": 4,
-      "trend_key": "미페프리스톤",
-      "why_now": "경구 임신중지약이 비급여 100만 원 선으로 내년 1분기 출시가 예상된다는 보도가 나왔습니다. 초기에는 병원 안에서 모두 투약해야 한다는 위해성 관리 계획도 공개됐습니다.",
-      "pharmacist_angle": "미페프리스톤과 미소프로스톨이 순서대로 하는 일, 투약 뒤 출혈이 정상 범위인지 가르는 기준을 설명합니다. 해외 직구 약이 위험한 이유도 약사 관점에서 정리합니다.",
-      "title_idea": "미프진 국내 출시, 한 알이 아니라 두 약을 정해진 순서로 먹는 약입니다",
+      "trend_key": "PDRN",
+      "why_now": "리쥬란과 리투오가 시장을 놓고 법적 분쟁 중이고, 식약처가 연말까지 인체조직 유래 제품의 규제를 정비한다는 소식이 나왔습니다. 품목허가를 새로 받아야 하면 공급이 끊길 수 있다는 산업 이슈입니다. PDRN 크림 글(09-19)은 화장품이 주제여서 시술 제품의 규제는 새로운 영역입니다.",
+      "pharmacist_angle": "연어 DNA 유래 PDRN과 사람 피부 유래 세포외기질(ECM) 제품은 원료가 어디서 왔는지가 다릅니다. 이 차이와 의료기기·의약품 분류가 바뀌면 시술받는 사람에게 무엇이 달라지는지 정리할 수 있습니다.",
+      "title_idea": "리쥬란 리투오 차이, 연어에서 왔는지 사람 피부에서 왔는지부터 갈립니다",
       "already_covered": false,
-      "covered_posts": [],
-      "source_headlines": [
-        "'경구 임신중지약' 비급여 100만원선..\"내년 1분기 출시 예상\""
+      "covered_posts": [
+        "PDRN 크림, 리쥬란이랑 같은 성분인데 약사가 보습제로만 보는 이유"
       ],
-      "keyword_ai": "미프진",
+      "source_headlines": [
+        "[이슈플러스] 리쥬란·리투오 시장 쟁탈전…법적 분쟁에 규제 변수"
+      ],
+      "keyword_ai": "리쥬란 규제",
       "grounded_by": "search_term",
       "search_term_volumes": {
-        "미프진": 7230,
-        "임신중지약 가격": 160,
-        "미페프리스톤": 340
+        "리쥬란": 57900,
+        "리투오": 61100,
+        "리쥬란 리투오 차이": 240,
+        "리쥬란 규제": 20
       },
-      "news_count": 3895,
+      "news_count": 3300,
       "news_headlines": [
         {
-          "title": "&quot;미성년자 사용 가능&quot;…임신중지약, 언제 풀리나",
-          "link": "https://n.news.naver.com/mnews/article/003/0014372979?sid=102",
-          "date": "Wed, 09 Dec 2026 15:01:00 +0900"
+          "title": "엘앤씨바이오, 리투오 생산능력 75% 확대…월 14만개 체제",
+          "link": "https://n.news.naver.com/mnews/article/421/0009346494?sid=103",
+          "date": "Tue, 15 Dec 2026 15:48:00 +0900"
         },
         {
-          "title": "임신중지약 '미프진미소' 약값 35만 원…건보 안되면 검사비 포함 100만...",
-          "link": "https://n.news.naver.com/mnews/article/421/0009343138?sid=105",
-          "date": "Mon, 14 Dec 2026 10:45:00 +0900"
+          "title": "엘앤씨바이오, ‘리투오’ 월 14만개 생산 기반 확보했다",
+          "link": "https://n.news.naver.com/mnews/article/243/0000107213?sid=101",
+          "date": "Tue, 15 Dec 2026 15:18:00 +0900"
         },
         {
-          "title": "“불법 사용 많다고 허가하면 마약은?”…미프진 허가에 의료계가 화난...",
-          "link": "https://n.news.naver.com/mnews/article/022/0004181791?sid=102",
-          "date": "Wed, 09 Dec 2026 15:00:00 +0900"
+          "title": "[이슈플러스] 리쥬란·리투오 시장 쟁탈전…법적 분쟁에 규제 변수",
+          "link": "https://www.sentv.co.kr/article/view/sentv202612170143",
+          "date": "Thu, 17 Dec 2026 19:04:00 +0900"
         }
       ],
       "search_trend": {
-        "change_rate": 0.0,
-        "direction": "유지",
-        "weekly_avg": 0.0
+        "change_rate": -15.7,
+        "direction": "하락",
+        "weekly_avg": 60.6
       },
       "expert_gap": {
-        "total_blogs": 6445,
-        "expert_blogs": 648,
-        "gap_ratio": 9.9,
-        "label": "보통"
+        "total_blogs": 48906,
+        "expert_blogs": 268,
+        "gap_ratio": 181.8,
+        "label": "전문가 갭 큼"
       },
-      "search_volume": 7230,
-      "comp_idx": "낮음",
-      "pharma_value_calc": 4.0,
+      "search_volume": 61100,
+      "comp_idx": "높음",
+      "pharma_value_calc": 5.2,
       "serp": null,
       "position_mult": 1.0,
-      "opportunity_score": 9.3,
-      "opportunity_label": "💎황금(수요多·경쟁低)",
+      "opportunity_score": 10.0,
+      "opportunity_label": "포화(경쟁 높음)",
       "news_recency": {
-        "newest_hours": 2.7,
-        "count_24h": 1,
-        "count_48h": 2
+        "newest_hours": 10.3,
+        "count_24h": 6,
+        "count_48h": 13
       },
-      "score": 10.2,
+      "score": 14.5,
+      "consecutive_days": 1,
+      "previously_written": true,
+      "days_since_written": 90,
+      "novelty": "기존 영역",
+      "suggested_days_2w": 0,
+      "in_deep_dive_roots": false,
+      "shopping_rank": null,
+      "novelty_mult": 1.0,
+      "is_new_topic": true,
+      "timeliness_score": 14.5,
+      "rank": 4
+    },
+    {
+      "keyword": "혈액 암검사",
+      "entity": "갤러리 검사",
+      "search_terms": [
+        "혈액 암검사",
+        "갤러리 검사",
+        "다중암 조기진단"
+      ],
+      "track": "시의형",
+      "source": "news",
+      "category": "질환·치료",
+      "pharma_value": 3,
+      "trend_key": "다중암 혈액검사",
+      "why_now": "피 한 번 뽑아 여러 암을 찾는 '갤러리' 검사가 FDA의 첫 승인을 받았습니다. 국내에서도 이미 120곳 넘는 검진 기관이 식약처 허가 없이 자체적으로 제공하고 있어서, 연말 건강검진 시즌에 추가 검사로 권유받는 사람이 많을 때입니다.",
+      "pharmacist_angle": "민감도·양성예측도를 쉬운 숫자로 풀어서 '음성'이 안심을 뜻하지 않는다는 점을 설명합니다. 양성이 나왔을 때 이어지는 추가 검사 부담, 국내 허가가 없다는 점을 병원 약사의 관점에서 짚을 수 있습니다.",
+      "title_idea": "혈액 암검사, 검진센터에서 추가로 권하면 '음성'의 뜻부터 물어보세요",
+      "already_covered": false,
+      "covered_posts": [],
+      "source_headlines": [
+        "채혈로 '암' 찾는 키트?…FDA 첫 승인 '갤러리' 뭐길래 (풀영상)",
+        "확진 안 돼도 '획기적'…혈액검사 암 진단 키트 원리는?"
+      ],
+      "keyword_ai": "혈액 암검사",
+      "grounded_by": "search_term",
+      "search_term_volumes": {
+        "혈액 암검사": 690,
+        "갤러리 검사": 20,
+        "다중암 조기진단": 20
+      },
+      "news_count": 364,
+      "news_headlines": [
+        {
+          "title": "FDA, 혈액 암검사 사상 첫 승인…&quot;채혈 한번에 100종 선별&quot;",
+          "link": "https://n.news.naver.com/mnews/article/001/0016503336?sid=101",
+          "date": "Wed, 16 Dec 2026 16:09:00 +0900"
+        },
+        {
+          "title": "&quot;채혈 한번에 100종 선별&quot;…FDA, 혈액 암검사 사상 첫 승인",
+          "link": "https://n.news.naver.com/mnews/article/055/0001410998?sid=104",
+          "date": "Wed, 16 Dec 2026 17:11:00 +0900"
+        },
+        {
+          "title": "피검사로 암 탐지… FDA, 혈액 암검사 사상 첫 승인",
+          "link": "https://n.news.naver.com/mnews/article/029/0003064915?sid=105",
+          "date": "Wed, 16 Dec 2026 18:29:00 +0900"
+        }
+      ],
+      "search_trend": {
+        "change_rate": -15.5,
+        "direction": "하락",
+        "weekly_avg": 45.6
+      },
+      "expert_gap": {
+        "total_blogs": 779320,
+        "expert_blogs": 13387,
+        "gap_ratio": 58.2,
+        "label": "전문가 갭 큼"
+      },
+      "search_volume": 690,
+      "comp_idx": "높음",
+      "pharma_value_calc": 3.9,
+      "serp": null,
+      "position_mult": 1.0,
+      "opportunity_score": 4.4,
+      "opportunity_label": "포화(경쟁 높음)",
+      "news_recency": {
+        "newest_hours": 34.9,
+        "count_24h": 0,
+        "count_48h": 5
+      },
+      "score": 7.2,
       "consecutive_days": 1,
       "previously_written": false,
       "days_since_written": null,
@@ -1465,27 +1549,27 @@
       "shopping_rank": null,
       "novelty_mult": 1.15,
       "is_new_topic": true,
-      "timeliness_score": 10.2,
+      "timeliness_score": 7.2,
       "rank": 5
     }
   ],
   "stats": {
-    "total_news_collected": 946,
+    "total_news_collected": 807,
     "my_posts_count": 396,
-    "ai_candidates": 14,
+    "ai_candidates": 15,
     "new_topics": 14,
-    "existing_topics_new_issue": 0,
-    "search_topics": 9,
+    "existing_topics_new_issue": 1,
+    "search_topics": 10,
     "news_topics": 5,
-    "golden_topics": 4
+    "golden_topics": 1
   },
   "meta": {
     "model": "claude-cli:opus",
     "attempts": 1,
     "cost_usd": 0.0,
-    "duration_sec": 67,
+    "duration_sec": 79,
     "input_tokens": 2,
-    "output_tokens": 7619
+    "output_tokens": 9102
   },
   "shopping_movers": [
     {
@@ -1552,6 +1636,13 @@
       "gain": 339
     },
     {
+      "keyword": "덴티오클린",
+      "rank": 163,
+      "kind": "최근 진입",
+      "from_rank": 408,
+      "gain": 337
+    },
+    {
       "keyword": "블랙마카아르기닌",
       "rank": 170,
       "kind": "최근 진입",
@@ -1578,6 +1669,13 @@
       "kind": "새 진입",
       "from_rank": null,
       "gain": 293
+    },
+    {
+      "keyword": "당뇨에좋은영양제",
+      "rank": 235,
+      "kind": "새 진입",
+      "from_rank": null,
+      "gain": 265
     },
     {
       "keyword": "정관장천녹톤",
@@ -1650,6 +1748,13 @@
       "gain": 199
     },
     {
+      "keyword": "일본nmn",
+      "rank": 255,
+      "kind": "급상승",
+      "from_rank": 446,
+      "gain": 191
+    },
+    {
       "keyword": "도라지배즙",
       "rank": 53,
       "kind": "급상승",
@@ -1664,18 +1769,18 @@
       "gain": 171
     },
     {
+      "keyword": "밀크시슬",
+      "rank": 136,
+      "kind": "급상승",
+      "from_rank": 304,
+      "gain": 168
+    },
+    {
       "keyword": "연잎",
       "rank": 294,
       "kind": "급상승",
       "from_rank": 461,
       "gain": 167
-    },
-    {
-      "keyword": "덴티오클린",
-      "rank": 163,
-      "kind": "급상승",
-      "from_rank": 323,
-      "gain": 160
     },
     {
       "keyword": "콤비타마누카캔디",
@@ -1697,20 +1802,6 @@
       "kind": "급상승",
       "from_rank": 319,
       "gain": 138
-    },
-    {
-      "keyword": "일본nmn",
-      "rank": 255,
-      "kind": "급상승",
-      "from_rank": 378,
-      "gain": 123
-    },
-    {
-      "keyword": "당뇨에좋은영양제",
-      "rank": 235,
-      "kind": "급상승",
-      "from_rank": 352,
-      "gain": 117
     },
     {
       "keyword": "루버스오일",
@@ -1767,6 +1858,13 @@
       "kind": "급상승",
       "from_rank": 138,
       "gain": 65
+    },
+    {
+      "keyword": "니프젠",
+      "rank": 106,
+      "kind": "급상승",
+      "from_rank": 155,
+      "gain": 49
     },
     {
       "keyword": "철분제",

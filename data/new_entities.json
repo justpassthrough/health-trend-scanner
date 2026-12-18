@@ -36,25 +36,6 @@
   "pharma_value": 2,
   "blog_position_y": 4509
  },
- "마누카꿀": {
-  "first_seen": "2026-09-18",
-  "seen_days": [
-   "2026-09-18",
-   "2026-09-20",
-   "2026-10-07",
-   "2026-10-13",
-   "2026-10-16",
-   "2026-10-19"
-  ],
-  "last_seen": "2026-10-19",
-  "keyword": "마누카꿀 효능",
-  "search_volume": 9840,
-  "source": "shopping",
-  "shopping_rank": 76,
-  "shopping_move": null,
-  "pharma_value": 3,
-  "blog_position_y": 6870
- },
  "도라지": {
   "first_seen": "2026-09-19",
   "seen_days": [
@@ -375,21 +356,6 @@
   "shopping_move": null,
   "pharma_value": 4,
   "blog_position_y": 6938
- },
- "디스레놀": {
-  "first_seen": "2026-09-25",
-  "seen_days": [
-   "2026-09-25",
-   "2026-10-19"
-  ],
-  "last_seen": "2026-10-19",
-  "keyword": "디스레놀",
-  "search_volume": 1880,
-  "source": "shopping",
-  "shopping_rank": 294,
-  "shopping_move": "새 진입",
-  "pharma_value": 2,
-  "blog_position_y": 781
  },
  "브로멜라인": {
   "first_seen": "2026-09-25",
@@ -949,16 +915,17 @@
    "2026-11-02",
    "2026-11-06",
    "2026-12-09",
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-19"
   ],
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-19",
   "keyword": "타마플렉스",
-  "search_volume": 3700,
+  "search_volume": 3680,
   "source": "shopping",
-  "shopping_rank": 291,
+  "shopping_rank": 130,
   "shopping_move": "급상승",
   "pharma_value": 2,
-  "blog_position_y": 7980
+  "blog_position_y": 8921
  },
  "캡슐레이션 효소": {
   "first_seen": "2026-10-05",
@@ -1249,22 +1216,6 @@
   "shopping_move": null,
   "pharma_value": 5,
   "blog_position_y": 10750
- },
- "여정자": {
-  "first_seen": "2026-10-13",
-  "seen_days": [
-   "2026-10-13",
-   "2026-10-15",
-   "2026-10-19"
-  ],
-  "last_seen": "2026-10-19",
-  "keyword": "광나무 열매",
-  "search_volume": 310,
-  "source": "news",
-  "shopping_rank": null,
-  "shopping_move": null,
-  "pharma_value": 2,
-  "blog_position_y": 2834
  },
  "홍화씨": {
   "first_seen": "2026-10-16",
@@ -5106,5 +5057,47 @@
   "shopping_move": null,
   "pharma_value": 3,
   "blog_position_y": 1950
+ },
+ "밀크시슬": {
+  "first_seen": "2026-12-19",
+  "seen_days": [
+   "2026-12-19"
+  ],
+  "last_seen": "2026-12-19",
+  "keyword": "밀크시슬",
+  "search_volume": 10530,
+  "source": "shopping",
+  "shopping_rank": 113,
+  "shopping_move": "급상승",
+  "pharma_value": 3,
+  "blog_position_y": 9839
+ },
+ "원더씬": {
+  "first_seen": "2026-12-19",
+  "seen_days": [
+   "2026-12-19"
+  ],
+  "last_seen": "2026-12-19",
+  "keyword": "유한양행 원더씬",
+  "search_volume": 1480,
+  "source": "shopping",
+  "shopping_rank": 208,
+  "shopping_move": null,
+  "pharma_value": 2,
+  "blog_position_y": 6930
+ },
+ "고양이 구강영양제": {
+  "first_seen": "2026-12-19",
+  "seen_days": [
+   "2026-12-19"
+  ],
+  "last_seen": "2026-12-19",
+  "keyword": "고양이 입냄새",
+  "search_volume": 1200,
+  "source": "news",
+  "shopping_rank": null,
+  "shopping_move": null,
+  "pharma_value": 2,
+  "blog_position_y": 1632
  }
 }

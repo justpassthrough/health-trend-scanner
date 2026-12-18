@@ -4955,16 +4955,17 @@
  "누에콩": {
   "first_seen": "2026-12-16",
   "seen_days": [
-   "2026-12-16"
+   "2026-12-16",
+   "2026-12-18"
   ],
-  "last_seen": "2026-12-16",
-  "keyword": "누에콩",
-  "search_volume": 360,
+  "last_seen": "2026-12-18",
+  "keyword": "잠두콩",
+  "search_volume": 660,
   "source": "news",
   "shopping_rank": null,
   "shopping_move": null,
   "pharma_value": 5,
-  "blog_position_y": 6435
+  "blog_position_y": 7122
  },
  "활신경제": {
   "first_seen": "2026-12-17",
@@ -5049,5 +5050,61 @@
   "shopping_move": null,
   "pharma_value": 3,
   "blog_position_y": 9190
+ },
+ "황해쑥": {
+  "first_seen": "2026-12-18",
+  "seen_days": [
+   "2026-12-18"
+  ],
+  "last_seen": "2026-12-18",
+  "keyword": "황해쑥",
+  "search_volume": 1680,
+  "source": "shopping",
+  "shopping_rank": 118,
+  "shopping_move": "새 진입",
+  "pharma_value": 5,
+  "blog_position_y": 6014
+ },
+ "쇠비름": {
+  "first_seen": "2026-12-18",
+  "seen_days": [
+   "2026-12-18"
+  ],
+  "last_seen": "2026-12-18",
+  "keyword": "쇠비름 효능",
+  "search_volume": 4070,
+  "source": "shopping",
+  "shopping_rank": null,
+  "shopping_move": null,
+  "pharma_value": 3,
+  "blog_position_y": 5321
+ },
+ "살리실산글리콜": {
+  "first_seen": "2026-12-18",
+  "seen_days": [
+   "2026-12-18"
+  ],
+  "last_seen": "2026-12-18",
+  "keyword": "동전파스",
+  "search_volume": 12550,
+  "source": "news",
+  "shopping_rank": null,
+  "shopping_move": null,
+  "pharma_value": 3,
+  "blog_position_y": 1934
+ },
+ "강아지 기관지 영양제": {
+  "first_seen": "2026-12-18",
+  "seen_days": [
+   "2026-12-18"
+  ],
+  "last_seen": "2026-12-18",
+  "keyword": "강아지 기관지협착증",
+  "search_volume": 4670,
+  "source": "news",
+  "shopping_rank": null,
+  "shopping_move": null,
+  "pharma_value": 3,
+  "blog_position_y": 1950
  }
 }

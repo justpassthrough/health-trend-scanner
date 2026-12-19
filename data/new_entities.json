@@ -1291,21 +1291,6 @@
   "pharma_value": 4,
   "blog_position_y": null
  },
- "황칠나무": {
-  "first_seen": "2026-10-17",
-  "seen_days": [
-   "2026-10-17",
-   "2026-10-20"
-  ],
-  "last_seen": "2026-10-20",
-  "keyword": "황칠나무 효능",
-  "search_volume": null,
-  "source": "shopping",
-  "shopping_rank": null,
-  "shopping_move": null,
-  "pharma_value": 3,
-  "blog_position_y": null
- },
  "피세틴": {
   "first_seen": "2026-10-17",
   "seen_days": [
@@ -1439,20 +1424,6 @@
   "pharma_value": 4,
   "blog_position_y": 6962
  },
- "대추": {
-  "first_seen": "2026-10-20",
-  "seen_days": [
-   "2026-10-20"
-  ],
-  "last_seen": "2026-10-20",
-  "keyword": "대추 효능",
-  "search_volume": 66850,
-  "source": "shopping",
-  "shopping_rank": null,
-  "shopping_move": null,
-  "pharma_value": 2,
-  "blog_position_y": 4257
- },
  "퀘르포민": {
   "first_seen": "2026-10-20",
   "seen_days": [
@@ -1503,20 +1474,6 @@
   "shopping_move": null,
   "pharma_value": 4,
   "blog_position_y": 9443
- },
- "레스메티롬": {
-  "first_seen": "2026-10-20",
-  "seen_days": [
-   "2026-10-20"
-  ],
-  "last_seen": "2026-10-20",
-  "keyword": "지방간 약",
-  "search_volume": 730,
-  "source": "news",
-  "shopping_rank": null,
-  "shopping_move": null,
-  "pharma_value": 4,
-  "blog_position_y": 9392
  },
  "돌외": {
   "first_seen": "2026-10-21",
@@ -4284,16 +4241,17 @@
   "first_seen": "2026-12-08",
   "seen_days": [
    "2026-12-08",
-   "2026-12-11"
+   "2026-12-11",
+   "2026-12-20"
   ],
-  "last_seen": "2026-12-11",
-  "keyword": "뉴케어 당플랜",
-  "search_volume": 20660,
+  "last_seen": "2026-12-20",
+  "keyword": "뉴케어 효능",
+  "search_volume": 1330,
   "source": "shopping",
-  "shopping_rank": 52,
+  "shopping_rank": null,
   "shopping_move": null,
   "pharma_value": 5,
-  "blog_position_y": 7865
+  "blog_position_y": 4007
  },
  "근감소증": {
   "first_seen": "2026-12-08",
@@ -4511,15 +4469,16 @@
    "2026-12-09",
    "2026-12-11",
    "2026-12-14",
-   "2026-12-17"
+   "2026-12-17",
+   "2026-12-20"
   ],
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-20",
   "keyword": "볼루필린",
   "search_volume": 20,
   "source": "news",
   "shopping_rank": null,
   "shopping_move": null,
-  "pharma_value": 4,
+  "pharma_value": 5,
   "blog_position_y": null
  },
  "콜린": {
@@ -5184,5 +5143,33 @@
   "shopping_move": null,
   "pharma_value": 3,
   "blog_position_y": 6421
+ },
+ "어린이 비타민C": {
+  "first_seen": "2026-12-20",
+  "seen_days": [
+   "2026-12-20"
+  ],
+  "last_seen": "2026-12-20",
+  "keyword": "어린이 비타민C",
+  "search_volume": 3330,
+  "source": "shopping",
+  "shopping_rank": null,
+  "shopping_move": null,
+  "pharma_value": 3,
+  "blog_position_y": 8398
+ },
+ "숨엔쿨": {
+  "first_seen": "2026-12-20",
+  "seen_days": [
+   "2026-12-20"
+  ],
+  "last_seen": "2026-12-20",
+  "keyword": "숨엔쿨",
+  "search_volume": 740,
+  "source": "shopping",
+  "shopping_rank": 224,
+  "shopping_move": "새 진입",
+  "pharma_value": 2,
+  "blog_position_y": 5485
  }
 }

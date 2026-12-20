@@ -1,521 +1,536 @@
 {
-  "scan_id": "2026-12-20_1800",
-  "date": "2026-12-20",
-  "time": "18:00",
+  "scan_id": "2026-12-21_0515",
+  "date": "2026-12-21",
+  "time": "05:15",
   "today_pick": [
     {
-      "keyword": "유산균 먹는 시간",
+      "keyword": "동전파스",
       "track": "검색형",
       "reason": "검색형 최고 기회 (꾸준히 검색되는 글감)",
-      "why_now": "독감이 다시 번지자 유산균 시장이 '균수보다 생존'으로 마케팅을 바꾸고 있다는 기사가 나왔습니다. 소비자는 코팅·캡슐 문구를 보고 고르기 시작했습니다.",
-      "pharmacist_angle": "장용 코팅·마이크로캡슐 같은 제형 기술이 위산을 실제로 얼마나 막는지 DDS 연구자 관점에서 풉니다. '생존율 ○배'가 시험관 수치라는 점도 짚습니다.",
-      "title_idea": "유산균 생존율, '장까지 살아서' 문구는 시험관 위산 실험 결과입니다",
-      "score": 9.7,
-      "search_volume": 3390,
-      "comp_idx": "높음",
-      "opportunity_label": "포화(경쟁 높음)"
+      "why_now": "신신제약이 투명 동전파스 '뉴젠플라스타'를 2030세대용으로 냈고, 일동제약도 동전파스를 더했다는 기사가 같은 날 나왔습니다. 작은 원형 파스를 여러 장 붙이는 습관이 퍼지고 있습니다.",
+      "pharmacist_angle": "살리실산 계열 파스는 아스피린 알레르기가 있거나 와파린을 먹는 사람에게 주의가 필요합니다. 첩부제가 피부로 흡수되는 원리를 DDS 관점에서 짚고, 여러 장을 겹쳐 붙이면 몸에 들어오는 양이 합쳐진다는 점을 설명합니다.",
+      "title_idea": "동전파스, 아픈 곳마다 여러 장 붙이면 성분도 그만큼 더해집니다",
+      "score": 9.5,
+      "search_volume": 12410,
+      "comp_idx": "낮음",
+      "opportunity_label": "💎황금(수요多·경쟁低)"
     },
     {
-      "keyword": "장기지속형 주사제",
+      "keyword": "레타트루타이드",
       "track": "시의형",
       "reason": "시의형 최신 이슈 (지금 막 뜨는 주제)",
-      "why_now": "펩트론(11%)·지투지바이오(15%)가 비만치료제 기술이전 기대로 급등했습니다. 두 회사 모두 주 1회 주사를 월 1회로 늘리는 장기지속형 제형 기술을 가졌습니다. 주사 횟수를 줄이는 경쟁이 다음 비만약 승부처로 떠올랐습니다.",
-      "pharmacist_angle": "약물전달 연구자로서 PLGA 미립구가 한 달 동안 약을 천천히 내보내는 원리를 설명합니다. 초기 과다 방출(burst)과 부작용이 생겼을 때 약을 빼낼 수 없다는 한계도 짚습니다.",
-      "title_idea": "한 달에 한 번 맞는 비만주사, 메스꺼울 때 '다음 주사 건너뛰기'가 안 됩니다",
-      "score": 12.0,
-      "search_volume": 140,
+      "why_now": "2027년 주목할 과학계 이슈로 일라이릴리의 삼중작용 비만약 레타트루타이드가 꼽혔습니다. 마운자로·위고비 독자가 많은 이 블로그에서 '다음 약'에 대한 수요가 클 시점입니다.",
+      "pharmacist_angle": "GLP-1·GIP·글루카곤 세 수용체 작용을 마운자로(이중)와 비교합니다. 글루카곤 작용이 더해지면 심박수와 간 지방에서 무엇이 달라지는지를 처방 경험과 연결해 설명합니다.",
+      "title_idea": "레타트루타이드, 마운자로보다 수용체 하나 더 건드리면 무엇이 달라질까",
+      "score": 20.8,
+      "search_volume": 7310,
       "comp_idx": "낮음",
-      "opportunity_label": "양호(경쟁 낮음)"
+      "opportunity_label": "💎황금(수요多·경쟁低)"
     }
   ],
   "topics": [
     {
-      "keyword": "유산균 먹는 시간",
-      "entity": "프로바이오틱스",
+      "keyword": "동전파스",
+      "entity": "살리실산글리콜",
       "search_terms": [
-        "유산균 생존율",
-        "유산균 먹는 시간",
-        "유산균 장까지"
+        "동전파스",
+        "동전파스 효과",
+        "파스 붙이는 시간"
       ],
       "track": "검색형",
       "source": "news",
-      "category": "영양제·성분",
-      "pharma_value": 5,
-      "trend_key": "유산균 생존율",
-      "why_now": "독감이 다시 번지자 유산균 시장이 '균수보다 생존'으로 마케팅을 바꾸고 있다는 기사가 나왔습니다. 소비자는 코팅·캡슐 문구를 보고 고르기 시작했습니다.",
-      "pharmacist_angle": "장용 코팅·마이크로캡슐 같은 제형 기술이 위산을 실제로 얼마나 막는지 DDS 연구자 관점에서 풉니다. '생존율 ○배'가 시험관 수치라는 점도 짚습니다.",
-      "title_idea": "유산균 생존율, '장까지 살아서' 문구는 시험관 위산 실험 결과입니다",
+      "category": "소비자건강",
+      "pharma_value": 4,
+      "trend_key": "동전파스",
+      "why_now": "신신제약이 투명 동전파스 '뉴젠플라스타'를 2030세대용으로 냈고, 일동제약도 동전파스를 더했다는 기사가 같은 날 나왔습니다. 작은 원형 파스를 여러 장 붙이는 습관이 퍼지고 있습니다.",
+      "pharmacist_angle": "살리실산 계열 파스는 아스피린 알레르기가 있거나 와파린을 먹는 사람에게 주의가 필요합니다. 첩부제가 피부로 흡수되는 원리를 DDS 관점에서 짚고, 여러 장을 겹쳐 붙이면 몸에 들어오는 양이 합쳐진다는 점을 설명합니다.",
+      "title_idea": "동전파스, 아픈 곳마다 여러 장 붙이면 성분도 그만큼 더해집니다",
       "already_covered": false,
-      "covered_posts": [
-        "유산균 vs 프로바이오틱스 vs 신바이오틱스, 뭐가 다른 건가요?"
-      ],
+      "covered_posts": [],
       "source_headlines": [
-        "독감 다시 확산하자 유산균도 달라졌다…6000억원대 시장, 균수보다 생..."
+        "신신제약, 투명 파스 '뉴젠플라스타' 출시…2030세대 공략",
+        "일동제약 60년 브랜드의 힘…'아로나민' 지키고 '동전파스' 더했다"
       ],
-      "keyword_ai": "유산균 생존율",
+      "keyword_ai": "동전파스",
       "grounded_by": "search_term",
       "search_term_volumes": {
-        "유산균 생존율": 20,
-        "유산균 먹는 시간": 3390,
-        "유산균 장까지": 20
+        "동전파스": 12410,
+        "동전파스 효과": 20,
+        "파스 붙이는 시간": 960
       },
-      "news_count": 6051,
+      "news_count": 1750,
       "news_headlines": [
         {
-          "title": "열량 낮고 항산화 효과까지… 문가영이 챙겨 먹는 '샐러드 조합'",
-          "link": "https://www.wikitree.co.kr/articles/1183309",
-          "date": "Tue, 15 Dec 2026 15:16:00 +0900"
+          "title": "파스 붙인 티 덜 난다⋯국내 첫 ‘투명 파스’ 출시",
+          "link": "https://n.news.naver.com/mnews/article/296/0000108726?sid=101",
+          "date": "Thu, 17 Dec 2026 14:48:00 +0900"
         },
         {
-          "title": "“배에 가스 차고 아랫배 나온다면 유산균부터 끊으세요”",
-          "link": "https://woman.donga.com/3/all/12/6496165/1",
-          "date": "Fri, 11 Dec 2026 07:02:00 +0900"
+          "title": "동전파스 밀수입하다…이젠 비만치료제까지",
+          "link": "https://n.news.naver.com/mnews/article/057/0001980049?sid=102",
+          "date": "Thu, 26 Nov 2026 19:33:00 +0900"
         },
         {
-          "title": "“몸에 좋은 유산균, 효과 사라진다”⋯ 먹을 때 피해야 할 실수 4가지",
-          "link": "https://n.news.naver.com/mnews/article/296/0000107881?sid=103",
-          "date": "Fri, 27 Nov 2026 08:03:00 +0900"
+          "title": "일동제약 60년 브랜드의 힘…'아로나민' 지키고 '동전파스' 더했다",
+          "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=80704",
+          "date": "Thu, 12 Nov 2026 12:10:00 +0900"
         }
       ],
       "search_trend": {
-        "change_rate": 0.0,
-        "direction": "유지",
-        "weekly_avg": 0.0
+        "change_rate": -10.1,
+        "direction": "하락",
+        "weekly_avg": 83.9
       },
       "expert_gap": {
-        "total_blogs": 1027997,
-        "expert_blogs": 44120,
-        "gap_ratio": 23.3,
+        "total_blogs": 100457,
+        "expert_blogs": 3990,
+        "gap_ratio": 25.2,
         "label": "전문가 부족"
       },
-      "search_volume": 3390,
-      "comp_idx": "높음",
-      "pharma_value_calc": 5.5,
+      "search_volume": 12410,
+      "comp_idx": "낮음",
+      "pharma_value_calc": 4.4,
       "serp": {
-        "checked_at": "2026-12-20T09:03:20.975Z",
+        "checked_at": "2026-12-20T20:17:39.339Z",
         "status": 200,
         "blog_top": [
           {
-            "blog": "goodjoyful",
-            "age_days": 28,
-            "title": "생유산균을 고르는 기준, 유산균추천과 먹는시간 정리"
+            "blog": "sayenya79",
+            "age_days": 1,
+            "title": "동전파스 붙이고 샤워했다 화끈거림? 동전파스 효과와 알레르기 대처"
           },
           {
-            "blog": "k0041071",
-            "age_days": 28,
-            "title": "유산균 효능, 아침 공복에 먹어야 좋을까? 장 건강·피부유산균·복용시간과 부작용"
+            "blog": "lee700415",
+            "age_days": 4,
+            "title": "일본 동전파스 효능부터 성분을 알아야, 화상 위험과 주의사항"
           },
           {
-            "blog": "rho8911",
-            "age_days": 14,
-            "title": "유산균먹는시간 매일 아침 공복에 챙겨 먹는 생유산균 식후에 먹어도 될까"
-          },
-          {
-            "blog": "dms8714",
-            "age_days": 28,
-            "title": "아침마다 헷갈려! 유산균 먹는 시간 식전 식후 언제"
-          },
-          {
-            "blog": "resetmall_official",
-            "age_days": 21,
-            "title": "유산균 먹는 시간과 올바른 유산균 섭취 습관 (+신바이오틱스 스위치온 플러스)"
-          },
-          {
-            "blog": "dahea3455",
-            "age_days": 21,
-            "title": "유산균 효능, 아침 공복에 챙겨야 할까? 유산균 먹는 시간 비교 정리"
+            "blog": "greenvil27",
+            "age_days": 4,
+            "title": "동전파스 효능과 올바른 사용법, 부착 시간부터 가격과 주의점까지"
           },
           {
             "blog": "ifdream01",
-            "age_days": 14,
-            "title": "혈당 유산균 추천, HAC01 vs 바나바잎 복합형 차이 알고 고르세요 (먹는 시간·주의사항)"
+            "age_days": 28,
+            "title": "동전파스, 일본산과 국산은 뭐가 다를까? 성분·사용법 비교"
+          },
+          {
+            "blog": "rcpnzfvc",
+            "age_days": 0,
+            "title": "일본 동전파스 직구 작은데 효과는 좋아서 배송 빠르게 파는 곳"
+          },
+          {
+            "blog": "icknqvb",
+            "age_days": 1,
+            "title": "일본 동전파스 가격 효능 파는 곳 작은데 효과 좋아서 배송 빠른곳에서"
+          },
+          {
+            "blog": "lyuoomea",
+            "age_days": 1,
+            "title": "일본 로이히츠보코 동전파스 직구로 가격 싸게 종류 별로 파는곳에서 추천드려요"
           }
         ],
-        "median_age_days": 28,
+        "median_age_days": 4,
         "fresh_30d": 5,
         "my_rank": null,
-        "first_blog_y": 3825,
+        "first_blog_y": 1896,
         "shop_y": null,
-        "ad_y": null,
+        "ad_y": 1594,
         "shop_above_blog": false
       },
-      "position_mult": 1.0,
-      "opportunity_score": 9.7,
-      "opportunity_label": "포화(경쟁 높음)",
+      "position_mult": 1.05,
+      "opportunity_score": 9.5,
+      "opportunity_label": "💎황금(수요多·경쟁低)",
       "news_recency": {},
-      "score": 9.7,
+      "score": 9.5,
       "consecutive_days": 1,
-      "previously_written": true,
-      "days_since_written": 337,
-      "novelty": "기존 영역",
-      "suggested_days_2w": 0,
-      "in_deep_dive_roots": true,
-      "shopping_rank": 98,
+      "previously_written": false,
+      "days_since_written": null,
+      "novelty": "새 영역(다시 제안)",
+      "suggested_days_2w": 1,
+      "in_deep_dive_roots": false,
+      "shopping_rank": null,
       "novelty_mult": 1.0,
       "is_new_topic": true,
       "persistence_mult": 1.0,
       "rank": 1
     },
     {
-      "keyword": "목련꽃 추출물",
-      "entity": "신이",
+      "keyword": "산삼배양근",
+      "entity": "산삼배양근",
       "search_terms": [
-        "목련꽃봉오리 효능",
-        "신이 비염",
-        "목련꽃 추출물"
-      ],
-      "track": "검색형",
-      "source": "shopping",
-      "category": "영양제·성분",
-      "pharma_value": 5,
-      "trend_key": "신이",
-      "why_now": "쇼핑 인기검색어에 '목련꽃봉우리추출물'이 52위로 올라 있지만 이 블로그는 한 번도 다루지 않았습니다. 겨울 비염철과 맞물려 비염 건강기능식품 원료로 수요가 생긴 것으로 보입니다.",
-      "pharmacist_angle": "신이(목련꽃봉오리)는 한방 비염 약(신이청폐탕 등)에도 들어가는 생약입니다. 그래서 약국 비염 한약 제제·항히스타민제와 겹쳐 먹는지 짚을 수 있습니다. 건기식 원료의 인정 기능성 범위와 사람 연구 규모도 함께 봅니다.",
-      "title_idea": "목련꽃봉오리, 비염 영양제 먹으면서 약국 비염 한약도 드시고 계셨다면",
-      "already_covered": false,
-      "covered_posts": [
-        "[약 고르기 19편] 소청룡탕, 갈근탕가천궁신이도 마황 1g 똑같이 들어 있어요",
-        "[약 고르기 8편] 갈근탕가천궁신이, 감기 뒤 지쳤는데 갈근탕을 데워 드시고 계셨다면"
-      ],
-      "source_headlines": [],
-      "keyword_ai": "목련꽃봉오리",
-      "grounded_by": "search_term",
-      "search_term_volumes": {
-        "목련꽃봉오리 효능": 100,
-        "신이 비염": 20,
-        "목련꽃 추출물": 1100,
-        "목련꽃봉오리": 810
-      },
-      "news_count": 46,
-      "news_headlines": [
-        {
-          "title": "제주의 보물, 목련...희귀한 자생식물의 매력과 역사",
-          "link": "https://www.jejudomin.co.kr/news/articleView.html?idxno=305566",
-          "date": "Wed, 23 Oct 2024 10:00:00 +0900"
-        },
-        {
-          "title": "작두콩, 목련꽃, 프로폴리스…환절기 비염에 도움될까?",
-          "link": "https://n.news.naver.com/mnews/article/296/0000064765?sid=103",
-          "date": "Sun, 09 Apr 2023 10:32:00 +0900"
-        },
-        {
-          "title": "[반월시화국가산단] &quot;공방으로 시작한 아로마테라피…산단공 만나 해외...",
-          "link": "https://n.news.naver.com/mnews/article/009/0004819612?sid=101",
-          "date": "Tue, 06 Jul 2021 04:04:00 +0900"
-        }
-      ],
-      "search_trend": {
-        "change_rate": -32.3,
-        "direction": "하락",
-        "weekly_avg": 9.1
-      },
-      "expert_gap": {
-        "total_blogs": 10771,
-        "expert_blogs": 118,
-        "gap_ratio": 90.5,
-        "label": "전문가 갭 큼"
-      },
-      "search_volume": 1100,
-      "comp_idx": "중간",
-      "pharma_value_calc": 6.5,
-      "serp": {
-        "checked_at": "2026-12-20T09:02:25.209Z",
-        "status": 200,
-        "blog_top": [
-          {
-            "blog": "max-s_s",
-            "age_days": 4,
-            "title": "잇몸영양제추천 뉴온 잇몸탄탄 목련꽃봉우리 솔직후기"
-          },
-          {
-            "blog": "gwangwon02",
-            "age_days": 28,
-            "title": "목련꽃봉오리추출물, 몸속 염증을 줄이는 데 도움이 될까?"
-          },
-          {
-            "blog": "infoyou1004",
-            "age_days": 28,
-            "title": "채널A 건강스페셜 목련꽃봉오리추출물 효능 잇몸 출혈 감소부터 MMP-9 억제, 치조골 건강까지"
-          },
-          {
-            "blog": "ty-story1979",
-            "age_days": 28,
-            "title": "목련꽃봉오리추출물 450mg, 같은 잇몸 건강인데 하루 양이 네 배 넘게 벌어져 있었다"
-          },
-          {
-            "blog": "aqa365",
-            "age_days": null,
-            "title": "목련꽃봉오리추출물 효능 있을까? 450mg 기준·인체시험·주의사항"
-          },
-          {
-            "blog": "soso_asset",
-            "age_days": 28,
-            "title": "목련꽃봉오리추출물 효능, 잇몸 건강에 좋다고? 식약처가 인정한 새로운 잇몸 기능성 원료"
-          },
-          {
-            "blog": "qplay85",
-            "age_days": 28,
-            "title": "70억의선택 <목련꽃봉오리추출물>"
-          }
-        ],
-        "median_age_days": 28,
-        "fresh_30d": 4,
-        "my_rank": null,
-        "first_blog_y": 7143,
-        "shop_y": 1515,
-        "ad_y": 1812,
-        "shop_above_blog": true
-      },
-      "position_mult": 0.92,
-      "opportunity_score": 9.1,
-      "opportunity_label": "보통",
-      "news_recency": {},
-      "score": 9.1,
-      "consecutive_days": 1,
-      "previously_written": true,
-      "days_since_written": 24,
-      "novelty": "기존 영역",
-      "suggested_days_2w": 0,
-      "in_deep_dive_roots": false,
-      "shopping_rank": null,
-      "novelty_mult": 1.0,
-      "is_new_topic": true,
-      "persistence_mult": 1.0,
-      "rank": 2
-    },
-    {
-      "keyword": "비타민B 컴플렉스",
-      "entity": "비타민B군",
-      "search_terms": [
-        "비타민B 컴플렉스",
-        "고함량 비타민B",
-        "비타민B 부작용"
+        "산삼배양근",
+        "산삼 효능",
+        "산삼배양근 효능"
       ],
       "track": "검색형",
       "source": "shopping",
       "category": "영양제·성분",
       "pharma_value": 4,
-      "trend_key": "비타민B군",
-      "why_now": "'비타민b컴플렉스'(100위), '고함량비타민b'(439위→293위)가 함께 올라오고 있습니다. B3 단독 글은 썼지만 B군 복합제 자체는 다루지 않았습니다.",
-      "pharmacist_angle": "고함량 B6를 오래 먹으면 생기는 말초신경병증과 비오틴의 검사 수치 간섭을 다룹니다. 소변이 노래지는 이유(B2)와 '흡수 안 된 만큼 버려진다'는 말이 어디까지 맞는지도 짚습니다.",
-      "title_idea": "고함량 비타민B, 손발 저림 때문에 먹다가 오히려 저릴 수 있는 성분 하나",
+      "trend_key": "산삼",
+      "why_now": "쇼핑 인기검색어 상위권에 '산삼'(50위)과 '수삼'(118위)이 있는데 블로그에서는 한 번도 다루지 않았습니다. 연말 선물 시즌에 '산삼' 이름이 붙은 제품 대부분은 배양근이라 소비자가 헷갈리기 쉽습니다.",
+      "pharmacist_angle": "산삼, 장뇌삼, 산삼배양근은 무엇이 다른지 짚습니다. 진세노사이드 구성이 홍삼과 어떻게 다른지, 와파린·당뇨약을 먹는 부모님께 드릴 때 확인할 점을 함께 설명합니다.",
+      "title_idea": "산삼배양근, 이름은 산삼이지만 산에서 캔 뿌리가 아닙니다",
       "already_covered": false,
       "covered_posts": [],
-      "source_headlines": [],
-      "keyword_ai": "비타민B 컴플렉스",
+      "source_headlines": [
+        "쇼핑 인기검색어 상위: 산삼(50위), 수삼(118위)"
+      ],
+      "keyword_ai": "산삼배양근",
       "grounded_by": "search_term",
       "search_term_volumes": {
-        "비타민B 컴플렉스": 4680,
-        "고함량 비타민B": 2000,
-        "비타민B 부작용": 680
+        "산삼배양근": 2240,
+        "산삼 효능": 840,
+        "산삼배양근 효능": 660
       },
-      "news_count": 691,
+      "news_count": 5915,
       "news_headlines": [
         {
-          "title": "하루틴, ‘리포좀 비타민B 컴플렉스 알파α’ 출시…손흥민 패키지 적용",
-          "link": "http://www.thevaluenews.co.kr/news/view.php?idx=197467",
-          "date": "Wed, 18 Mar 2026 10:04:00 +0900"
+          "title": "보고신약, 국산 산삼배양근 담은 '산삼배양근Q' 출시",
+          "link": "https://dailypharm.com/user/news/345878?REFERER=NP",
+          "date": "Thu, 17 Dec 2026 16:56:00 +0900"
         },
         {
-          "title": "캐나다 프리미엄 건강기능식품 ‘오로니아’, 비타민B 메가 컴플렉스 국...",
-          "link": "https://dhnews.co.kr/news/view/1065587234728746",
-          "date": "Thu, 26 Mar 2026 14:24:00 +0900"
+          "title": "곡성군 'MIRAE FARM', 중앙아시아 최초 산삼배양근 스마트팜 프로젝트 추...",
+          "link": "https://daily.hankooki.com/news/articleView.html?idxno=1432310",
+          "date": "Fri, 04 Dec 2026 12:48:00 +0900"
         },
         {
-          "title": "오로니아, '비타민B 메가 컴플렉스' 출시...백화점 넘어 온라인 시장 공...",
-          "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=235966",
-          "date": "Thu, 26 Mar 2026 13:30:00 +0900"
+          "title": "보고바이오 안정훈 대표, KIB Awards 2026 수상...&quot;K-산삼에서 K-Wellness로...",
+          "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=251296",
+          "date": "Thu, 10 Dec 2026 09:00:00 +0900"
         }
       ],
       "search_trend": {
-        "change_rate": 2.1,
+        "change_rate": 4.5,
         "direction": "유지",
         "weekly_avg": 76.5
       },
       "expert_gap": {
-        "total_blogs": 23789,
-        "expert_blogs": 1596,
-        "gap_ratio": 14.9,
-        "label": "전문가 부족"
+        "total_blogs": 55449,
+        "expert_blogs": 662,
+        "gap_ratio": 83.6,
+        "label": "전문가 갭 큼"
       },
-      "search_volume": 4680,
-      "comp_idx": "중간",
-      "pharma_value_calc": 4.4,
-      "serp": {
-        "checked_at": "2026-12-20T09:02:39.281Z",
-        "status": 200,
-        "blog_top": [
-          {
-            "blog": "323redtree",
-            "age_days": 28,
-            "title": "고함량 비타민B 컴플렉스 부족 과다시 효능과 부작용"
-          },
-          {
-            "blog": "hsl010505",
-            "age_days": 2,
-            "title": "고려은단 메가도스B 비타민B 컴플렉스 후기, 효능과 하루 섭취량까지"
-          },
-          {
-            "blog": "dawnstar2026",
-            "age_days": 1,
-            "title": "고농축비타민B, 고농축 비타민b 영양제 성분표와 부작용 주의사항"
-          },
-          {
-            "blog": "jun150318-",
-            "age_days": 3,
-            "title": "만성피로 영양제 고함량 활성 비타민B 컴플렉스 vs 올인원 종합비타민 끝장 비교! 벤포티아민·속...."
-          },
-          {
-            "blog": "qwopgh",
-            "age_days": 5,
-            "title": "닥터트루 비타민B 컴플렉스 추천, 1개부터 5개구성 까지 1정당 가격 비교"
-          },
-          {
-            "blog": "jackbrolab",
-            "age_days": 5,
-            "title": "비타민B컴플렉스 먹어도 될까, 종류와 과다 섭취 주의점"
-          }
-        ],
-        "median_age_days": 3,
-        "fresh_30d": 5,
-        "my_rank": null,
-        "first_blog_y": 8791,
-        "shop_y": 1406,
-        "ad_y": 1793,
-        "shop_above_blog": true
-      },
-      "position_mult": 0.92,
-      "opportunity_score": 7.4,
-      "opportunity_label": "보통",
-      "news_recency": {},
-      "score": 8.5,
-      "consecutive_days": 1,
-      "previously_written": false,
-      "days_since_written": null,
-      "novelty": "새 영역",
-      "suggested_days_2w": 0,
-      "in_deep_dive_roots": false,
-      "shopping_rank": null,
-      "novelty_mult": 1.15,
-      "is_new_topic": true,
-      "persistence_mult": 1.0,
-      "rank": 3
-    },
-    {
-      "keyword": "징코민 효능",
-      "entity": "은행잎추출물",
-      "search_terms": [
-        "은행잎추출물 효능",
-        "은행잎추출물 부작용",
-        "징코민 효능"
-      ],
-      "track": "검색형",
-      "source": "shopping",
-      "category": "영양제·성분",
-      "pharma_value": 5,
-      "trend_key": "은행잎추출물",
-      "why_now": "'징코민'(84위)이 상위권에 있고 '은행잎추출물'이 새로 진입했습니다. 지난 글(11-01)에서 한 달 넘게 지났으니 다른 앵글로 다시 쓸 수 있습니다.",
-      "pharmacist_angle": "일반의약품 징코민(EGb761 표준화)과 건기식 은행잎추출물의 함량·표준화 차이를 짚습니다. 아스피린·클로피도그렐 같은 항혈소판제와 같이 먹을 때 출혈 위험도 다룹니다.",
-      "title_idea": "은행잎추출물, 아스피린 드시는 부모님 혈액순환 영양제로 고르셨다면",
-      "already_covered": false,
-      "covered_posts": [
-        "[약 바로알기 36편] 은행잎추출물효능, 손발 저림엔 맞고 다리 붓기엔 다른 약입니다"
-      ],
-      "source_headlines": [],
-      "keyword_ai": "은행잎추출물",
-      "grounded_by": "search_term",
-      "search_term_volumes": {
-        "은행잎추출물 효능": 1800,
-        "은행잎추출물 부작용": 20,
-        "징코민 효능": 2900,
-        "은행잎추출물": 2880
-      },
-      "news_count": 51,
-      "news_headlines": [
-        {
-          "title": "징코민등 1880개 약품 효능 재평가",
-          "link": "https://n.news.naver.com/mnews/article/001/0003625664?sid=102",
-          "date": "Wed, 30 Dec 1992 07:00:00 +0900"
-        },
-        {
-          "title": "총체적 불법 동방제약 ‘징코민’ 제조업무정지 등 행정처분",
-          "link": "http://news.kukinews.com/article/view.asp?arcid=0009913541&code=46111201&cp=nv",
-          "date": "Thu, 01 Oct 2015 14:37:00 +0900"
-        },
-        {
-          "title": "'징코민' 생산 동방제약, 5개월간 안성공장 제조 못한다",
-          "link": "http://www.kpanews.co.kr/article/show.asp?idx=166856&table=article&category=C",
-          "date": "Fri, 18 Sep 2015 11:49:00 +0900"
-        }
-      ],
-      "search_trend": {
-        "change_rate": 0.0,
-        "direction": "유지",
-        "weekly_avg": 0.0
-      },
-      "expert_gap": {
-        "total_blogs": 1088,
-        "expert_blogs": 135,
-        "gap_ratio": 8.0,
-        "label": "보통"
-      },
-      "search_volume": 2900,
+      "search_volume": 2240,
       "comp_idx": "높음",
-      "pharma_value_calc": 5.0,
+      "pharma_value_calc": 5.2,
       "serp": {
-        "checked_at": "2026-12-20T09:02:45.925Z",
+        "checked_at": "2026-12-20T20:17:18.967Z",
         "status": 200,
         "blog_top": [
           {
-            "blog": "einslove",
-            "age_days": 4,
-            "title": "\"천연 성분이라서 안전한 줄 알았는데..\" 징코민 효능 약이라 확인할 것 많다는 이야기"
+            "blog": "jkr8592",
+            "age_days": 1,
+            "title": "고급스러운 선물 산삼비책원 더 레드 산삼배양근"
           },
           {
-            "blog": "glay5599",
-            "age_days": 21,
-            "title": "“징코민 먹으면서 이 약은 괜찮을까?” 징코민 부작용과 같이 먹으면 안 되는 약"
+            "blog": "achim03",
+            "age_days": 1,
+            "title": "산삼비책진 더 블랙 산삼배양근 부모님선물 추천"
           },
           {
-            "blog": "newlamar",
-            "age_days": 21,
-            "title": "징코민과 은행잎추출물 효능｜혈행 개선과 기억력에 주목하는 이유"
+            "blog": "jjunene_",
+            "age_days": 39,
+            "title": "2026.11.12."
           },
           {
-            "blog": "newlamar",
-            "age_days": 21,
-            "title": "은행잎추출물 징코민 효능, 혈액순환과 기억력 개선에 도움이 될까요?"
+            "blog": "sweetbora1024",
+            "age_days": 39,
+            "title": "2026.11.12."
           },
           {
-            "blog": "byeol200229",
-            "age_days": 14,
-            "title": "징코민효능 은행잎 추출물 혈액순환 기억력 부작용까지"
+            "blog": "gkaldud0623",
+            "age_days": 1,
+            "title": "산삼배양근 스틱 부모님 건강 선물 보고바이오 산삼비책진 더 블랙"
           },
           {
-            "blog": "glay5599",
-            "age_days": 56,
-            "title": "2026.10.26."
+            "blog": "woosom67",
+            "age_days": 5,
+            "title": "암 환자에게 건강한 한 끼 식사/ 완벽한 영양식/ 치유식 100여 가지의 원료를 동결건조한 황성주 ...."
+          },
+          {
+            "blog": "yydail",
+            "age_days": 6,
+            "title": "부모님 명절 선물 추천 종근당건강 천종산삼배양근 30병 한 달 구성 정리"
           }
         ],
-        "median_age_days": 21,
-        "fresh_30d": 5,
+        "median_age_days": 1,
+        "fresh_30d": 3,
         "my_rank": null,
-        "first_blog_y": 6049,
-        "shop_y": 2982,
-        "ad_y": null,
+        "first_blog_y": 6289,
+        "shop_y": 1206,
+        "ad_y": 1572,
         "shop_above_blog": true
       },
       "position_mult": 0.92,
       "opportunity_score": 8.0,
       "opportunity_label": "포화(경쟁 높음)",
       "news_recency": {},
-      "score": 8.0,
+      "score": 9.2,
       "consecutive_days": 1,
-      "previously_written": true,
-      "days_since_written": 49,
-      "novelty": "기존 영역",
+      "previously_written": false,
+      "days_since_written": null,
+      "novelty": "새 영역",
       "suggested_days_2w": 0,
       "in_deep_dive_roots": false,
+      "shopping_rank": null,
+      "novelty_mult": 1.15,
+      "is_new_topic": true,
+      "persistence_mult": 1.0,
+      "rank": 2
+    },
+    {
+      "keyword": "아기 비타민D",
+      "entity": "비타민D",
+      "search_terms": [
+        "아기 비타민D",
+        "신생아 비타민D",
+        "아기 비타민D 드롭"
+      ],
+      "track": "검색형",
+      "source": "shopping",
+      "category": "영양제·성분",
+      "pharma_value": 4,
+      "trend_key": "아기 비타민D",
+      "why_now": "쇼핑 인기검색어에서 '아기비타민d'가 453위에서 101위로 올랐습니다. 겨울이라 햇볕이 줄고 모유 수유 중인 아기에게 비타민D를 따로 먹이라는 권고가 알려지면서 부모들이 찾기 시작한 것으로 보입니다. 블로그의 비타민D 글은 성인 골절·흡수 이야기만 다뤘고 영유아 용량은 아직 다루지 않았습니다.",
+      "pharmacist_angle": "모유 수유아와 분유 수유아는 하루 400IU 권고가 다르게 적용됩니다. 분유 속 비타민D 양을 계산하면 따로 먹일 필요가 없는 아기가 있고, 드롭 한 방울과 한 스포이드를 헷갈려 과량을 먹이는 실수도 있습니다. 이 두 가지를 짚을 수 있습니다.",
+      "title_idea": "아기 비타민D, 분유 먹는 아기에게도 매일 한 방울이 필요할까요",
+      "already_covered": true,
+      "covered_posts": [
+        "비타민D 2000IU, 매일 먹어도 골절은 거의 줄지 않았습니다",
+        "[약 바로알기 34편] 비타민D3효능, 창가에서 햇볕 쬐며 채우고 계셨다면",
+        "비타민D 효과 없다? 복용 타이밍이 문제였습니다."
+      ],
+      "source_headlines": [
+        "쇼핑 인기검색어: 아기비타민d (급상승: 지금 101위, 전에는 453위)"
+      ],
+      "keyword_ai": "아기 비타민D",
+      "grounded_by": "search_term",
+      "search_term_volumes": {
+        "아기 비타민D": 10320,
+        "신생아 비타민D": 5470,
+        "아기 비타민D 드롭": 1000
+      },
+      "news_count": 2867,
+      "news_headlines": [
+        {
+          "title": "“건강위해 마운자로 맞더니 해골 됐네요”…아기만큼 먹고 ‘영양실조...",
+          "link": "https://n.news.naver.com/mnews/article/009/0005777357?sid=103",
+          "date": "Mon, 14 Dec 2026 10:13:00 +0900"
+        },
+        {
+          "title": "우리 아이 비타민D 얼마나 먹여야 할까. 연령별 영양제 섭취 가이드 [육...",
+          "link": "https://n.news.naver.com/mnews/article/023/0004012147?sid=103",
+          "date": "Fri, 27 Nov 2026 17:43:00 +0900"
+        },
+        {
+          "title": "산모 비타민D 부족, 태아 면역까지 흔든다…장내 미생물까지 대물림",
+          "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=685241",
+          "date": "Mon, 20 Jul 2026 14:12:00 +0900"
+        }
+      ],
+      "search_trend": {
+        "change_rate": 5.9,
+        "direction": "유지",
+        "weekly_avg": 88.3
+      },
+      "expert_gap": {
+        "total_blogs": 311978,
+        "expert_blogs": 16938,
+        "gap_ratio": 18.4,
+        "label": "전문가 부족"
+      },
+      "search_volume": 10320,
+      "comp_idx": "중간",
+      "pharma_value_calc": 4.4,
+      "serp": {
+        "checked_at": "2026-12-20T20:17:12.112Z",
+        "status": 200,
+        "blog_top": [
+          {
+            "blog": "onizkaf2",
+            "age_days": 4,
+            "title": "아기 비타민D 권장량, 돌 전후 얼마나 먹이고 언제까지 챙겨야 할까?"
+          },
+          {
+            "blog": "zooty7979",
+            "age_days": 21,
+            "title": "아기 신생아 비타민D 언제까지? 하루 섭취량과 드롭형 비타민D 추천"
+          },
+          {
+            "blog": "petitelin_kr",
+            "age_days": 14,
+            "title": "아기비타민D, 모유수유 중에도 필요할까? 신생아 비타민D 권장섭취량과 먹이는 법"
+          },
+          {
+            "blog": "mtol5588",
+            "age_days": 1,
+            "title": "신생아비타민D 추천 닥터선데이! 아기 뼈건강을 위한 액상비타민"
+          },
+          {
+            "blog": "saenamom",
+            "age_days": 1,
+            "title": "아기비타민d드롭 하루 권장량과 섭취량, 투데이디3 오일로 챙겨본 후기(w.19개월 아기)"
+          },
+          {
+            "blog": "zezalog",
+            "age_days": 3,
+            "title": "아기 비타민D드롭 언제까지 먹일까? 권장량과 투데이디3 오일밤 후기"
+          },
+          {
+            "blog": "yudi_daily_",
+            "age_days": 5,
+            "title": "겨울철 아기 비타민D 부족할까? 권장량과 먹이는 시간 총정리"
+          }
+        ],
+        "median_age_days": 4,
+        "fresh_30d": 5,
+        "my_rank": null,
+        "first_blog_y": 6679,
+        "shop_y": 1482,
+        "ad_y": 1907,
+        "shop_above_blog": true
+      },
+      "position_mult": 0.92,
+      "opportunity_score": 8.1,
+      "opportunity_label": "보통",
+      "news_recency": {},
+      "score": 8.1,
+      "consecutive_days": 1,
+      "previously_written": true,
+      "days_since_written": 7,
+      "novelty": "기존 영역",
+      "suggested_days_2w": 3,
+      "in_deep_dive_roots": true,
+      "shopping_rank": null,
+      "novelty_mult": 1.0,
+      "is_new_topic": false,
+      "persistence_mult": 1.0,
+      "rank": 3
+    },
+    {
+      "keyword": "BNR17 유산균",
+      "entity": "BNR17",
+      "search_terms": [
+        "BNR17",
+        "비에날씬",
+        "BNR17 효과"
+      ],
+      "track": "검색형",
+      "source": "shopping",
+      "category": "영양제·성분",
+      "pharma_value": 3,
+      "trend_key": "BNR17",
+      "why_now": "'비에날씬'이 쇼핑 인기검색어 122위에 올라 있습니다. 같은 날 '독감 유행에 유산균 시장이 기능별 제품으로 확대된다'는 기사도 나와 다이어트 유산균 수요가 이어지는 것으로 보입니다. 9월 글을 쓴 지 3달이 지나 다시 쓸 수 있습니다.",
+      "pharmacist_angle": "지난 글이 균 수 표기를 다뤘다면, 이번에는 사람 대상 시험에서 실제로 빠진 체중 폭과 GLP-1 주사 중에 같이 먹을 의미가 있는지를 다룹니다.",
+      "title_idea": "BNR17, 석 달 먹고 빠진 체중은 시험에서 1kg 안팎이었습니다",
+      "already_covered": false,
+      "covered_posts": [
+        "BNR17 유산균, 통마다 다른 이유는 뒷면 억 단위 숫자에 있어요"
+      ],
+      "source_headlines": [
+        "독감 다시 확산하자 유산균도 달라졌다…6000억원대 시장, 균수보다 생..."
+      ],
+      "keyword_ai": "BNR17 유산균",
+      "grounded_by": "search_term",
+      "search_term_volumes": {
+        "BNR17": 11410,
+        "비에날씬": 17160,
+        "BNR17 효과": 30,
+        "BNR17 유산균": 34670
+      },
+      "news_count": 1227,
+      "news_headlines": [
+        {
+          "title": "에이스바이옴, 대전도시농업진흥협회와 ESG 가치 실현과 지속가능한 지...",
+          "link": "http://www.bizwnews.com/news/articleView.html?idxno=155255",
+          "date": "Tue, 15 Dec 2026 12:52:00 +0900"
+        },
+        {
+          "title": "에이스바이옴, 다이어트 유산균 ‘BNR17 TS’로 대만 수출 박차",
+          "link": "http://www.segyebiz.com/newsView/20260929505609?OutUrl=naver",
+          "date": "Tue, 29 Sep 2026 10:10:00 +0900"
+        },
+        {
+          "title": "에이스바이옴, 다이어트 유산균 'BNR17 TS'로 대만 시장 본격 진출",
+          "link": "https://www.gukjenews.com/news/articleView.html?idxno=3707828",
+          "date": "Tue, 29 Sep 2026 09:36:00 +0900"
+        }
+      ],
+      "search_trend": {
+        "change_rate": 34.3,
+        "direction": "상승",
+        "weekly_avg": 54.4
+      },
+      "expert_gap": {
+        "total_blogs": 17212,
+        "expert_blogs": 700,
+        "gap_ratio": 24.6,
+        "label": "전문가 부족"
+      },
+      "search_volume": 34670,
+      "comp_idx": "높음",
+      "pharma_value_calc": 3.3,
+      "serp": {
+        "checked_at": "2026-12-20T20:17:32.971Z",
+        "status": 200,
+        "blog_top": [
+          {
+            "blog": "dkwjd1319",
+            "age_days": 1,
+            "title": "다이어트 유산균 비에날씬 3개월 구성, BNR17 성분·섭취법·보관법 한눈에 정리"
+          },
+          {
+            "blog": "sony4602",
+            "age_days": 3,
+            "title": "BNR17 유산균 효능과 효과 총정리｜복부지방 감소부터 장 건강까지, 과학적으로 살펴본 진실"
+          },
+          {
+            "blog": "congangel1004",
+            "age_days": 4,
+            "title": "BNR17 유산균 가격 효능, 섭취시간 다이어트 후기"
+          },
+          {
+            "blog": "goodjoyful",
+            "age_days": 28,
+            "title": "다이어트 유산균추천 BNR17 모유유산균, 체중을 관리하며 챙기죠"
+          },
+          {
+            "blog": "multizzang2",
+            "age_days": 21,
+            "title": "BNR17 유산균 효능 부작용, 비에날씬 유산균 프로틴 섭취 후기"
+          },
+          {
+            "blog": "simpplereview",
+            "age_days": 1,
+            "title": "비에날씬프로 BNR17 3통 먹어본 솔직후기"
+          },
+          {
+            "blog": "qlrepdlxj929",
+            "age_days": 1,
+            "title": "BNR17과 K2 유산균, 요요 방지 효과도 있을까?"
+          }
+        ],
+        "median_age_days": 4,
+        "fresh_30d": 5,
+        "my_rank": null,
+        "first_blog_y": 9552,
+        "shop_y": 2699,
+        "ad_y": 3106,
+        "shop_above_blog": true
+      },
+      "position_mult": 0.92,
+      "opportunity_score": 6.9,
+      "opportunity_label": "포화(경쟁 높음)",
+      "news_recency": {},
+      "score": 6.9,
+      "consecutive_days": 1,
+      "previously_written": true,
+      "days_since_written": 94,
+      "novelty": "기존 영역",
+      "suggested_days_2w": 1,
+      "in_deep_dive_roots": true,
       "shopping_rank": null,
       "novelty_mult": 1.0,
       "is_new_topic": true,
@@ -523,1040 +538,838 @@
       "rank": 4
     },
     {
-      "keyword": "새싹보리",
-      "entity": "새싹보리",
+      "keyword": "잠두콩",
+      "entity": "누에콩",
       "search_terms": [
-        "새싹보리 효능",
-        "새싹보리 부작용",
-        "새싹보리 가루"
+        "누에콩",
+        "누에콩 부작용",
+        "잠두콩"
       ],
       "track": "검색형",
-      "source": "shopping",
-      "category": "영양제·성분",
-      "pharma_value": 3,
-      "trend_key": "새싹보리",
-      "why_now": "쇼핑 인기검색어에서 364위에서 286위로 올라왔습니다. 혈당·다이어트 분말로 꾸준히 찾는 품목인데 블로그에서는 아직 다룬 적이 없습니다.",
-      "pharmacist_angle": "폴리코사놀·사포나린 함량 표기를 근거로 실제 사람 연구가 있는지 따집니다. 칼륨·비타민K 함량 때문에 신장질환 환자와 와파린 복용자가 주의할 점을 짚습니다.",
-      "title_idea": "새싹보리 가루, 와파린 드시는 부모님 아침 한 잔에 넣으셨다면",
+      "source": "news",
+      "category": "소비자건강",
+      "pharma_value": 4,
+      "trend_key": "누에콩",
+      "why_now": "다이어트·건강식으로 누에콩을 먹은 아이들에게 황달과 콜라색 소변이 나타났다는 보도가 나왔습니다. 볶은 콩 간식이나 분말 형태로 국내에서도 유행하고 있어 부모들이 검색할 시점입니다.",
+      "pharmacist_angle": "G6PD 결핍증과 잠두중독(favism)의 기전, 비신·콘비신이 익혀도 없어지지 않는 이유를 설명합니다. 같은 결핍이 있을 때 피해야 할 약(일부 항말라리아제·설폰아마이드 등)까지 묶어 약사만 쓸 수 있는 글이 됩니다.",
+      "title_idea": "누에콩, 볶아 먹여도 아이 소변이 콜라색이 될 수 있는 이유",
       "already_covered": false,
       "covered_posts": [],
-      "source_headlines": [],
-      "keyword_ai": "새싹보리",
+      "source_headlines": [
+        "다이어트·건강식 '누에콩' 먹은 아이들⋯황달·콜라색 소변 등 증상..."
+      ],
+      "keyword_ai": "누에콩",
       "grounded_by": "search_term",
       "search_term_volumes": {
-        "새싹보리 효능": 2320,
-        "새싹보리 부작용": 20,
-        "새싹보리 가루": 420,
-        "새싹보리": 4710
+        "누에콩": 330,
+        "누에콩 부작용": 20,
+        "잠두콩": 670
       },
-      "news_count": 12387,
+      "news_count": 130,
       "news_headlines": [
         {
-          "title": "겨울 장마에 이모작 무너지나?.. 군산 보리 파종 반토막",
-          "link": "https://n.news.naver.com/mnews/article/659/0000049668?sid=102",
-          "date": "Thu, 17 Dec 2026 20:02:00 +0900"
+          "title": "“잠두콩을 으깨면”…레몬·커민 넣은 이집트식 풀 메담스",
+          "link": "https://www.vegannews.co.kr/news/article.html?no=401874",
+          "date": "Sat, 07 Nov 2026 22:10:00 +0900"
         },
         {
-          "title": "R] 겨울 장마에 이모작 무너지나?.. 군산 보리 파종 반토막",
-          "link": "http://andongmbc.co.kr/adboard/NewsView86327",
-          "date": "Fri, 18 Dec 2026 09:06:00 +0900"
+          "title": "&lt;화제&gt; 잠두콩 재배로 부농 꿈 키우는 농부",
+          "link": "https://n.news.naver.com/mnews/article/001/0004542574?sid=102",
+          "date": "Wed, 16 Jun 1999 08:02:00 +0900"
         },
         {
-          "title": "[전문가칼럼] 작은 새싹에서 발견한 우리 농산물의 새로운 가치",
-          "link": "http://www.newsfarm.co.kr/news/articleView.html?idxno=103267",
-          "date": "Fri, 11 Dec 2026 13:00:00 +0900"
+          "title": "씨앗도 심고 내 화분도 만들고",
+          "link": "https://www.mediajeju.com/news/articleView.html?idxno=367599",
+          "date": "Mon, 30 Nov 2026 10:30:00 +0900"
         }
       ],
       "search_trend": {
-        "change_rate": -7.9,
+        "change_rate": -0.0,
         "direction": "유지",
-        "weekly_avg": 25.1
+        "weekly_avg": 64.8
       },
       "expert_gap": {
-        "total_blogs": 167728,
-        "expert_blogs": 1070,
-        "gap_ratio": 156.6,
+        "total_blogs": 5376,
+        "expert_blogs": 26,
+        "gap_ratio": 199.1,
         "label": "전문가 갭 큼"
       },
-      "search_volume": 4710,
-      "comp_idx": "높음",
-      "pharma_value_calc": 3.9,
+      "search_volume": 670,
+      "comp_idx": "중간",
+      "pharma_value_calc": 5.2,
       "serp": {
-        "checked_at": "2026-12-20T09:02:32.328Z",
+        "checked_at": "2026-12-20T20:17:45.968Z",
         "status": 200,
         "blog_top": [
           {
-            "blog": "kingking69",
-            "age_days": 6,
-            "title": "매일 챙겨 먹는 무농약새싹보리, 제대로 먹는 법"
-          },
-          {
-            "blog": "yh9766",
-            "age_days": 3,
-            "title": "맛도 좋고 건강에도 좋은 겨울 새싹보리"
-          },
-          {
-            "blog": "sarangmam57",
+            "blog": "ekpuhaha1",
             "age_days": 5,
-            "title": "새싹보리 분말 추천ㅣ말차 맛이라 먹기 쉬운 금의 아오지루 후기"
+            "title": "\"콩 속에 도파민의 원료가 들어 있다고?\" 다른 콩과 구별되는 잠두콩의 독특한 성분 L-도파"
           },
           {
-            "blog": "syeori0426",
-            "age_days": 6,
-            "title": "새싹보리차가 간에 좋다던데… 티백과 새싹보리 분말은 다릅니다"
-          },
-          {
-            "blog": "pkeynam",
-            "age_days": 7,
-            "title": "새싹보리 키우는 방법 | 보리 불리는 시간 | 수경재배 | 실내 새싹보리 재배"
-          },
-          {
-            "blog": "toybabu",
+            "blog": "world0_",
             "age_days": 14,
-            "title": "제주 새싹보리&컬리케일 분말 스틱, 로컬블룸으로 시작하는 하루 한 포 그린 루틴 후기"
+            "title": "이집트의 밥상, 잠두콩과 코샤리"
+          },
+          {
+            "blog": "estar_choi",
+            "age_days": 28,
+            "title": "파바빈 허머스 만드는 법 | 마른 잠두콩 불리기·껍질 까기·삶는 시간, 병아리콩 대신 만든 고소한...."
+          },
+          {
+            "blog": "dodo0427",
+            "age_days": 28,
+            "title": "\"콩 반찬이라 안심했는데…\" 잠두콩은 조심하세요."
+          },
+          {
+            "blog": "somedayrecipe",
+            "age_days": 28,
+            "title": "[이집트] 타미야 (Tamiya) - 이집트식 잠두콩 튀김"
+          },
+          {
+            "blog": "farmer-sweet",
+            "age_days": 6,
+            "title": "2026 토종잠두콩, 토종검은완두, 스파클완두콩 심기"
+          },
+          {
+            "blog": "gwatteul",
+            "age_days": 28,
+            "title": "“콩을 넣은 식단, 일주일 뒤 공복혈당은 어땠을까요?” 건강한 성인 연구에서 공복혈당이 낮아진...."
           }
         ],
-        "median_age_days": 6,
+        "median_age_days": 28,
         "fresh_30d": 5,
         "my_rank": null,
-        "first_blog_y": 6999,
-        "shop_y": 139,
-        "ad_y": 526,
+        "first_blog_y": 6895,
+        "shop_y": 1472,
+        "ad_y": 1753,
         "shop_above_blog": true
       },
       "position_mult": 0.92,
-      "opportunity_score": 6.6,
-      "opportunity_label": "포화(경쟁 높음)",
+      "opportunity_score": 6.8,
+      "opportunity_label": "보통",
       "news_recency": {},
-      "score": 7.6,
+      "score": 6.8,
       "consecutive_days": 1,
       "previously_written": false,
       "days_since_written": null,
-      "novelty": "새 영역",
-      "suggested_days_2w": 0,
+      "novelty": "새 영역(다시 제안)",
+      "suggested_days_2w": 3,
       "in_deep_dive_roots": false,
-      "shopping_rank": 286,
-      "novelty_mult": 1.15,
+      "shopping_rank": null,
+      "novelty_mult": 1.0,
       "is_new_topic": true,
       "persistence_mult": 1.0,
       "rank": 5
     },
     {
-      "keyword": "간에 좋은 영양제",
-      "entity": "간 영양제",
+      "keyword": "레몬즙 효능",
+      "entity": "레몬즙",
       "search_terms": [
-        "간에 좋은 영양제",
-        "간 영양제 추천",
-        "간약 추천"
+        "레몬즙 공복",
+        "레몬즙 효능",
+        "레몬즙 다이어트"
       ],
       "track": "검색형",
-      "source": "shopping",
-      "category": "영양제·성분",
-      "pharma_value": 4,
-      "trend_key": "간 영양제",
-      "why_now": "'간에좋은'(28위), '간에좋은영양제'(43위), '간에좋은약'(48위), '간약추천'(54위)이 한꺼번에 상위권입니다. 같은 날 '간 영양제, 많이 먹을수록 좋을까' 기사도 나왔습니다. 연말 술자리 시즌이라 수요가 큽니다.",
-      "pharmacist_angle": "UDCA·실리마린·비타민B·타우린이 여러 제품에 겹쳐 들어가는 구조를 성분표로 풀어 봅니다. 간 수치가 높다는 건 원인 검사가 먼저라는 신호라는 점도 짚습니다.",
-      "title_idea": "간에 좋은 영양제, 세 통을 같이 드시면 같은 성분을 세 번 드시는 셈입니다",
+      "source": "news",
+      "category": "소비자건강",
+      "pharma_value": 3,
+      "trend_key": "레몬즙",
+      "why_now": "'공복 레몬즙·애사비'가 체중 감량 효과가 없고 위를 망칠 수 있다는 기사가 같은 날 두 건 나왔습니다. 애사비 글은 이미 있으니, 레몬즙은 따로 떼어 새로 쓸 수 있습니다.",
+      "pharmacist_angle": "공복 산성 음료가 역류성식도염, 치아 법랑질, 위산억제제(PPI·P-CAB) 복용 중인 사람에게 어떤 의미인지 설명합니다. 기존 속쓰림 글과 연결할 수 있습니다.",
+      "title_idea": "레몬즙 공복, 위장약 드시는 분이 아침마다 마시면 약을 두 번 이기려는 셈입니다",
       "already_covered": false,
-      "covered_posts": [
-        "[약 고르기 28편] 약국피로회복제, 간 영양제 두 통째인데 피로가 그대로라면"
-      ],
+      "covered_posts": [],
       "source_headlines": [
-        "간 영양제, 많이 먹을수록 좋을까?… 약사가 알려주는 성분보다 중요한..."
+        "공복 레몬즙·애사비의 배신... 전문가들이 지목한 최악의 아침 식사는...",
+        "살 빠진다더니 오히려 위 망가진다…아침마다 마시던 '이것'"
       ],
-      "keyword_ai": "간에 좋은 영양제",
+      "keyword_ai": "레몬즙 공복",
       "grounded_by": "search_term",
       "search_term_volumes": {
-        "간에 좋은 영양제": 5700,
-        "간 영양제 추천": 1000,
-        "간약 추천": 70
+        "레몬즙 공복": 30,
+        "레몬즙 효능": 5660,
+        "레몬즙 다이어트": 130
       },
-      "news_count": 8299,
+      "news_count": 1499,
       "news_headlines": [
         {
-          "title": "영양제, 많이 먹으면 좋은 줄 알았는데…이 장기에는 치명적 [김효경의...",
-          "link": "https://n.news.naver.com/mnews/article/119/0003166342?sid=103",
-          "date": "Tue, 15 Dec 2026 04:00:00 +0900"
+          "title": "김소영도 효과 봤다…쉽게 살 빼려면 레몬즙에 '이것' 한 스푼",
+          "link": "https://www.wikitree.co.kr/articles/1049894",
+          "date": "Wed, 14 May 2025 22:42:00 +0900"
         },
         {
-          "title": "&quot;물 안 마시고 비타민C 고용량 먹으면&quot;…전문의가 알려준 영양제 고르는...",
-          "link": "https://n.news.naver.com/mnews/article/003/0014380268?sid=102",
-          "date": "Sun, 13 Dec 2026 13:46:00 +0900"
+          "title": "홈쇼핑 인기상품 유기농 레몬즙 스틱, 잘 고르는 방법은?",
+          "link": "http://www.livesnews.com/news/article.html?no=42629",
+          "date": "Mon, 02 Sep 2024 15:18:00 +0900"
         },
         {
-          "title": "몸에 좋으라고 먹었는데 간이 아프다? 약·영양제 복용 주의",
-          "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551168",
-          "date": "Fri, 11 Dec 2026 05:52:00 +0900"
+          "title": "제철 맞은 굴… 레몬즙 뿌려 먹으니 이런 효능이?",
+          "link": "https://n.news.naver.com/mnews/article/346/0000018331?sid=103",
+          "date": "Mon, 27 Nov 2017 11:28:00 +0900"
         }
       ],
       "search_trend": {
-        "change_rate": 0.0,
+        "change_rate": -7.2,
         "direction": "유지",
-        "weekly_avg": 0.0
+        "weekly_avg": 78.7
       },
       "expert_gap": {
-        "total_blogs": 3405494,
-        "expert_blogs": 131263,
-        "gap_ratio": 25.9,
-        "label": "전문가 부족"
+        "total_blogs": 235168,
+        "expert_blogs": 2367,
+        "gap_ratio": 99.3,
+        "label": "전문가 갭 큼"
       },
-      "search_volume": 5700,
+      "search_volume": 5660,
       "comp_idx": "높음",
-      "pharma_value_calc": 4.4,
+      "pharma_value_calc": 3.9,
       "serp": {
-        "checked_at": "2026-12-20T09:03:01.226Z",
+        "checked_at": "2026-12-20T20:17:59.652Z",
         "status": 200,
         "blog_top": [
           {
-            "blog": "goodjoyful",
-            "age_days": 28,
-            "title": "남편과 함께 생각한 40대남자영양제, 간기능 간영양제 선택 기준"
+            "blog": "nsunha",
+            "age_days": 1,
+            "title": "레몬수 레몬물 레몬즙 효능, 유기농 레몬즙 스틱으로 즐기는 겨울 활용법"
           },
           {
-            "blog": "lee700415",
-            "age_days": 14,
-            "title": "간이 보내는 응급 신호, 간기능저하 증상부터 간에 좋은 영양제는?"
+            "blog": "tim0510",
+            "age_days": 1,
+            "title": "레몬즙 효능 레몬물 효능 레몬수 효능, BD사이언스 유기농 NFC 100% 레몬즙으로 즐기는 겨울 생강레.."
           },
           {
-            "blog": "lee700415",
-            "age_days": 47,
-            "title": "2026.11.04."
+            "blog": "jomallaeng87",
+            "age_days": 1,
+            "title": "레몬차 레몬즙 스틱 추천, 유기농 NFC 100% 레몬즙 효능과 활용법"
           },
           {
-            "blog": "zzzbina",
-            "age_days": 14,
-            "title": "간에좋은음식 추천, 간영양제 실리마린 성분 간기능영양제!"
-          },
-          {
-            "blog": "phytonutri",
-            "age_days": 28,
-            "title": "성분표 안 보고 고른 간건강 영양제가 아쉬운 이유"
+            "blog": "quin1234",
+            "age_days": 21,
+            "title": "레몬물 효능 홈카페 '대용량 BD 사이언스 유기농 레몬즙' 겨울간식 활용법 (레몬수 효능)"
           },
           {
             "blog": "medinote",
-            "age_days": 21,
-            "title": "밀크씨슬 효능 실리마린 부작용 간에 좋을까"
-          },
-          {
-            "blog": "rose2000m",
-            "age_days": 3,
-            "title": "밀크씨슬 효능, 간에 좋은 영양제로 불리는 이유"
+            "age_days": 14,
+            "title": "레몬즙효능 레몬물효능 레몬효능, 레몬디톡스효과 정말 있을까?"
           }
         ],
-        "median_age_days": 28,
-        "fresh_30d": 4,
+        "median_age_days": 1,
+        "fresh_30d": 5,
         "my_rank": null,
-        "first_blog_y": 8608,
-        "shop_y": 1957,
-        "ad_y": 120,
+        "first_blog_y": 8051,
+        "shop_y": 3271,
+        "ad_y": 3678,
         "shop_above_blog": true
       },
       "position_mult": 0.92,
-      "opportunity_score": 7.6,
+      "opportunity_score": 6.7,
       "opportunity_label": "포화(경쟁 높음)",
       "news_recency": {},
-      "score": 7.6,
+      "score": 6.7,
       "consecutive_days": 1,
-      "previously_written": true,
-      "days_since_written": 20,
-      "novelty": "기존 영역",
-      "suggested_days_2w": 3,
+      "previously_written": false,
+      "days_since_written": null,
+      "novelty": "새 영역(다시 제안)",
+      "suggested_days_2w": 1,
       "in_deep_dive_roots": false,
-      "shopping_rank": 338,
+      "shopping_rank": null,
       "novelty_mult": 1.0,
       "is_new_topic": true,
       "persistence_mult": 1.0,
       "rank": 6
     },
     {
-      "keyword": "수험생 영양제",
-      "entity": "청소년 영양제",
+      "keyword": "강아지 기관지 영양제",
+      "entity": "강아지 기관지협착",
       "search_terms": [
-        "중학생 영양제",
-        "청소년 영양제",
-        "수험생 영양제"
+        "강아지 기관지 영양제",
+        "강아지 기관지협착",
+        "강아지 거위소리 기침"
       ],
       "track": "검색형",
-      "source": "shopping",
+      "source": "news",
       "category": "영양제·성분",
       "pharma_value": 3,
-      "trend_key": "청소년 영양제",
-      "why_now": "'중학생영양제'가 295위에서 215위로 올라왔습니다. 겨울방학을 앞두고 부모가 찾는 수요입니다. 이미 제안된 키 성장·어린이 비타민과 겹치지 않는 '청소년 연령대' 글감입니다.",
-      "pharmacist_angle": "청소년 권장섭취량 기준으로 실제로 모자라기 쉬운 영양소(철·칼슘·비타민D)와 광고에서 미는 성분을 나눠 봅니다. 성인용 고함량 제품을 반 알씩 주는 실수도 짚습니다.",
-      "title_idea": "중학생 영양제, 엄마 종합비타민 반 알로 대신하고 계셨다면",
+      "trend_key": "강아지 기관지",
+      "why_now": "닥터리코 브레스 2.0 리뉴얼과 펫 영양제 연말 마케팅 기사가 잇따랐습니다. 겨울철 소형견 거위소리 기침으로 보호자 검색이 늘어나는 시기입니다.",
+      "pharmacist_angle": "기관지 영양제에 흔히 들어가는 성분(콘드로이친·글루코사민 등)이 기관 연골에 근거가 있는지 따져 봅니다. 영양제로 버티면 안 되는 호흡 곤란 신호와 기침약 계열을 구분해 설명합니다.",
+      "title_idea": "강아지 기관지 영양제, 거위소리 기침이 밤마다 늘면 영양제보다 먼저 볼 것",
       "already_covered": false,
       "covered_posts": [],
-      "source_headlines": [],
-      "keyword_ai": "중학생 영양제",
+      "source_headlines": [
+        "닥터리코, 강아지 기관지 영양제 '닥터리코 브레스 2.0' 리뉴얼 출시"
+      ],
+      "keyword_ai": "강아지 기관지 영양제",
       "grounded_by": "search_term",
       "search_term_volumes": {
-        "중학생 영양제": 1100,
-        "청소년 영양제": 2210,
-        "수험생 영양제": 3700
+        "강아지 기관지 영양제": 3770,
+        "강아지 기관지협착": 120,
+        "강아지 거위소리 기침": 30
       },
-      "news_count": 3407,
+      "news_count": 186,
       "news_headlines": [
         {
-          "title": "[단독]‘서울대’ 간판 단 위바이옴 수험생 두뇌영양제…알고 보니 노인...",
-          "link": "https://n.news.naver.com/mnews/article/018/0006426052?sid=101",
-          "date": "Wed, 16 Dec 2026 08:03:00 +0900"
+          "title": "닥터리코, 강아지 기관지 영양제 ‘닥터리코 브레스 2.0’ 리뉴얼 출시",
+          "link": "https://www.gosiweek.com/article/1065588369825049",
+          "date": "Fri, 18 Dec 2026 13:48:00 +0900"
         },
         {
-          "title": "‘수험생 팔이’ 대웅제약, 부당광고 전체 적발 판매액 80% 육박…여전히...",
-          "link": "http://www.segyebiz.com/newsView/20261029511703?OutUrl=naver",
-          "date": "Wed, 25 Nov 2026 08:20:00 +0900"
+          "title": "펫생각 '2026 케이펫페어 부산' 참가…오메가3 영양제 선보인다",
+          "link": "https://n.news.naver.com/mnews/article/421/0009339733?sid=101",
+          "date": "Fri, 11 Dec 2026 10:14:00 +0900"
         },
         {
-          "title": "&quot;집중력 높여준다더니&quot;...수험생 노린 '가짜 영양제'의 정체 [자막뉴스...",
-          "link": "https://n.news.naver.com/mnews/article/052/0002425889?sid=102",
-          "date": "Fri, 30 Oct 2026 08:12:00 +0900"
+          "title": "올뉴펫, 강아지 영양제 품질관리 차별화 … 성분별 함량 공개ㆍ냉장배송...",
+          "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145497",
+          "date": "Mon, 14 Dec 2026 12:40:00 +0900"
         }
       ],
       "search_trend": {
-        "change_rate": 0.0,
+        "change_rate": 6.5,
         "direction": "유지",
-        "weekly_avg": 0.0
+        "weekly_avg": 82.5
       },
       "expert_gap": {
-        "total_blogs": 347944,
-        "expert_blogs": 14713,
-        "gap_ratio": 23.6,
-        "label": "전문가 부족"
+        "total_blogs": 35938,
+        "expert_blogs": 740,
+        "gap_ratio": 48.5,
+        "label": "전문가 갭 큼"
       },
-      "search_volume": 3700,
-      "comp_idx": "중간",
-      "pharma_value_calc": 3.3,
+      "search_volume": 3770,
+      "comp_idx": "높음",
+      "pharma_value_calc": 3.9,
       "serp": {
-        "checked_at": "2026-12-20T09:02:54.057Z",
+        "checked_at": "2026-12-20T20:17:52.927Z",
         "status": 200,
         "blog_top": [
           {
-            "blog": "choi__bb",
+            "blog": "blue_bells82",
+            "age_days": 4,
+            "title": "강아지 영양제 기관지영양제 프롬더셀 먹는 모습"
+          },
+          {
+            "blog": "lhspdb8",
+            "age_days": 21,
+            "title": "강아지기관지영양제, 왜 다들 브레스핏 쓰는지 직접 써봤습니다"
+          },
+          {
+            "blog": "qbxl7love",
+            "age_days": 21,
+            "title": "겨울 산책 중 켁켁, 찬바람 때문일까? 강아지 기관지영양제 설채현 브레스핏"
+          },
+          {
+            "blog": "blue_bells82",
+            "age_days": 14,
+            "title": "강아지 영양제 후기, 잘 먹는 기관지 영양제 프롬더셀"
+          },
+          {
+            "blog": "lullut",
             "age_days": 28,
-            "title": "수험생비타민C 추천! 트루틴 올인원 루틴팩 청소년종합영양제"
+            "title": "켁켁거림 걱정 끝!! 라이프펫 브레스 강아지 기관지 협착증 영양제 후기"
           },
           {
-            "blog": "lwr0509",
-            "age_days": 40,
-            "title": "2026.11.11."
+            "blog": "manyuchen",
+            "age_days": 1,
+            "title": "강아지 종합영양제 추천｜디어랩스 울애기쌩쌩 이너플러스 후기, 눈물·기관지 걱정에 매일 챙겨...."
           },
           {
-            "blog": "mkhiya1",
-            "age_days": 14,
-            "title": "수험생비타민 청소년종합영양제 트루틴 비타민C 선택한 이유"
-          },
-          {
-            "blog": "bosong0317",
-            "age_days": 3,
-            "title": "수험생 두뇌영양제, 노인용 원료였다고? 부작용 주의법"
-          },
-          {
-            "blog": "safety3531",
-            "age_days": 40,
-            "title": "2026.11.11."
-          },
-          {
-            "blog": "dkfnsl87",
-            "age_days": 14,
-            "title": "청소년종합영양제, 수험생비타민 고를 때 눈여겨볼 아스타잔틴"
-          },
-          {
-            "blog": "yhjiddi",
-            "age_days": 81,
-            "title": "2026.10.01."
+            "blog": "ttuuiioo0312",
+            "age_days": 1,
+            "title": "［ 강아지 항산화 / 강아지 기관지 영양제 ］본아페티 강아지 캡슐 영양제 고기능성 항산화"
           }
         ],
-        "median_age_days": 28,
-        "fresh_30d": 3,
+        "median_age_days": 21,
+        "fresh_30d": 5,
         "my_rank": null,
-        "first_blog_y": 8393,
-        "shop_y": 1684,
-        "ad_y": 120,
+        "first_blog_y": 11095,
+        "shop_y": 1448,
+        "ad_y": 1819,
         "shop_above_blog": true
       },
       "position_mult": 0.92,
-      "opportunity_score": 5.4,
-      "opportunity_label": "보통",
-      "news_recency": {},
-      "score": 6.2,
-      "consecutive_days": 1,
-      "previously_written": false,
-      "days_since_written": null,
-      "novelty": "새 영역",
-      "suggested_days_2w": 0,
-      "in_deep_dive_roots": false,
-      "shopping_rank": null,
-      "novelty_mult": 1.15,
-      "is_new_topic": true,
-      "persistence_mult": 1.0,
-      "rank": 7
-    },
-    {
-      "keyword": "렉틴",
-      "entity": "렉틴",
-      "search_terms": [
-        "렉틴 음식",
-        "렉틴 프리",
-        "렉틴 부작용"
-      ],
-      "track": "검색형",
-      "source": "news",
-      "category": "소비자건강",
-      "pharma_value": 3,
-      "trend_key": "렉틴",
-      "why_now": "관절염 명의 칼럼이 구석기 다이어트와 함께 렉틴·피틴산을 '식물 독성 성분'으로 소개했습니다. 누에콩 중독 기사와도 이어져 콩류 안전성 관심이 커졌습니다.",
-      "pharmacist_angle": "강낭콩을 덜 익혔을 때 생기는 렉틴 중독은 실제로 있는 일입니다. 반면 '렉틴 프리 식단'이 관절염에 좋다는 근거는 다른 이야기라는 점을 나눠 설명합니다.",
-      "title_idea": "렉틴, 콩을 끊기 전에 압력솥부터 확인하세요",
-      "already_covered": false,
-      "covered_posts": [],
-      "source_headlines": [
-        "[관절염 명의의 진료실]인류의 진화가 알려주는 인간에게 좋은 음식의 ..."
-      ],
-      "keyword_ai": "렉틴",
-      "grounded_by": "search_term",
-      "search_term_volumes": {
-        "렉틴 음식": 20,
-        "렉틴 프리": 20,
-        "렉틴 부작용": 40,
-        "렉틴": 390
-      },
-      "news_count": 855,
-      "news_headlines": [
-        {
-          "title": "[관절염 명의의 진료실]인류의 진화가 알려주는 인간에게 좋은 음식의 ...",
-          "link": "https://www.ikunkang.com/news/articleView.html?idxno=51759",
-          "date": "Thu, 03 Dec 2026 08:00:00 +0900"
-        },
-        {
-          "title": "2023년 의료비 충격 넘은 美 헬스케어 휴매나, 고성과 플랜 투자로 반등...",
-          "link": "https://www.g-enews.com/view.php?ud=202612110813044825fda4f5ab74_1",
-          "date": "Fri, 11 Dec 2026 08:32:00 +0900"
-        },
-        {
-          "title": "장 점막에 렉틴이 광범위 항균 작용을 한다?",
-          "link": "http://www.whosaeng.com/168044",
-          "date": "Tue, 10 Feb 2026 10:40:00 +0900"
-        }
-      ],
-      "search_trend": {
-        "change_rate": 0.0,
-        "direction": "유지",
-        "weekly_avg": 0.0
-      },
-      "expert_gap": {
-        "total_blogs": 19590,
-        "expert_blogs": 423,
-        "gap_ratio": 46.2,
-        "label": "전문가 갭 큼"
-      },
-      "search_volume": 390,
-      "comp_idx": "높음",
-      "pharma_value_calc": 3.9,
-      "serp": {
-        "checked_at": "2026-12-20T09:03:14.261Z",
-        "status": 200,
-        "blog_top": [
-          {
-            "blog": "neost07",
-            "age_days": 4,
-            "title": "슈퍼푸드 잡곡밥 렌틸콩 종류(브라운 그린 레드 옐로우 블랙 벨루가 렌틸콩) 영양 효능 유의할점(...."
-          },
-          {
-            "blog": "jungjoonmin",
-            "age_days": 7,
-            "title": "흰강낭콩 효능과 여름 제철 시기, 렉틴 없애는 삶기와 보관법"
-          },
-          {
-            "blog": "insigt",
-            "age_days": 1,
-            "title": "강낭콩 효능, 단백질·식이섬유 챙기는 법과 생콩 렉틴 안전하게 삶는 순서"
-          },
-          {
-            "blog": "news_8282",
-            "age_days": 0,
-            "title": "※설익으면 독소 폭탄※ 밥에 넣기 전 반드시 끓여야 배탈 안 나는 콩"
-          },
-          {
-            "blog": "yesomini12",
-            "age_days": 7,
-            "title": "\"반드시 푹 익히세요..\" 덜 익으면 장에서 염증파티 벌어집니다"
-          },
-          {
-            "blog": "carni_day",
-            "age_days": 52,
-            "title": "2026.10.30."
-          },
-          {
-            "blog": "snowmom2",
-            "age_days": 14,
-            "title": "장 건강에 좋다는 강낭콩 효능, 잘못 익히면 독이 된다고요? 올바른 강낭콩 먹는법"
-          }
-        ],
-        "median_age_days": 4,
-        "fresh_30d": 5,
-        "my_rank": null,
-        "first_blog_y": 3750,
-        "shop_y": null,
-        "ad_y": null,
-        "shop_above_blog": false
-      },
-      "position_mult": 1.0,
-      "opportunity_score": 5.1,
+      "opportunity_score": 6.4,
       "opportunity_label": "포화(경쟁 높음)",
       "news_recency": {},
-      "score": 5.1,
-      "consecutive_days": 1,
-      "previously_written": false,
-      "days_since_written": null,
-      "novelty": "새 영역(다시 제안)",
-      "suggested_days_2w": 1,
-      "in_deep_dive_roots": false,
-      "shopping_rank": null,
-      "novelty_mult": 1.0,
-      "is_new_topic": true,
-      "persistence_mult": 1.0,
-      "rank": 8
-    },
-    {
-      "keyword": "멜로우네이처",
-      "entity": "멜로우네이처",
-      "search_terms": [
-        "멜로우네이처",
-        "멜로우네이처 성분",
-        "멜로우네이처 후기"
-      ],
-      "track": "검색형",
-      "source": "shopping",
-      "category": "영양제·성분",
-      "pharma_value": 2,
-      "trend_key": "멜로우네이처",
-      "why_now": "487위에서 59위로 급상승했고 '멜로우네이쳐' 표기도 새로 진입해 실제 수요가 확실합니다. 다만 브랜드인지 원료인지 정체 확인이 필요합니다. 주성분이 드러나면 그 성분으로 대상을 바꿔 씁니다.",
-      "pharmacist_angle": "정체를 확인한 뒤 주성분의 인정 기능성과 함량, 사람 연구 유무를 짚는 '성분표 읽기' 앵글로 갑니다.",
-      "title_idea": "멜로우네이처, 요즘 갑자기 찾는 그 제품 뒷면에서 병원 약사가 보는 한 줄",
-      "already_covered": false,
-      "covered_posts": [],
-      "source_headlines": [],
-      "keyword_ai": "멜로우네이처",
-      "grounded_by": "search_term",
-      "search_term_volumes": {
-        "멜로우네이처": 2360,
-        "멜로우네이처 성분": 20,
-        "멜로우네이처 후기": 20
-      },
-      "news_count": 165,
-      "news_headlines": [
-        {
-          "title": "[bnt포토] 멜로우네이처-릴네이처, 베트남 건강 음료 '나원' 국내 론칭",
-          "link": "https://www.bntnews.co.kr/article/view/bnt201911110047",
-          "date": "Mon, 11 Nov 2019 10:32:00 +0900"
-        },
-        {
-          "title": "글로벌 건강 음료 전문 브랜드 '나원', 한국 론칭",
-          "link": "http://www.sisaon.co.kr/news/articleView.html?idxno=103943",
-          "date": "Fri, 08 Nov 2019 11:11:00 +0900"
-        },
-        {
-          "title": "[포토] 신진수-박동준, '베트남 Nawon(나원) 최고!'",
-          "link": "http://www.newsfreezone.co.kr/news/articleView.html?idxno=206004",
-          "date": "Mon, 11 Nov 2019 22:39:00 +0900"
-        }
-      ],
-      "search_trend": {
-        "change_rate": 0.0,
-        "direction": "유지",
-        "weekly_avg": 0.0
-      },
-      "expert_gap": {
-        "total_blogs": 2228,
-        "expert_blogs": 231,
-        "gap_ratio": 9.6,
-        "label": "보통"
-      },
-      "search_volume": 2360,
-      "comp_idx": "중간",
-      "pharma_value_calc": 2.0,
-      "serp": {
-        "checked_at": "2026-12-20T09:03:07.809Z",
-        "status": 200,
-        "blog_top": [
-          {
-            "blog": "saisa9",
-            "age_days": 21,
-            "title": "[내돈내산] 식물성 멜라토닌 5mg 추천? 멜로우네이처 슬립 후기｜테아닌까지 담은 수면 관리 제품"
-          },
-          {
-            "blog": "gganggan22",
-            "age_days": 61,
-            "title": "2026.10.21."
-          },
-          {
-            "blog": "yuyun_house",
-            "age_days": 102,
-            "title": "2026.09.10."
-          },
-          {
-            "blog": "frenchfries365",
-            "age_days": 92,
-            "title": "2026.09.20."
-          },
-          {
-            "blog": "youngranchi",
-            "age_days": 163,
-            "title": "2026.07.11."
-          }
-        ],
-        "median_age_days": 92,
-        "fresh_30d": 1,
-        "my_rank": null,
-        "first_blog_y": 3503,
-        "shop_y": 139,
-        "ad_y": 519,
-        "shop_above_blog": true
-      },
-      "position_mult": 0.97,
-      "opportunity_score": 3.3,
-      "opportunity_label": "보통",
-      "news_recency": {},
-      "score": 3.8,
-      "consecutive_days": 1,
-      "previously_written": false,
-      "days_since_written": null,
-      "novelty": "새 영역",
-      "suggested_days_2w": 0,
-      "in_deep_dive_roots": false,
-      "shopping_rank": 59,
-      "novelty_mult": 1.15,
-      "is_new_topic": true,
-      "persistence_mult": 1.0,
-      "rank": 9
-    },
-    {
-      "keyword": "청소년 프로틴",
-      "entity": "청소년 단백질",
-      "search_terms": [
-        "청소년 프로틴",
-        "중학생 단백질 쉐이크",
-        "청소년 단백질 섭취량"
-      ],
-      "track": "검색형",
-      "source": "news",
-      "category": "소비자건강",
-      "pharma_value": 3,
-      "trend_key": "청소년 단백질",
-      "why_now": "'청소년을 겨냥한 고단백 열풍' 기사에서 청소년 권장량이 몸무게당 0.9g으로 생각보다 적다고 짚었습니다. 쇼핑 검색어 '중학생영양제' 상승과도 맞물립니다.",
-      "pharmacist_angle": "몸무게 50kg 중학생이면 하루 45g입니다. 우유·계란·고기로 이미 채우는 양과 프로틴 한 스쿱을 비교해 보여 줍니다. 크레아틴·부스터가 섞인 성인용 제품은 피하라는 점도 짚습니다.",
-      "title_idea": "청소년 프로틴, 운동하는 중학생 아이에게 어른 통을 그대로 사 주셨다면",
-      "already_covered": false,
-      "covered_posts": [],
-      "source_headlines": [
-        "청소년을 겨냥한 고단백 열풍"
-      ],
-      "keyword_ai": "청소년 프로틴",
-      "grounded_by": null,
-      "search_term_volumes": {
-        "청소년 프로틴": 40,
-        "중학생 단백질 쉐이크": 30,
-        "청소년 단백질 섭취량": 20
-      },
-      "news_count": 1329,
-      "news_headlines": [
-        {
-          "title": "[나눔 트렌드] 한국해비타트·씨티재단, 취약 아동 가정 20세대 주거환경...",
-          "link": "https://www.ibabynews.com/news/articleView.html?idxno=158488",
-          "date": "Fri, 18 Dec 2026 12:54:00 +0900"
-        },
-        {
-          "title": "일동후디스, 어린이·청소년 건기식 '하이뮨 프로틴 밸런스 주니어' 출...",
-          "link": "https://n.news.naver.com/mnews/article/421/0005324005?sid=101",
-          "date": "Fri, 30 Apr 2021 14:35:00 +0900"
-        },
-        {
-          "title": "[산업소식] SKT, '행복 AI 챌린지'..장애청소년 110명 참여",
-          "link": "http://www.4th.kr/news/articleView.html?idxno=2119762",
-          "date": "Thu, 15 Oct 2026 10:00:00 +0900"
-        }
-      ],
-      "search_trend": {
-        "change_rate": 0.0,
-        "direction": "유지",
-        "weekly_avg": 0.0
-      },
-      "expert_gap": {
-        "total_blogs": 9487,
-        "expert_blogs": 207,
-        "gap_ratio": 45.6,
-        "label": "전문가 갭 큼"
-      },
-      "search_volume": 40,
-      "comp_idx": "높음",
-      "pharma_value_calc": 3.9,
-      "serp": null,
-      "position_mult": 1.0,
-      "opportunity_score": 2.5,
-      "opportunity_label": "수요 적음",
-      "news_recency": {},
-      "score": 2.1,
-      "consecutive_days": 1,
-      "previously_written": false,
-      "days_since_written": null,
-      "novelty": "새 영역(다시 제안)",
-      "suggested_days_2w": 5,
-      "in_deep_dive_roots": false,
-      "shopping_rank": null,
-      "novelty_mult": 0.85,
-      "is_new_topic": true,
-      "persistence_mult": 1.0,
-      "rank": 10
-    },
-    {
-      "keyword": "장기지속형 주사제",
-      "entity": "장기지속형 주사제",
-      "search_terms": [
-        "한달 비만주사",
-        "장기지속형 주사",
-        "펩트론 비만"
-      ],
-      "track": "시의형",
-      "source": "news",
-      "category": "질환·치료",
-      "pharma_value": 5,
-      "trend_key": "장기지속형 GLP-1",
-      "why_now": "펩트론(11%)·지투지바이오(15%)가 비만치료제 기술이전 기대로 급등했습니다. 두 회사 모두 주 1회 주사를 월 1회로 늘리는 장기지속형 제형 기술을 가졌습니다. 주사 횟수를 줄이는 경쟁이 다음 비만약 승부처로 떠올랐습니다.",
-      "pharmacist_angle": "약물전달 연구자로서 PLGA 미립구가 한 달 동안 약을 천천히 내보내는 원리를 설명합니다. 초기 과다 방출(burst)과 부작용이 생겼을 때 약을 빼낼 수 없다는 한계도 짚습니다.",
-      "title_idea": "한 달에 한 번 맞는 비만주사, 메스꺼울 때 '다음 주사 건너뛰기'가 안 됩니다",
-      "already_covered": false,
-      "covered_posts": [],
-      "source_headlines": [
-        "펩트론 11%·지투지바이오 15% 폭등랠리…비만치료제 시장에 무슨 일이...",
-        "비만치료제 기술이전 기대감에 바이오株 들썩…지투지바이오 15%·펩트론..."
-      ],
-      "keyword_ai": "한 달 맞는 비만주사",
-      "grounded_by": "entity",
-      "search_term_volumes": {
-        "한달 비만주사": 20,
-        "장기지속형 주사": 20,
-        "펩트론 비만": 20,
-        "한 달 맞는 비만주사": 20
-      },
-      "news_count": 11386,
-      "news_headlines": [
-        {
-          "title": "지투지바이오, 장기지속형 치매치료제 유럽 기술수출…최대 1326억",
-          "link": "https://n.news.naver.com/mnews/article/018/0006427027?sid=105",
-          "date": "Thu, 17 Dec 2026 14:33:00 +0900"
-        },
-        {
-          "title": "매일 먹던 HIV 치료제 주 1회로…MSD·길리어드 美 허가 도전",
-          "link": "https://n.news.naver.com/mnews/article/421/0009353991?sid=103",
-          "date": "Sat, 19 Dec 2026 07:00:00 +0900"
-        },
-        {
-          "title": "지투지바이오, 지엘파마와 '장기지속형 치매치료제' 유럽 기술수출",
-          "link": "https://n.news.naver.com/mnews/article/030/0003498122?sid=105",
-          "date": "Thu, 17 Dec 2026 15:09:00 +0900"
-        }
-      ],
-      "search_trend": {
-        "change_rate": 0.0,
-        "direction": "유지",
-        "weekly_avg": 0.0
-      },
-      "expert_gap": {
-        "total_blogs": 111479,
-        "expert_blogs": 4322,
-        "gap_ratio": 25.8,
-        "label": "전문가 부족"
-      },
-      "search_volume": 140,
-      "comp_idx": "낮음",
-      "pharma_value_calc": 5.5,
-      "serp": null,
-      "position_mult": 1.0,
-      "opportunity_score": 7.1,
-      "opportunity_label": "양호(경쟁 낮음)",
-      "news_recency": {
-        "newest_hours": 27.1,
-        "count_24h": 0,
-        "count_48h": 6
-      },
-      "score": 12.0,
-      "consecutive_days": 1,
-      "previously_written": false,
-      "days_since_written": null,
-      "novelty": "새 영역(다시 제안)",
-      "suggested_days_2w": 1,
-      "in_deep_dive_roots": false,
-      "shopping_rank": null,
-      "novelty_mult": 1.0,
-      "is_new_topic": true,
-      "timeliness_score": 12.0,
-      "rank": 1
-    },
-    {
-      "keyword": "다락손라십",
-      "entity": "다락손라십",
-      "search_terms": [
-        "다락손라십",
-        "췌장암 신약",
-        "RAS 억제제"
-      ],
-      "track": "시의형",
-      "source": "news",
-      "category": "질환·치료",
-      "pharma_value": 3,
-      "trend_key": "다락손라십",
-      "why_now": "사이언스가 올해의 과학 성과로 RAS 억제 신약 '다락손라십'을 꼽았습니다. 치료 선택지가 적은 췌장암에서 나온 결과라 환자 가족의 검색이 늘 수 있습니다.",
-      "pharmacist_angle": "'약을 붙일 수 없던 표적'이던 RAS를 어떻게 잡았는지 쉽게 풉니다. 국내 허가 전 단계에서 접근할 수 있는 길(임상시험, 치료목적 사용승인)도 기존 글과 연결합니다.",
-      "title_idea": "다락손라십, 췌장암 신약 뉴스 보고 병원에 바로 물어보시기 전에",
-      "already_covered": false,
-      "covered_posts": [],
-      "source_headlines": [
-        "“증명이 넘쳐나는 시대가 왔다”…인공지능이 활짝 연 ‘수학 2.0’ 혁..."
-      ],
-      "keyword_ai": "다락손라십",
-      "grounded_by": "search_term",
-      "search_term_volumes": {
-        "다락손라십": 4390,
-        "췌장암 신약": 1190,
-        "RAS 억제제": 20
-      },
-      "news_count": 276,
-      "news_headlines": [
-        {
-          "title": "생존 기간 늘린 췌장암 신약 '다락손라십'…희망 키웠지만 '월 5500만원'...",
-          "link": "https://n.news.naver.com/mnews/article/003/0014394236?sid=102",
-          "date": "Sun, 20 Dec 2026 00:00:00 +0900"
-        },
-        {
-          "title": "[기자수첩] 제2의 다락손라십 나올 때마다 환자가 거리로 나서야 하나",
-          "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045554",
-          "date": "Fri, 18 Dec 2026 06:16:00 +0900"
-        },
-        {
-          "title": "췌장암 생존율 ‘두 배’ 높인 신약 등장… 환자·가족 체감은 제자리",
-          "link": "https://n.news.naver.com/mnews/article/346/0000120382?sid=103",
-          "date": "Tue, 15 Dec 2026 09:01:00 +0900"
-        }
-      ],
-      "search_trend": {
-        "change_rate": 0.0,
-        "direction": "유지",
-        "weekly_avg": 0.0
-      },
-      "expert_gap": {
-        "total_blogs": 736,
-        "expert_blogs": 23,
-        "gap_ratio": 30.7,
-        "label": "전문가 갭 큼"
-      },
-      "search_volume": 4390,
-      "comp_idx": "중간",
-      "pharma_value_calc": 3.9,
-      "serp": null,
-      "position_mult": 1.0,
-      "opportunity_score": 7.1,
-      "opportunity_label": "보통",
-      "news_recency": {
-        "newest_hours": 2.4,
-        "count_24h": 3,
-        "count_48h": 3
-      },
-      "score": 9.6,
-      "consecutive_days": 1,
-      "previously_written": false,
-      "days_since_written": null,
-      "novelty": "새 영역",
-      "suggested_days_2w": 0,
-      "in_deep_dive_roots": false,
-      "shopping_rank": null,
-      "novelty_mult": 1.15,
-      "is_new_topic": true,
-      "timeliness_score": 9.6,
-      "rank": 2
-    },
-    {
-      "keyword": "림카토",
-      "entity": "림카토",
-      "search_terms": [
-        "림카토",
-        "CAR-T 치료",
-        "카티 치료 비용"
-      ],
-      "track": "시의형",
-      "source": "news",
-      "category": "약업계·정책",
-      "pharma_value": 3,
-      "trend_key": "CAR-T",
-      "why_now": "국산 CAR-T 림카토가 4월 3차 치료제로 허가받은 데 이어 더 앞선 치료 단계로 임상 3상을 진행합니다. 'K-바이오 CAR-T 치료 영역 확대' 기사로 환자·보호자 관심이 커졌습니다.",
-      "pharmacist_angle": "병원 약사가 보는 CAR-T 투여 전후 관리(사이토카인 방출 증후군, 신경독성, 투여 뒤 2주 병원 근처 대기)를 보호자 눈높이로 정리합니다.",
-      "title_idea": "림카토, 한 번 맞는 치료라도 맞은 뒤 2주는 병원 가까이 계셔야 합니다",
-      "already_covered": false,
-      "covered_posts": [],
-      "source_headlines": [
-        "더 많은 환자에게, 더 일찍…K-바이오, CAR-T 치료 영역 넓힌다"
-      ],
-      "keyword_ai": "림카토",
-      "grounded_by": "search_term",
-      "search_term_volumes": {
-        "림카토": 3560,
-        "CAR-T 치료": 1690,
-        "카티 치료 비용": 50
-      },
-      "news_count": 1843,
-      "news_headlines": [
-        {
-          "title": "큐로셀, 림카토 3년 생존율 공개…장기반응군 81.6% 생존",
-          "link": "https://n.news.naver.com/mnews/article/421/0009345763?sid=103",
-          "date": "Tue, 15 Dec 2026 11:46:00 +0900"
-        },
-        {
-          "title": "큐로셀 림카토, 완전관해 환자 10명 중 8명 3년 생존",
-          "link": "https://n.news.naver.com/mnews/article/277/0005856474?sid=105",
-          "date": "Tue, 15 Dec 2026 10:22:00 +0900"
-        },
-        {
-          "title": "큐로셀, ASH 2026서 CAR-T '림카토' 장기 추적 결과 공개",
-          "link": "https://daily.hankooki.com/news/articleView.html?idxno=1435538",
-          "date": "Tue, 15 Dec 2026 10:30:00 +0900"
-        }
-      ],
-      "search_trend": {
-        "change_rate": 0.0,
-        "direction": "유지",
-        "weekly_avg": 0.0
-      },
-      "expert_gap": {
-        "total_blogs": 2095,
-        "expert_blogs": 122,
-        "gap_ratio": 17.0,
-        "label": "전문가 부족"
-      },
-      "search_volume": 3560,
-      "comp_idx": "낮음",
-      "pharma_value_calc": 3.3,
-      "serp": null,
-      "position_mult": 1.0,
-      "opportunity_score": 7.0,
-      "opportunity_label": "💎황금(수요多·경쟁低)",
-      "news_recency": {
-        "newest_hours": 3.1,
-        "count_24h": 1,
-        "count_48h": 3
-      },
-      "score": 8.1,
-      "consecutive_days": 1,
-      "previously_written": false,
-      "days_since_written": null,
-      "novelty": "새 영역",
-      "suggested_days_2w": 0,
-      "in_deep_dive_roots": false,
-      "shopping_rank": null,
-      "novelty_mult": 1.15,
-      "is_new_topic": true,
-      "timeliness_score": 8.1,
-      "rank": 3
-    },
-    {
-      "keyword": "세트멜라노타이드",
-      "entity": "세트멜라노타이드",
-      "search_terms": [
-        "임시브리",
-        "세트멜라노타이드",
-        "유전성 비만"
-      ],
-      "track": "시의형",
-      "source": "news",
-      "category": "약업계·정책",
-      "pharma_value": 4,
-      "trend_key": "세트멜라노타이드",
-      "why_now": "아스트라제네카가 희귀비만 치료제 개발사 리듬파마슈티컬스를 최대 112억 달러에 인수합니다. LG화학이 리듬 제품 매출의 로열티를 받는다는 국내 연결고리도 있습니다.",
-      "pharmacist_angle": "MC4R 경로 결함 때문에 생기는 유전성 비만은 GLP-1과 작용 지점이 다릅니다. 그래서 '위고비가 안 듣는 비만'이 있다는 이야기로 풉니다. 피부가 검어지는 부작용 등 약 특성도 짚습니다.",
-      "title_idea": "세트멜라노타이드, 위고비로 안 빠지는 비만이 따로 있다는 뉴스의 뜻",
-      "already_covered": false,
-      "covered_posts": [],
-      "source_headlines": [
-        "“임상 1상 신약에 2조 베팅”…‘특허절벽’ 앞둔 빅파마의 쇼핑 경쟁...",
-        "기술 팔았더니 파트너가 팔렸다…290조 ‘신약 쇼핑’에 울고 웃는 K바이..."
-      ],
-      "keyword_ai": "세트멜라노타이드",
-      "grounded_by": null,
-      "search_term_volumes": {
-        "임시브리": 20,
-        "세트멜라노타이드": 20,
-        "유전성 비만": 20
-      },
-      "news_count": 195,
-      "news_headlines": [
-        {
-          "title": "AZ, 리듬파마 인수 초읽기…LG화학 희귀비만약 품나",
-          "link": "https://new.dailypharm.com/user/news/345733?REFERER=NP",
-          "date": "Tue, 15 Dec 2026 12:02:00 +0900"
-        },
-        {
-          "title": "AZ, 희귀 내분비계 질환‧비만 전문 제약사 인수",
-          "link": "https://www.yakup.com/news/index.html?mode=view&cat=16&nid=336671",
-          "date": "Wed, 16 Dec 2026 06:06:00 +0900"
-        },
-        {
-          "title": "릴리·노보와 다른 길…AZ, 희귀비만 시장에 승부수",
-          "link": "https://www.medipana.com/news/articleView.html?idxno=424011",
-          "date": "Mon, 14 Dec 2026 07:20:00 +0900"
-        }
-      ],
-      "search_trend": {
-        "change_rate": 0.0,
-        "direction": "유지",
-        "weekly_avg": 0.0
-      },
-      "expert_gap": {
-        "total_blogs": 223,
-        "expert_blogs": 6,
-        "gap_ratio": 31.9,
-        "label": "전문가 갭 큼"
-      },
-      "search_volume": 20,
-      "comp_idx": "중간",
-      "pharma_value_calc": 5.2,
-      "serp": null,
-      "position_mult": 1.0,
-      "opportunity_score": 3.4,
-      "opportunity_label": "수요 적음",
-      "news_recency": {
-        "newest_hours": 73.6,
-        "count_24h": 0,
-        "count_48h": 0
-      },
       "score": 6.4,
       "consecutive_days": 1,
       "previously_written": false,
       "days_since_written": null,
       "novelty": "새 영역(다시 제안)",
-      "suggested_days_2w": 2,
+      "suggested_days_2w": 1,
       "in_deep_dive_roots": false,
       "shopping_rank": null,
       "novelty_mult": 1.0,
       "is_new_topic": true,
-      "timeliness_score": 6.4,
+      "persistence_mult": 1.0,
+      "rank": 7
+    },
+    {
+      "keyword": "포베라",
+      "entity": "포베라",
+      "search_terms": [
+        "포베라",
+        "포베라 효능",
+        "포베라 성분"
+      ],
+      "track": "검색형",
+      "source": "shopping",
+      "category": "영양제·성분",
+      "pharma_value": 2,
+      "trend_key": "포베라",
+      "why_now": "'포베라povera'가 347위에서 115위로 급상승했고, 상위권 목록에도 '포베라'가 53위로 올라 있습니다. 정체 확인 필요: 브랜드 이름인지 원료 이름인지부터 확인해야 합니다.",
+      "pharmacist_angle": "주원료와 기능성 인정 여부(식약처 개별인정형인지)를 뒷면 표시로 풀어 주는 '성분표 읽기' 앵글로 쓸 수 있습니다.",
+      "title_idea": "포베라, 요즘 많이 찾는 이 영양제의 뒷면을 병원 약사가 읽어 봤습니다",
+      "already_covered": false,
+      "covered_posts": [],
+      "source_headlines": [
+        "쇼핑 인기검색어: 포베라povera (급상승: 지금 115위, 전에는 347위)"
+      ],
+      "keyword_ai": "포베라",
+      "grounded_by": "search_term",
+      "search_term_volumes": {
+        "포베라": 3750,
+        "포베라 효능": 20,
+        "포베라 성분": 20
+      },
+      "news_count": 379,
+      "news_headlines": [
+        {
+          "title": "포베라, 칼슘·마그네슘 함유 신제품 ‘베이비&amp;칼슘 마그네슘’ 출시",
+          "link": "https://www.ibabynews.com/news/articleView.html?idxno=158047",
+          "date": "Thu, 10 Dec 2026 11:52:00 +0900"
+        },
+        {
+          "title": "포베라주식회사-BLPA협회, 임신·출산·산후 회복 지원 위한 업무협약 체...",
+          "link": "https://n.news.naver.com/mnews/article/050/0000108104?sid=101",
+          "date": "Thu, 02 Jul 2026 16:08:00 +0900"
+        },
+        {
+          "title": "포베라, 아기 비타민 '베이비 비타민D아연' 리뉴얼···예약할인 프로...",
+          "link": "https://www.enetnews.co.kr/news/articleView.html?idxno=49629",
+          "date": "Mon, 04 May 2026 10:06:00 +0900"
+        }
+      ],
+      "search_trend": {
+        "change_rate": 140.0,
+        "direction": "급상승",
+        "weekly_avg": 70.0
+      },
+      "expert_gap": {
+        "total_blogs": 4135,
+        "expert_blogs": 69,
+        "gap_ratio": 59.1,
+        "label": "전문가 갭 큼"
+      },
+      "search_volume": 3750,
+      "comp_idx": "낮음",
+      "pharma_value_calc": 2.6,
+      "serp": {
+        "checked_at": "2026-12-20T20:17:25.919Z",
+        "status": 200,
+        "blog_top": [
+          {
+            "blog": "s0_0s_v",
+            "age_days": 2,
+            "title": "영양제 • 포베라 순수 비타민D 후기 아기 비타민D 영양제 재구매템 내돈내산 솔직 리뷰"
+          },
+          {
+            "blog": "dadchecknote",
+            "age_days": 14,
+            "title": "아이 영양제인데 맛까지 따졌대요, 포베라 칼슘·마그네슘 신제품이 먼저 본 기준"
+          },
+          {
+            "blog": "sohyundla",
+            "age_days": 21,
+            "title": "7개월 아기 변비 극복 프로젝트! 포베라 아기유산균 내돈내산 후기 (+이유식 먹태기, 유기농 배 퓨...."
+          },
+          {
+            "blog": "momtableday",
+            "age_days": 28,
+            "title": "9개월 아기 유산균, 이것저것 바꾸지 않고 포베라만 먹이는 이유"
+          },
+          {
+            "blog": "ekgls1214",
+            "age_days": 21,
+            "title": "신생아 유산균 추천 포베라 아기유산균 내돈내산 후기"
+          },
+          {
+            "blog": "tls1444",
+            "age_days": 21,
+            "title": "포베라 순수 비타민D 드롭 내돈내산 후기"
+          }
+        ],
+        "median_age_days": 21,
+        "fresh_30d": 5,
+        "my_rank": null,
+        "first_blog_y": 5410,
+        "shop_y": 934,
+        "ad_y": 1301,
+        "shop_above_blog": true
+      },
+      "position_mult": 0.92,
+      "opportunity_score": 4.3,
+      "opportunity_label": "💎황금(수요多·경쟁低)",
+      "news_recency": {},
+      "score": 4.9,
+      "consecutive_days": 1,
+      "previously_written": false,
+      "days_since_written": null,
+      "novelty": "새 영역",
+      "suggested_days_2w": 0,
+      "in_deep_dive_roots": false,
+      "shopping_rank": 53,
+      "novelty_mult": 1.15,
+      "is_new_topic": true,
+      "persistence_mult": 1.0,
+      "rank": 8
+    },
+    {
+      "keyword": "레타트루타이드",
+      "entity": "레타트루타이드",
+      "search_terms": [
+        "레타트루타이드",
+        "레타트루타이드 출시",
+        "삼중작용 비만약"
+      ],
+      "track": "시의형",
+      "source": "news",
+      "category": "질환·치료",
+      "pharma_value": 5,
+      "trend_key": "레타트루타이드",
+      "why_now": "2027년 주목할 과학계 이슈로 일라이릴리의 삼중작용 비만약 레타트루타이드가 꼽혔습니다. 마운자로·위고비 독자가 많은 이 블로그에서 '다음 약'에 대한 수요가 클 시점입니다.",
+      "pharmacist_angle": "GLP-1·GIP·글루카곤 세 수용체 작용을 마운자로(이중)와 비교합니다. 글루카곤 작용이 더해지면 심박수와 간 지방에서 무엇이 달라지는지를 처방 경험과 연결해 설명합니다.",
+      "title_idea": "레타트루타이드, 마운자로보다 수용체 하나 더 건드리면 무엇이 달라질까",
+      "already_covered": false,
+      "covered_posts": [],
+      "source_headlines": [
+        "이론물리학 AI부터 민간 핵융합 실증까지…2027년 주목할 과학계 이슈"
+      ],
+      "keyword_ai": "레타트루타이드",
+      "grounded_by": "search_term",
+      "search_term_volumes": {
+        "레타트루타이드": 7310,
+        "레타트루타이드 출시": 110,
+        "삼중작용 비만약": 20
+      },
+      "news_count": 1369,
+      "news_headlines": [
+        {
+          "title": "비만치료제, 더 강하게 빼거나, 가지 않은 길로[클릭, 글로벌 제약·바이...",
+          "link": "https://n.news.naver.com/mnews/article/018/0006428345?sid=101",
+          "date": "Sun, 20 Dec 2026 23:57:00 +0900"
+        },
+        {
+          "title": "노보 차세대 비만치료제 미 FDA 판매승인 얻어",
+          "link": "https://n.news.naver.com/mnews/article/001/0016506817?sid=101",
+          "date": "Fri, 18 Dec 2026 08:36:00 +0900"
+        },
+        {
+          "title": "위고비보다 더 잘 빠진다… '마운자로 대항마' 글렘웨이, FDA 승인",
+          "link": "https://n.news.naver.com/mnews/article/469/0000972284?sid=105",
+          "date": "Fri, 18 Dec 2026 14:50:00 +0900"
+        }
+      ],
+      "search_trend": {
+        "change_rate": 66.8,
+        "direction": "급상승",
+        "weekly_avg": 48.6
+      },
+      "expert_gap": {
+        "total_blogs": 4168,
+        "expert_blogs": 133,
+        "gap_ratio": 31.1,
+        "label": "전문가 갭 큼"
+      },
+      "search_volume": 7310,
+      "comp_idx": "낮음",
+      "pharma_value_calc": 6.5,
+      "serp": null,
+      "position_mult": 1.0,
+      "opportunity_score": 15.1,
+      "opportunity_label": "💎황금(수요多·경쟁低)",
+      "news_recency": {
+        "newest_hours": 5.4,
+        "count_24h": 4,
+        "count_48h": 8
+      },
+      "score": 20.8,
+      "consecutive_days": 1,
+      "previously_written": false,
+      "days_since_written": null,
+      "novelty": "새 영역(다시 제안)",
+      "suggested_days_2w": 4,
+      "in_deep_dive_roots": false,
+      "shopping_rank": null,
+      "novelty_mult": 0.85,
+      "is_new_topic": true,
+      "timeliness_score": 20.8,
+      "rank": 1
+    },
+    {
+      "keyword": "폐암 표적치료제",
+      "entity": "MET 엑손14 결손",
+      "search_terms": [
+        "MET 폐암",
+        "폐암 표적치료제",
+        "폐암 유전자 검사"
+      ],
+      "track": "시의형",
+      "source": "news",
+      "category": "약업계·정책",
+      "pharma_value": 4,
+      "trend_key": "MET 엑손14",
+      "why_now": "젠큐릭스의 MET 엑손스키핑 폐암 진단키트가 식약처 허가를 받았습니다. 비소세포폐암 환자 가족이 '유전자 검사로 쓸 약이 달라진다'는 점을 찾아볼 계기가 됩니다.",
+      "pharmacist_angle": "MET 표적약(테포티닙·카프마티닙)이 어떤 환자에게 쓰이는지, 동반진단 결과가 약 선택으로 이어지는 흐름을 병원 약사 시각으로 설명합니다.",
+      "title_idea": "MET 폐암, 유전자 검사 한 줄이 항암제를 먹는 약으로 바꾸기도 합니다",
+      "already_covered": false,
+      "covered_posts": [],
+      "source_headlines": [
+        "젠큐릭스, 'MET 엑손스키핑' 폐암진단 \"식약처 승인\""
+      ],
+      "keyword_ai": "MET 폐암",
+      "grounded_by": "search_term",
+      "search_term_volumes": {
+        "MET 폐암": 20,
+        "폐암 표적치료제": 380,
+        "폐암 유전자 검사": 40
+      },
+      "news_count": 38234,
+      "news_headlines": [
+        {
+          "title": "환자마다 성분 다른 맞춤형 암 백신… 英, 세계 최초로 개발·허가 지침...",
+          "link": "https://n.news.naver.com/mnews/article/023/0004016496?sid=105",
+          "date": "Mon, 21 Dec 2026 00:35:00 +0900"
+        },
+        {
+          "title": "“육아 근육통인 줄” 30대 여성, 알고 보니 폐암 4기… ‘이곳’ 아팠...",
+          "link": "https://n.news.naver.com/mnews/article/346/0000120633?sid=103",
+          "date": "Sat, 19 Dec 2026 21:01:00 +0900"
+        },
+        {
+          "title": "뇌종양 커지는데 임상 못해 미국행…월 300만원 폐암약으로 버티는 이유",
+          "link": "https://n.news.naver.com/mnews/article/008/0005455865?sid=101",
+          "date": "Wed, 16 Dec 2026 04:10:00 +0900"
+        }
+      ],
+      "search_trend": {
+        "change_rate": 6.6,
+        "direction": "유지",
+        "weekly_avg": 69.3
+      },
+      "expert_gap": {
+        "total_blogs": 69107,
+        "expert_blogs": 2620,
+        "gap_ratio": 26.4,
+        "label": "전문가 부족"
+      },
+      "search_volume": 380,
+      "comp_idx": "중간",
+      "pharma_value_calc": 4.4,
+      "serp": null,
+      "position_mult": 1.0,
+      "opportunity_score": 5.7,
+      "opportunity_label": "보통",
+      "news_recency": {
+        "newest_hours": 4.7,
+        "count_24h": 7,
+        "count_48h": 9
+      },
+      "score": 13.7,
+      "consecutive_days": 1,
+      "previously_written": false,
+      "days_since_written": null,
+      "novelty": "새 영역",
+      "suggested_days_2w": 0,
+      "in_deep_dive_roots": false,
+      "shopping_rank": null,
+      "novelty_mult": 1.15,
+      "is_new_topic": true,
+      "timeliness_score": 13.7,
+      "rank": 2
+    },
+    {
+      "keyword": "액상 전자담배",
+      "entity": "합성니코틴",
+      "search_terms": [
+        "합성니코틴",
+        "합성니코틴 규제",
+        "액상 전자담배"
+      ],
+      "track": "시의형",
+      "source": "news",
+      "category": "약업계·정책",
+      "pharma_value": 3,
+      "trend_key": "합성니코틴",
+      "why_now": "국회에서 합성니코틴 전자담배의 탈세가 16조 원에 이른다는 지적과 함께 규제 공백 논의가 나왔습니다. 정책 변화가 예고된 이슈입니다.",
+      "pharmacist_angle": "합성니코틴과 천연니코틴은 몸 안에서 같은 물질이라는 점을 설명합니다. 니코틴 패치·껌으로 바꿀 때 용량을 어떻게 맞추는지 금연보조제 관점에서 짚습니다.",
+      "title_idea": "합성니코틴, 연초 아니라 덜 해롭다는 말이 약리학적으로 틀린 이유",
+      "already_covered": false,
+      "covered_posts": [],
+      "source_headlines": [
+        "정진욱 민주당 의원 \"탈세금액만 16조… 전자담배 앞에서 국가 기능 정..."
+      ],
+      "keyword_ai": "합성니코틴",
+      "grounded_by": "search_term",
+      "search_term_volumes": {
+        "합성니코틴": 120,
+        "합성니코틴 규제": 20,
+        "액상 전자담배": 13200
+      },
+      "news_count": 29963,
+      "news_headlines": [
+        {
+          "title": "연초-전담 다 피는 흡연자일수록 “전자담배 덜 해롭다” 인식",
+          "link": "https://n.news.naver.com/mnews/article/020/0003771040?sid=102",
+          "date": "Sun, 20 Dec 2026 14:24:00 +0900"
+        },
+        {
+          "title": "젊은 흡연자·담배 중복 사용자, 전자담배 위해성 낮게 인식",
+          "link": "https://n.news.naver.com/mnews/article/022/0004184370?sid=103",
+          "date": "Sun, 20 Dec 2026 09:45:00 +0900"
+        },
+        {
+          "title": "일반·전자담배 중복 사용자, 위해성 더 낮게 인식",
+          "link": "https://n.news.naver.com/mnews/article/654/0000218029?sid=102",
+          "date": "Sun, 20 Dec 2026 09:59:00 +0900"
+        }
+      ],
+      "search_trend": {
+        "change_rate": -3.9,
+        "direction": "유지",
+        "weekly_avg": 83.5
+      },
+      "expert_gap": {
+        "total_blogs": 1139006,
+        "expert_blogs": 1599,
+        "gap_ratio": 711.9,
+        "label": "전문가 갭 큼"
+      },
+      "search_volume": 13200,
+      "comp_idx": "낮음",
+      "pharma_value_calc": 3.9,
+      "serp": null,
+      "position_mult": 1.0,
+      "opportunity_score": 9.6,
+      "opportunity_label": "💎황금(수요多·경쟁低)",
+      "news_recency": {
+        "newest_hours": 14.9,
+        "count_24h": 12,
+        "count_48h": 16
+      },
+      "score": 13.6,
+      "consecutive_days": 1,
+      "previously_written": false,
+      "days_since_written": null,
+      "novelty": "새 영역",
+      "suggested_days_2w": 0,
+      "in_deep_dive_roots": false,
+      "shopping_rank": null,
+      "novelty_mult": 1.15,
+      "is_new_topic": true,
+      "timeliness_score": 13.6,
+      "rank": 3
+    },
+    {
+      "keyword": "탈모 신약",
+      "entity": "JW0061",
+      "search_terms": [
+        "탈모 신약",
+        "탈모 신약 출시",
+        "JW0061"
+      ],
+      "track": "시의형",
+      "source": "news",
+      "category": "질환·치료",
+      "pharma_value": 4,
+      "trend_key": "탈모 신약",
+      "why_now": "JW중외제약 JW0061이 아직 안전성 확인 단계라는 보도, 외용 AR 길항제 발표, 모발 재생 테마주 기사가 한꺼번에 나왔습니다. '탈모 신약 언제 나오나'라는 질문이 늘어날 시점입니다.",
+      "pharmacist_angle": "임상 1상(안전성)과 2·3상(효능)을 읽는 법을 설명합니다. 기존 피나스테리드·미녹시딜과 작용점이 어떻게 다른지, 그리고 지금 쓰는 약을 기다리며 끊으면 안 되는 이유를 짚습니다.",
+      "title_idea": "탈모 신약 뉴스, 임상 1상이라는 말이 붙어 있으면 아직 몇 년 남았습니다",
+      "already_covered": false,
+      "covered_posts": [],
+      "source_headlines": [
+        "JW중외제약 'JW0061', 탈모 신약 기대감 속 효능 입증은 과제",
+        "중년 고민이 수조원 판 키운다…모발 재생 테마주 '함박웃음'"
+      ],
+      "keyword_ai": "탈모 신약",
+      "grounded_by": "search_term",
+      "search_term_volumes": {
+        "탈모 신약": 770,
+        "탈모 신약 출시": 60,
+        "JW0061": 20
+      },
+      "news_count": 15818,
+      "news_headlines": [
+        {
+          "title": "머리카락 늘었다는데 주가 33% 폭락…탈모 신약에 무슨 일? [오기자의 미...",
+          "link": "https://n.news.naver.com/mnews/article/015/0005366302?sid=101",
+          "date": "Wed, 16 Dec 2026 10:22:00 +0900"
+        },
+        {
+          "title": "모낭 줄기세포 깨우는 탈모 신약 PP405…모발 재성장이 노화 억제도 뜻...",
+          "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632662",
+          "date": "Sat, 19 Dec 2026 10:20:00 +0900"
+        },
+        {
+          "title": "JW신약, 모발 케어 글로벌 연구 결과 공개…탈모 관리 시장 공략",
+          "link": "https://n.news.naver.com/mnews/article/421/0009344155?sid=103",
+          "date": "Mon, 14 Dec 2026 15:53:00 +0900"
+        }
+      ],
+      "search_trend": {
+        "change_rate": -18.8,
+        "direction": "하락",
+        "weekly_avg": 61.7
+      },
+      "expert_gap": {
+        "total_blogs": 39547,
+        "expert_blogs": 1957,
+        "gap_ratio": 20.2,
+        "label": "전문가 부족"
+      },
+      "search_volume": 770,
+      "comp_idx": "낮음",
+      "pharma_value_calc": 4.4,
+      "serp": null,
+      "position_mult": 1.0,
+      "opportunity_score": 7.6,
+      "opportunity_label": "💎황금(수요多·경쟁低)",
+      "news_recency": {
+        "newest_hours": 43.0,
+        "count_24h": 0,
+        "count_48h": 1
+      },
+      "score": 9.7,
+      "consecutive_days": 1,
+      "previously_written": false,
+      "days_since_written": null,
+      "novelty": "새 영역(다시 제안)",
+      "suggested_days_2w": 1,
+      "in_deep_dive_roots": false,
+      "shopping_rank": null,
+      "novelty_mult": 1.0,
+      "is_new_topic": true,
+      "timeliness_score": 9.7,
       "rank": 4
     }
   ],
   "stats": {
-    "total_news_collected": 943,
+    "total_news_collected": 947,
     "my_posts_count": 405,
-    "ai_candidates": 14,
-    "new_topics": 14,
-    "existing_topics_new_issue": 0,
-    "search_topics": 10,
+    "ai_candidates": 12,
+    "new_topics": 11,
+    "existing_topics_new_issue": 1,
+    "search_topics": 8,
     "news_topics": 4,
-    "golden_topics": 1
+    "golden_topics": 5
   },
   "meta": {
     "model": "claude-cli:opus",
     "attempts": 1,
     "cost_usd": 0.0,
-    "duration_sec": 81,
+    "duration_sec": 83,
     "input_tokens": 2,
-    "output_tokens": 9078
+    "output_tokens": 9396
   },
   "shopping_movers": [
     {
@@ -1628,6 +1441,13 @@
       "kind": "새 진입",
       "from_rank": null,
       "gain": 323
+    },
+    {
+      "keyword": "뉴트리디데이",
+      "rank": 25,
+      "kind": "급상승",
+      "from_rank": 344,
+      "gain": 319
     },
     {
       "keyword": "콤비타마누카캔디",
@@ -1721,11 +1541,11 @@
       "gain": 278
     },
     {
-      "keyword": "뉴트리디데이",
-      "rank": 25,
+      "keyword": "더복력가격비교",
+      "rank": 126,
       "kind": "급상승",
-      "from_rank": 298,
-      "gain": 273
+      "from_rank": 394,
+      "gain": 268
     },
     {
       "keyword": "대마종자유bluevion",
@@ -1859,13 +1679,6 @@
       "kind": "최근 진입",
       "from_rank": 291,
       "gain": 201
-    },
-    {
-      "keyword": "더복력가격비교",
-      "rank": 126,
-      "kind": "급상승",
-      "from_rank": 323,
-      "gain": 197
     },
     {
       "keyword": "투비글로우",

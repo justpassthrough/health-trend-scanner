@@ -377,16 +377,17 @@
    "2026-09-28",
    "2026-10-29",
    "2026-11-19",
-   "2026-11-22"
+   "2026-11-22",
+   "2026-12-23"
   ],
-  "last_seen": "2026-11-22",
-  "keyword": "감마리놀렌산",
-  "search_volume": 8410,
+  "last_seen": "2026-12-23",
+  "keyword": "달맞이꽃종자유",
+  "search_volume": 12480,
   "source": "shopping",
-  "shopping_rank": 35,
+  "shopping_rank": 133,
   "shopping_move": "급상승",
   "pharma_value": 4,
-  "blog_position_y": 8137
+  "blog_position_y": 7930
  },
  "황기": {
   "first_seen": "2026-09-28",
@@ -1608,16 +1609,17 @@
  "저항성 전분": {
   "first_seen": "2026-10-27",
   "seen_days": [
-   "2026-10-27"
+   "2026-10-27",
+   "2026-12-23"
   ],
-  "last_seen": "2026-10-27",
+  "last_seen": "2026-12-23",
   "keyword": "저항성 전분",
-  "search_volume": 630,
+  "search_volume": 560,
   "source": "news",
   "shopping_rank": null,
   "shopping_move": null,
   "pharma_value": 3,
-  "blog_position_y": 1257
+  "blog_position_y": 5416
  },
  "아밀라아제": {
   "first_seen": "2026-10-27",
@@ -4154,9 +4156,10 @@
    "2026-12-11",
    "2026-12-14",
    "2026-12-17",
-   "2026-12-20"
+   "2026-12-20",
+   "2026-12-23"
   ],
-  "last_seen": "2026-12-20",
+  "last_seen": "2026-12-23",
   "keyword": "볼루필린",
   "search_volume": 20,
   "source": "news",
@@ -4961,5 +4964,33 @@
   "shopping_move": null,
   "pharma_value": 3,
   "blog_position_y": 8805
+ },
+ "유단백가수분해물": {
+  "first_seen": "2026-12-23",
+  "seen_days": [
+   "2026-12-23"
+  ],
+  "last_seen": "2026-12-23",
+  "keyword": "유단백추출물",
+  "search_volume": 80,
+  "source": "shopping",
+  "shopping_rank": null,
+  "shopping_move": null,
+  "pharma_value": 4,
+  "blog_position_y": null
+ },
+ "지리델피아": {
+  "first_seen": "2026-12-23",
+  "seen_days": [
+   "2026-12-23"
+  ],
+  "last_seen": "2026-12-23",
+  "keyword": "지리델피아",
+  "search_volume": 2290,
+  "source": "shopping",
+  "shopping_rank": 152,
+  "shopping_move": "최근 진입",
+  "pharma_value": 2,
+  "blog_position_y": 3795
  }
 }

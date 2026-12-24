@@ -269,16 +269,17 @@
    "2026-09-24",
    "2026-09-27",
    "2026-11-05",
-   "2026-11-23"
+   "2026-11-23",
+   "2026-12-24"
   ],
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-12-24",
   "keyword": "베타글루칸",
-  "search_volume": 8140,
+  "search_volume": 7860,
   "source": "shopping",
-  "shopping_rank": 288,
+  "shopping_rank": 153,
   "shopping_move": "급상승",
   "pharma_value": 4,
-  "blog_position_y": 8588
+  "blog_position_y": 6635
  },
  "DEM": {
   "first_seen": "2026-09-24",
@@ -1505,16 +1506,17 @@
    "2026-12-07",
    "2026-12-14",
    "2026-12-17",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-24"
   ],
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-24",
   "keyword": "호로파 효능",
-  "search_volume": 1840,
+  "search_volume": 1860,
   "source": "shopping",
   "shopping_rank": null,
   "shopping_move": null,
   "pharma_value": 4,
-  "blog_position_y": 5202
+  "blog_position_y": null
  },
  "비타민젤리": {
   "first_seen": "2026-10-26",
@@ -4948,5 +4950,33 @@
   "shopping_move": null,
   "pharma_value": 4,
   "blog_position_y": 10162
+ },
+ "비폴렌": {
+  "first_seen": "2026-12-24",
+  "seen_days": [
+   "2026-12-24"
+  ],
+  "last_seen": "2026-12-24",
+  "keyword": "비폴렌",
+  "search_volume": 680,
+  "source": "shopping",
+  "shopping_rank": 224,
+  "shopping_move": "새 진입",
+  "pharma_value": 4,
+  "blog_position_y": 5906
+ },
+ "셀나비틴": {
+  "first_seen": "2026-12-24",
+  "seen_days": [
+   "2026-12-24"
+  ],
+  "last_seen": "2026-12-24",
+  "keyword": "셀나비틴",
+  "search_volume": 880,
+  "source": "shopping",
+  "shopping_rank": 157,
+  "shopping_move": "새 진입",
+  "pharma_value": 2,
+  "blog_position_y": 2829
  }
 }

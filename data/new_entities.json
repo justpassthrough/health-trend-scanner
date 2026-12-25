@@ -2620,16 +2620,17 @@
    "2026-12-02",
    "2026-12-07",
    "2026-12-11",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-25"
   ],
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-25",
   "keyword": "레몬즙 효능",
-  "search_volume": 5660,
-  "source": "news",
+  "search_volume": 5700,
+  "source": "shopping",
   "shopping_rank": null,
   "shopping_move": null,
   "pharma_value": 3,
-  "blog_position_y": 8051
+  "blog_position_y": 9292
  },
  "케라넷": {
   "first_seen": "2026-11-16",
@@ -4963,5 +4964,33 @@
   "shopping_move": null,
   "pharma_value": 5,
   "blog_position_y": 1480
+ },
+ "우슬": {
+  "first_seen": "2026-12-25",
+  "seen_days": [
+   "2026-12-25"
+  ],
+  "last_seen": "2026-12-25",
+  "keyword": "우슬즙",
+  "search_volume": 1890,
+  "source": "shopping",
+  "shopping_rank": 156,
+  "shopping_move": null,
+  "pharma_value": 4,
+  "blog_position_y": 4889
+ },
+ "압타민C": {
+  "first_seen": "2026-12-25",
+  "seen_days": [
+   "2026-12-25"
+  ],
+  "last_seen": "2026-12-25",
+  "keyword": "압타민c",
+  "search_volume": 10760,
+  "source": "shopping",
+  "shopping_rank": 215,
+  "shopping_move": null,
+  "pharma_value": 2,
+  "blog_position_y": 7331
  }
 }

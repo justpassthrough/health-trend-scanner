@@ -1136,21 +1136,6 @@
   "pharma_value": 5,
   "blog_position_y": 5796
  },
- "나이아신": {
-  "first_seen": "2026-10-18",
-  "seen_days": [
-   "2026-10-18",
-   "2026-10-26"
-  ],
-  "last_seen": "2026-10-26",
-  "keyword": "비타민B3",
-  "search_volume": 13230,
-  "source": "shopping",
-  "shopping_rank": null,
-  "shopping_move": null,
-  "pharma_value": 5,
-  "blog_position_y": 8294
- },
  "록피드": {
   "first_seen": "2026-10-18",
   "seen_days": [
@@ -2958,16 +2943,17 @@
   "first_seen": "2026-11-22",
   "seen_days": [
    "2026-11-22",
-   "2026-11-25"
+   "2026-11-25",
+   "2026-12-26"
   ],
-  "last_seen": "2026-11-25",
+  "last_seen": "2026-12-26",
   "keyword": "혈당영양제",
-  "search_volume": 5620,
+  "search_volume": 6370,
   "source": "shopping",
-  "shopping_rank": 190,
+  "shopping_rank": 131,
   "shopping_move": "급상승",
   "pharma_value": 4,
-  "blog_position_y": 8702
+  "blog_position_y": 9959
  },
  "아나파랙틴": {
   "first_seen": "2026-11-22",
@@ -4043,15 +4029,16 @@
    "2026-12-14",
    "2026-12-17",
    "2026-12-20",
-   "2026-12-23"
+   "2026-12-23",
+   "2026-12-26"
   ],
-  "last_seen": "2026-12-23",
+  "last_seen": "2026-12-26",
   "keyword": "볼루필린",
   "search_volume": 20,
   "source": "news",
   "shopping_rank": null,
   "shopping_move": null,
-  "pharma_value": 5,
+  "pharma_value": 4,
   "blog_position_y": null
  },
  "콜린": {
@@ -4400,16 +4387,17 @@
   "first_seen": "2026-12-16",
   "seen_days": [
    "2026-12-16",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-26"
   ],
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-26",
   "keyword": "순무 김치",
-  "search_volume": 6150,
+  "search_volume": 5550,
   "source": "news",
   "shopping_rank": null,
   "shopping_move": null,
   "pharma_value": 2,
-  "blog_position_y": 8143
+  "blog_position_y": 7703
  },
  "키토산올리고당": {
   "first_seen": "2026-12-16",
@@ -4992,5 +4980,19 @@
   "shopping_move": null,
   "pharma_value": 2,
   "blog_position_y": 7331
+ },
+ "남성정력제": {
+  "first_seen": "2026-12-26",
+  "seen_days": [
+   "2026-12-26"
+  ],
+  "last_seen": "2026-12-26",
+  "keyword": "남성정력제",
+  "search_volume": 1980,
+  "source": "shopping",
+  "shopping_rank": 290,
+  "shopping_move": "새 진입",
+  "pharma_value": 5,
+  "blog_position_y": 6977
  }
 }

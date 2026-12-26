@@ -1490,34 +1490,6 @@
   "pharma_value": 3,
   "blog_position_y": 5416
  },
- "아밀라아제": {
-  "first_seen": "2026-10-27",
-  "seen_days": [
-   "2026-10-27"
-  ],
-  "last_seen": "2026-10-27",
-  "keyword": "탄수화물 분해효소",
-  "search_volume": 330,
-  "source": "shopping",
-  "shopping_rank": null,
-  "shopping_move": null,
-  "pharma_value": 5,
-  "blog_position_y": 7201
- },
- "활성비타민B": {
-  "first_seen": "2026-10-27",
-  "seen_days": [
-   "2026-10-27"
-  ],
-  "last_seen": "2026-10-27",
-  "keyword": "활성형 비타민B",
-  "search_volume": 740,
-  "source": "news",
-  "shopping_rank": null,
-  "shopping_move": null,
-  "pharma_value": 5,
-  "blog_position_y": 6657
- },
  "어린이 종합비타민": {
   "first_seen": "2026-10-28",
   "seen_days": [
@@ -2367,16 +2339,17 @@
    "2026-11-23",
    "2026-11-27",
    "2026-12-02",
-   "2026-12-14"
+   "2026-12-14",
+   "2026-12-27"
   ],
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-27",
   "keyword": "동전파스",
-  "search_volume": 12780,
+  "search_volume": 11920,
   "source": "news",
   "shopping_rank": null,
   "shopping_move": null,
   "pharma_value": 3,
-  "blog_position_y": 2846
+  "blog_position_y": 2028
  },
  "단단환": {
   "first_seen": "2026-11-13",
@@ -5053,5 +5026,33 @@
   "shopping_move": null,
   "pharma_value": 3,
   "blog_position_y": 7568
+ },
+ "1개99맥스추출물": {
+  "first_seen": "2026-12-27",
+  "seen_days": [
+   "2026-12-27"
+  ],
+  "last_seen": "2026-12-27",
+  "keyword": "1개99맥스추출물",
+  "search_volume": 20,
+  "source": "shopping",
+  "shopping_rank": 42,
+  "shopping_move": "최근 진입",
+  "pharma_value": 1,
+  "blog_position_y": null
+ },
+ "시린이 치약": {
+  "first_seen": "2026-12-27",
+  "seen_days": [
+   "2026-12-27"
+  ],
+  "last_seen": "2026-12-27",
+  "keyword": "시린이 치약",
+  "search_volume": 5810,
+  "source": "news",
+  "shopping_rank": null,
+  "shopping_move": null,
+  "pharma_value": 3,
+  "blog_position_y": 10672
  }
 }

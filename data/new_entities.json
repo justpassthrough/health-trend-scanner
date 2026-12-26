@@ -2496,16 +2496,17 @@
   "first_seen": "2026-11-14",
   "seen_days": [
    "2026-11-14",
-   "2026-12-16"
+   "2026-12-16",
+   "2026-12-26"
   ],
-  "last_seen": "2026-12-16",
-  "keyword": "자소엽",
-  "search_volume": 1420,
+  "last_seen": "2026-12-26",
+  "keyword": "차즈기추출물",
+  "search_volume": 1320,
   "source": "shopping",
-  "shopping_rank": null,
+  "shopping_rank": 135,
   "shopping_move": null,
-  "pharma_value": 4,
-  "blog_position_y": 7424
+  "pharma_value": 3,
+  "blog_position_y": 5448
  },
  "알로에": {
   "first_seen": "2026-11-14",
@@ -4432,16 +4433,17 @@
   "seen_days": [
    "2026-12-16",
    "2026-12-18",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-26"
   ],
-  "last_seen": "2026-12-21",
-  "keyword": "잠두콩",
-  "search_volume": 670,
+  "last_seen": "2026-12-26",
+  "keyword": "누에콩",
+  "search_volume": 310,
   "source": "news",
   "shopping_rank": null,
   "shopping_move": null,
   "pharma_value": 4,
-  "blog_position_y": 6895
+  "blog_position_y": 6336
  },
  "활신경제": {
   "first_seen": "2026-12-17",
@@ -4531,16 +4533,17 @@
  "황해쑥": {
   "first_seen": "2026-12-18",
   "seen_days": [
-   "2026-12-18"
+   "2026-12-18",
+   "2026-12-26"
   ],
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-26",
   "keyword": "황해쑥",
-  "search_volume": 1680,
+  "search_volume": 3860,
   "source": "shopping",
-  "shopping_rank": 118,
-  "shopping_move": "새 진입",
-  "pharma_value": 5,
-  "blog_position_y": 6014
+  "shopping_rank": 73,
+  "shopping_move": "급상승",
+  "pharma_value": 4,
+  "blog_position_y": 8359
  },
  "쇠비름": {
   "first_seen": "2026-12-18",
@@ -4994,5 +4997,61 @@
   "shopping_move": "새 진입",
   "pharma_value": 5,
   "blog_position_y": 6977
+ },
+ "멜라가닌": {
+  "first_seen": "2026-12-26",
+  "seen_days": [
+   "2026-12-26"
+  ],
+  "last_seen": "2026-12-26",
+  "keyword": "멜라가닌",
+  "search_volume": 720,
+  "source": "shopping",
+  "shopping_rank": 71,
+  "shopping_move": "최근 진입",
+  "pharma_value": 2,
+  "blog_position_y": null
+ },
+ "미노사이클린": {
+  "first_seen": "2026-12-26",
+  "seen_days": [
+   "2026-12-26"
+  ],
+  "last_seen": "2026-12-26",
+  "keyword": "미노씬 부작용",
+  "search_volume": 1410,
+  "source": "news",
+  "shopping_rank": null,
+  "shopping_move": null,
+  "pharma_value": 5,
+  "blog_position_y": 2800
+ },
+ "의약품 보관": {
+  "first_seen": "2026-12-26",
+  "seen_days": [
+   "2026-12-26"
+  ],
+  "last_seen": "2026-12-26",
+  "keyword": "인슐린 보관",
+  "search_volume": 170,
+  "source": "news",
+  "shopping_rank": null,
+  "shopping_move": null,
+  "pharma_value": 4,
+  "blog_position_y": 7499
+ },
+ "센텔라": {
+  "first_seen": "2026-12-26",
+  "seen_days": [
+   "2026-12-26"
+  ],
+  "last_seen": "2026-12-26",
+  "keyword": "흉터 연고",
+  "search_volume": 11000,
+  "source": "news",
+  "shopping_rank": null,
+  "shopping_move": null,
+  "pharma_value": 3,
+  "blog_position_y": 7568
  }
 }

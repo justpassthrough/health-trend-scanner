@@ -36,24 +36,6 @@
   "pharma_value": 2,
   "blog_position_y": 4509
  },
- "도라지": {
-  "first_seen": "2026-09-19",
-  "seen_days": [
-   "2026-09-19",
-   "2026-10-04",
-   "2026-10-15",
-   "2026-10-22",
-   "2026-10-28"
-  ],
-  "last_seen": "2026-10-28",
-  "keyword": "도라지 효능",
-  "search_volume": 9950,
-  "source": "shopping",
-  "shopping_rank": null,
-  "shopping_move": null,
-  "pharma_value": 3,
-  "blog_position_y": 5783
- },
  "테아닌": {
   "first_seen": "2026-09-19",
   "seen_days": [
@@ -1491,48 +1473,6 @@
   "shopping_move": null,
   "pharma_value": 3,
   "blog_position_y": 5416
- },
- "어린이 종합비타민": {
-  "first_seen": "2026-10-28",
-  "seen_days": [
-   "2026-10-28"
-  ],
-  "last_seen": "2026-10-28",
-  "keyword": "초등학생 영양제",
-  "search_volume": 2050,
-  "source": "shopping",
-  "shopping_rank": null,
-  "shopping_move": null,
-  "pharma_value": 3,
-  "blog_position_y": 8159
- },
- "보라지오일": {
-  "first_seen": "2026-10-28",
-  "seen_days": [
-   "2026-10-28"
-  ],
-  "last_seen": "2026-10-28",
-  "keyword": "보라지유",
-  "search_volume": 6830,
-  "source": "shopping",
-  "shopping_rank": 233,
-  "shopping_move": null,
-  "pharma_value": 4,
-  "blog_position_y": 6274
- },
- "비피더스균": {
-  "first_seen": "2026-10-28",
-  "seen_days": [
-   "2026-10-28"
-  ],
-  "last_seen": "2026-10-28",
-  "keyword": "비피더스균",
-  "search_volume": 7640,
-  "source": "shopping",
-  "shopping_rank": null,
-  "shopping_move": null,
-  "pharma_value": 3,
-  "blog_position_y": 7072
  },
  "지속형 비타민C": {
   "first_seen": "2026-10-29",
@@ -5088,5 +5028,19 @@
   "shopping_move": null,
   "pharma_value": 3,
   "blog_position_y": 6564
+ },
+ "덴톨스파우더": {
+  "first_seen": "2026-12-28",
+  "seen_days": [
+   "2026-12-28"
+  ],
+  "last_seen": "2026-12-28",
+  "keyword": "덴톨스",
+  "search_volume": 4970,
+  "source": "shopping",
+  "shopping_rank": 160,
+  "shopping_move": "급상승",
+  "pharma_value": 2,
+  "blog_position_y": 5528
  }
 }

@@ -107,21 +107,6 @@
   "pharma_value": 5,
   "blog_position_y": 3457
  },
- "나이아신아마이드": {
-  "first_seen": "2026-09-21",
-  "seen_days": [
-   "2026-09-21",
-   "2026-10-29"
-  ],
-  "last_seen": "2026-10-29",
-  "keyword": "나이아신아마이드 영양제",
-  "search_volume": 680,
-  "source": "shopping",
-  "shopping_rank": null,
-  "shopping_move": null,
-  "pharma_value": 4,
-  "blog_position_y": 7560
- },
  "맥문동": {
   "first_seen": "2026-09-21",
   "seen_days": [
@@ -3546,16 +3531,17 @@
   "seen_days": [
    "2026-12-04",
    "2026-12-12",
-   "2026-12-20"
+   "2026-12-20",
+   "2026-12-29"
   ],
-  "last_seen": "2026-12-20",
+  "last_seen": "2026-12-29",
   "keyword": "렉틴",
-  "search_volume": 390,
+  "search_volume": 360,
   "source": "news",
   "shopping_rank": null,
   "shopping_move": null,
   "pharma_value": 3,
-  "blog_position_y": 3750
+  "blog_position_y": 176
  },
  "미라클베리": {
   "first_seen": "2026-12-04",
@@ -4121,16 +4107,17 @@
   "first_seen": "2026-12-12",
   "seen_days": [
    "2026-12-12",
-   "2026-12-15"
+   "2026-12-15",
+   "2026-12-29"
   ],
-  "last_seen": "2026-12-15",
-  "keyword": "고양이 허피스 영양제",
-  "search_volume": 230,
+  "last_seen": "2026-12-29",
+  "keyword": "L-라이신",
+  "search_volume": 420,
   "source": "news",
   "shopping_rank": null,
   "shopping_move": null,
   "pharma_value": 4,
-  "blog_position_y": 7115
+  "blog_position_y": 6014
  },
  "잠두": {
   "first_seen": "2026-12-13",
@@ -5044,5 +5031,33 @@
   "shopping_move": "급상승",
   "pharma_value": 2,
   "blog_position_y": 5528
+ },
+ "비타민C 분말": {
+  "first_seen": "2026-12-29",
+  "seen_days": [
+   "2026-12-29"
+  ],
+  "last_seen": "2026-12-29",
+  "keyword": "비타민c 가루",
+  "search_volume": 3690,
+  "source": "shopping",
+  "shopping_rank": 146,
+  "shopping_move": null,
+  "pharma_value": 4,
+  "blog_position_y": 8567
+ },
+ "산결": {
+  "first_seen": "2026-12-29",
+  "seen_days": [
+   "2026-12-29"
+  ],
+  "last_seen": "2026-12-29",
+  "keyword": "산결",
+  "search_volume": 940,
+  "source": "shopping",
+  "shopping_rank": 225,
+  "shopping_move": "급상승",
+  "pharma_value": 1,
+  "blog_position_y": 4288
  }
 }

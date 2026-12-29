@@ -1494,34 +1494,6 @@
   "pharma_value": 3,
   "blog_position_y": 8175
  },
- "레티놀": {
-  "first_seen": "2026-10-30",
-  "seen_days": [
-   "2026-10-30"
-  ],
-  "last_seen": "2026-10-30",
-  "keyword": "먹는 레티놀",
-  "search_volume": 580,
-  "source": "news",
-  "shopping_rank": null,
-  "shopping_move": null,
-  "pharma_value": 5,
-  "blog_position_y": 6663
- },
- "락티움": {
-  "first_seen": "2026-10-30",
-  "seen_days": [
-   "2026-10-30"
-  ],
-  "last_seen": "2026-10-30",
-  "keyword": "락티움",
-  "search_volume": 2380,
-  "source": "shopping",
-  "shopping_rank": 185,
-  "shopping_move": "급상승",
-  "pharma_value": 4,
-  "blog_position_y": 5928
- },
  "스페르미딘": {
   "first_seen": "2026-10-30",
   "seen_days": [
@@ -2268,16 +2240,17 @@
    "2026-11-27",
    "2026-12-02",
    "2026-12-14",
-   "2026-12-27"
+   "2026-12-27",
+   "2026-12-30"
   ],
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-30",
   "keyword": "동전파스",
-  "search_volume": 11920,
+  "search_volume": 11750,
   "source": "news",
   "shopping_rank": null,
   "shopping_move": null,
   "pharma_value": 3,
-  "blog_position_y": 2028
+  "blog_position_y": 2217
  },
  "단단환": {
   "first_seen": "2026-11-13",
@@ -3004,16 +2977,17 @@
  "드시모네": {
   "first_seen": "2026-11-24",
   "seen_days": [
-   "2026-11-24"
+   "2026-11-24",
+   "2026-12-30"
   ],
-  "last_seen": "2026-11-24",
+  "last_seen": "2026-12-30",
   "keyword": "드시모네",
-  "search_volume": 40460,
+  "search_volume": 38870,
   "source": "shopping",
-  "shopping_rank": 283,
+  "shopping_rank": 138,
   "shopping_move": null,
   "pharma_value": 5,
-  "blog_position_y": 9840
+  "blog_position_y": 7775
  },
  "아스코르브산": {
   "first_seen": "2026-11-24",
@@ -3914,16 +3888,17 @@
  "임팩타민": {
   "first_seen": "2026-12-09",
   "seen_days": [
-   "2026-12-09"
+   "2026-12-09",
+   "2026-12-30"
   ],
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-30",
   "keyword": "임팩타민",
-  "search_volume": 16980,
+  "search_volume": 15540,
   "source": "shopping",
-  "shopping_rank": 171,
+  "shopping_rank": 261,
   "shopping_move": "급상승",
   "pharma_value": 4,
-  "blog_position_y": 7371
+  "blog_position_y": 7514
  },
  "볼루필린": {
   "first_seen": "2026-12-09",
@@ -4397,16 +4372,17 @@
   "seen_days": [
    "2026-12-17",
    "2026-12-22",
-   "2026-12-27"
+   "2026-12-27",
+   "2026-12-30"
   ],
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-30",
   "keyword": "히드로퀴논",
-  "search_volume": 1480,
+  "search_volume": 1440,
   "source": "news",
   "shopping_rank": null,
   "shopping_move": null,
-  "pharma_value": 5,
-  "blog_position_y": 1741
+  "pharma_value": 4,
+  "blog_position_y": 2301
  },
  "멜라드림": {
   "first_seen": "2026-12-18",
@@ -5009,16 +4985,17 @@
  "코코넛오일": {
   "first_seen": "2026-12-27",
   "seen_days": [
-   "2026-12-27"
+   "2026-12-27",
+   "2026-12-30"
   ],
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-30",
   "keyword": "코코넛오일",
-  "search_volume": 12590,
+  "search_volume": 11890,
   "source": "news",
   "shopping_rank": null,
   "shopping_move": null,
   "pharma_value": 3,
-  "blog_position_y": 6564
+  "blog_position_y": 7385
  },
  "덴톨스파우더": {
   "first_seen": "2026-12-28",
@@ -5089,5 +5066,19 @@
   "shopping_move": null,
   "pharma_value": 4,
   "blog_position_y": 9677
+ },
+ "베타활성체": {
+  "first_seen": "2026-12-30",
+  "seen_days": [
+   "2026-12-30"
+  ],
+  "last_seen": "2026-12-30",
+  "keyword": "베타활성체",
+  "search_volume": 1060,
+  "source": "shopping",
+  "shopping_rank": 206,
+  "shopping_move": "새 진입",
+  "pharma_value": 2,
+  "blog_position_y": 3146
  }
 }

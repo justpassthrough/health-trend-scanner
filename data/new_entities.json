@@ -1765,16 +1765,17 @@
    "2026-11-04",
    "2026-12-15",
    "2026-12-18",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-29"
   ],
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-29",
   "keyword": "천마",
-  "search_volume": 28300,
+  "search_volume": 42140,
   "source": "shopping",
   "shopping_rank": null,
   "shopping_move": null,
-  "pharma_value": 3,
-  "blog_position_y": 1836
+  "pharma_value": 4,
+  "blog_position_y": 9858
  },
  "니프젠": {
   "first_seen": "2026-11-05",
@@ -4698,16 +4699,17 @@
  "산삼배양근": {
   "first_seen": "2026-12-21",
   "seen_days": [
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-29"
   ],
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-29",
   "keyword": "산삼배양근",
-  "search_volume": 2240,
+  "search_volume": 2150,
   "source": "shopping",
   "shopping_rank": null,
   "shopping_move": null,
-  "pharma_value": 4,
-  "blog_position_y": 6289
+  "pharma_value": 3,
+  "blog_position_y": 5829
  },
  "포베라": {
   "first_seen": "2026-12-21",
@@ -5059,5 +5061,33 @@
   "shopping_move": "급상승",
   "pharma_value": 1,
   "blog_position_y": 4288
+ },
+ "요로탄": {
+  "first_seen": "2026-12-29",
+  "seen_days": [
+   "2026-12-29"
+  ],
+  "last_seen": "2026-12-29",
+  "keyword": "요로탄 효능",
+  "search_volume": 1950,
+  "source": "shopping",
+  "shopping_rank": 81,
+  "shopping_move": "새 진입",
+  "pharma_value": 2,
+  "blog_position_y": 2121
+ },
+ "잇몸 치약": {
+  "first_seen": "2026-12-29",
+  "seen_days": [
+   "2026-12-29"
+  ],
+  "last_seen": "2026-12-29",
+  "keyword": "잇몸 치약",
+  "search_volume": 7760,
+  "source": "news",
+  "shopping_rank": null,
+  "shopping_move": null,
+  "pharma_value": 4,
+  "blog_position_y": 9677
  }
 }

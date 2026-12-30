@@ -1223,21 +1223,6 @@
   "pharma_value": 2,
   "blog_position_y": 6525
  },
- "근육이완제": {
-  "first_seen": "2026-10-20",
-  "seen_days": [
-   "2026-10-20",
-   "2026-10-31"
-  ],
-  "last_seen": "2026-10-31",
-  "keyword": "근육이완제",
-  "search_volume": 13340,
-  "source": "news",
-  "shopping_rank": null,
-  "shopping_move": null,
-  "pharma_value": 4,
-  "blog_position_y": 7642
- },
  "칼슘": {
   "first_seen": "2026-10-20",
   "seen_days": [
@@ -1528,48 +1513,6 @@
   "pharma_value": 4,
   "blog_position_y": 7276
  },
- "판토오틴": {
-  "first_seen": "2026-10-31",
-  "seen_days": [
-   "2026-10-31"
-  ],
-  "last_seen": "2026-10-31",
-  "keyword": "판토오틴",
-  "search_volume": 420,
-  "source": "shopping",
-  "shopping_rank": null,
-  "shopping_move": null,
-  "pharma_value": 5,
-  "blog_position_y": 5828
- },
- "파이토케미컬": {
-  "first_seen": "2026-10-31",
-  "seen_days": [
-   "2026-10-31"
-  ],
-  "last_seen": "2026-10-31",
-  "keyword": "파이토케미컬",
-  "search_volume": 6440,
-  "source": "shopping",
-  "shopping_rank": 184,
-  "shopping_move": "급상승",
-  "pharma_value": 3,
-  "blog_position_y": 9487
- },
- "겨우살이": {
-  "first_seen": "2026-10-31",
-  "seen_days": [
-   "2026-10-31"
-  ],
-  "last_seen": "2026-10-31",
-  "keyword": "겨우살이 효능",
-  "search_volume": 3330,
-  "source": "shopping",
-  "shopping_rank": null,
-  "shopping_move": null,
-  "pharma_value": 5,
-  "blog_position_y": 1253
- },
  "환자용 균형영양식": {
   "first_seen": "2026-11-01",
   "seen_days": [
@@ -1672,16 +1615,17 @@
  "솔티스": {
   "first_seen": "2026-11-03",
   "seen_days": [
-   "2026-11-03"
+   "2026-11-03",
+   "2026-12-31"
   ],
-  "last_seen": "2026-11-03",
+  "last_seen": "2026-12-31",
   "keyword": "솔티스",
-  "search_volume": 17840,
+  "search_volume": 12630,
   "source": "shopping",
-  "shopping_rank": 188,
+  "shopping_rank": 128,
   "shopping_move": "급상승",
-  "pharma_value": 2,
-  "blog_position_y": 6322
+  "pharma_value": 1,
+  "blog_position_y": 8445
  },
  "기생충 클렌즈": {
   "first_seen": "2026-11-03",
@@ -2483,16 +2427,17 @@
    "2026-12-07",
    "2026-12-11",
    "2026-12-21",
-   "2026-12-25"
+   "2026-12-25",
+   "2026-12-31"
   ],
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-31",
   "keyword": "레몬즙 효능",
-  "search_volume": 5700,
-  "source": "shopping",
+  "search_volume": 5590,
+  "source": "news",
   "shopping_rank": null,
   "shopping_move": null,
-  "pharma_value": 3,
-  "blog_position_y": 9292
+  "pharma_value": 2,
+  "blog_position_y": 8419
  },
  "케라넷": {
   "first_seen": "2026-11-16",
@@ -4317,16 +4262,17 @@
    "2026-12-18",
    "2026-12-21",
    "2026-12-26",
-   "2026-12-28"
+   "2026-12-28",
+   "2026-12-31"
   ],
-  "last_seen": "2026-12-28",
+  "last_seen": "2026-12-31",
   "keyword": "누에콩",
-  "search_volume": 310,
+  "search_volume": 320,
   "source": "news",
   "shopping_rank": null,
   "shopping_move": null,
   "pharma_value": 5,
-  "blog_position_y": 6629
+  "blog_position_y": 6632
  },
  "활신경제": {
   "first_seen": "2026-12-17",

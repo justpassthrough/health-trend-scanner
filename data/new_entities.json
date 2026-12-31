@@ -816,16 +816,17 @@
    "2026-10-06",
    "2026-10-30",
    "2026-11-09",
-   "2026-12-17"
+   "2026-12-17",
+   "2026-12-31"
   ],
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-31",
   "keyword": "바이오가이아",
-  "search_volume": 17460,
+  "search_volume": 17360,
   "source": "shopping",
-  "shopping_rank": 165,
+  "shopping_rank": 139,
   "shopping_move": null,
   "pharma_value": 4,
-  "blog_position_y": 8721
+  "blog_position_y": 8566
  },
  "아젤라산": {
   "first_seen": "2026-10-06",
@@ -913,16 +914,17 @@
   "seen_days": [
    "2026-10-10",
    "2026-10-13",
-   "2026-11-19"
+   "2026-11-19",
+   "2026-12-31"
   ],
-  "last_seen": "2026-11-19",
+  "last_seen": "2026-12-31",
   "keyword": "레시틴",
-  "search_volume": 5180,
+  "search_volume": 4420,
   "source": "shopping",
-  "shopping_rank": 215,
-  "shopping_move": "급상승",
+  "shopping_rank": 235,
+  "shopping_move": "새 진입",
   "pharma_value": 5,
-  "blog_position_y": 7315
+  "blog_position_y": 8232
  },
  "마카": {
   "first_seen": "2026-10-11",
@@ -2841,16 +2843,17 @@
   "first_seen": "2026-11-23",
   "seen_days": [
    "2026-11-23",
-   "2026-11-28"
+   "2026-11-28",
+   "2026-12-31"
   ],
-  "last_seen": "2026-11-28",
+  "last_seen": "2026-12-31",
   "keyword": "사과즙",
-  "search_volume": 12680,
+  "search_volume": 9250,
   "source": "shopping",
-  "shopping_rank": 15,
+  "shopping_rank": 34,
   "shopping_move": "급상승",
-  "pharma_value": 4,
-  "blog_position_y": 8383
+  "pharma_value": 3,
+  "blog_position_y": 8529
  },
  "약인성 간손상": {
   "first_seen": "2026-11-23",
@@ -4991,16 +4994,17 @@
  "요로탄": {
   "first_seen": "2026-12-29",
   "seen_days": [
-   "2026-12-29"
+   "2026-12-29",
+   "2026-12-31"
   ],
-  "last_seen": "2026-12-29",
-  "keyword": "요로탄 효능",
-  "search_volume": 1950,
+  "last_seen": "2026-12-31",
+  "keyword": "요로탄",
+  "search_volume": 2970,
   "source": "shopping",
-  "shopping_rank": 81,
-  "shopping_move": "새 진입",
+  "shopping_rank": 292,
+  "shopping_move": "최근 진입",
   "pharma_value": 2,
-  "blog_position_y": 2121
+  "blog_position_y": 3488
  },
  "잇몸 치약": {
   "first_seen": "2026-12-29",
@@ -5043,5 +5047,47 @@
   "shopping_move": "새 진입",
   "pharma_value": 4,
   "blog_position_y": 7729
+ },
+ "아티초크추출물": {
+  "first_seen": "2026-12-31",
+  "seen_days": [
+   "2026-12-31"
+  ],
+  "last_seen": "2026-12-31",
+  "keyword": "아티초크",
+  "search_volume": 16570,
+  "source": "shopping",
+  "shopping_rank": 239,
+  "shopping_move": "새 진입",
+  "pharma_value": 4,
+  "blog_position_y": 8550
+ },
+ "양태반": {
+  "first_seen": "2026-12-31",
+  "seen_days": [
+   "2026-12-31"
+  ],
+  "last_seen": "2026-12-31",
+  "keyword": "양태반",
+  "search_volume": 2120,
+  "source": "shopping",
+  "shopping_rank": 182,
+  "shopping_move": "새 진입",
+  "pharma_value": 4,
+  "blog_position_y": 7873
+ },
+ "아이틱스": {
+  "first_seen": "2026-12-31",
+  "seen_days": [
+   "2026-12-31"
+  ],
+  "last_seen": "2026-12-31",
+  "keyword": "아이틱스",
+  "search_volume": 3900,
+  "source": "shopping",
+  "shopping_rank": 176,
+  "shopping_move": "최근 진입",
+  "pharma_value": 2,
+  "blog_position_y": 8170
  }
 }

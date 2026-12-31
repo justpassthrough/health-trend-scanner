@@ -672,16 +672,17 @@
    "2026-10-17",
    "2026-11-08",
    "2026-11-17",
-   "2026-11-26"
+   "2026-11-26",
+   "2027-01-01"
   ],
-  "last_seen": "2026-11-26",
+  "last_seen": "2027-01-01",
   "keyword": "오쏘몰 이뮨",
-  "search_volume": 28450,
+  "search_volume": 22830,
   "source": "shopping",
-  "shopping_rank": 99,
+  "shopping_rank": 117,
   "shopping_move": null,
   "pharma_value": 4,
-  "blog_position_y": null
+  "blog_position_y": 10758
  },
  "인삼": {
   "first_seen": "2026-10-04",
@@ -1514,48 +1515,6 @@
   "shopping_move": null,
   "pharma_value": 4,
   "blog_position_y": 7276
- },
- "환자용 균형영양식": {
-  "first_seen": "2026-11-01",
-  "seen_days": [
-   "2026-11-01"
-  ],
-  "last_seen": "2026-11-01",
-  "keyword": "뉴케어 당플랜",
-  "search_volume": 22280,
-  "source": "shopping",
-  "shopping_rank": 60,
-  "shopping_move": null,
-  "pharma_value": 4,
-  "blog_position_y": 7183
- },
- "건강기능식품 간손상": {
-  "first_seen": "2026-11-01",
-  "seen_days": [
-   "2026-11-01"
-  ],
-  "last_seen": "2026-11-01",
-  "keyword": "간에 안좋은 영양제",
-  "search_volume": 200,
-  "source": "news",
-  "shopping_rank": null,
-  "shopping_move": null,
-  "pharma_value": 5,
-  "blog_position_y": 2248
- },
- "세비감": {
-  "first_seen": "2026-11-01",
-  "seen_days": [
-   "2026-11-01"
-  ],
-  "last_seen": "2026-11-01",
-  "keyword": "세비감",
-  "search_volume": 500,
-  "source": "shopping",
-  "shopping_rank": 99,
-  "shopping_move": "새 진입",
-  "pharma_value": 1,
-  "blog_position_y": 2222
  },
  "자색양파": {
   "first_seen": "2026-11-02",
@@ -3458,9 +3417,10 @@
    "2026-12-04",
    "2026-12-12",
    "2026-12-20",
-   "2026-12-29"
+   "2026-12-29",
+   "2027-01-01"
   ],
-  "last_seen": "2026-12-29",
+  "last_seen": "2027-01-01",
   "keyword": "렉틴",
   "search_volume": 360,
   "source": "news",
@@ -3860,9 +3820,10 @@
    "2026-12-17",
    "2026-12-20",
    "2026-12-23",
-   "2026-12-26"
+   "2026-12-26",
+   "2027-01-01"
   ],
-  "last_seen": "2026-12-26",
+  "last_seen": "2027-01-01",
   "keyword": "볼루필린",
   "search_volume": 20,
   "source": "news",
@@ -5089,5 +5050,33 @@
   "shopping_move": "최근 진입",
   "pharma_value": 2,
   "blog_position_y": 8170
+ },
+ "AREDS2": {
+  "first_seen": "2027-01-01",
+  "seen_days": [
+   "2027-01-01"
+  ],
+  "last_seen": "2027-01-01",
+  "keyword": "황반변성 영양제",
+  "search_volume": 1700,
+  "source": "shopping",
+  "shopping_rank": null,
+  "shopping_move": null,
+  "pharma_value": 4,
+  "blog_position_y": 7128
+ },
+ "노즈픽션": {
+  "first_seen": "2027-01-01",
+  "seen_days": [
+   "2027-01-01"
+  ],
+  "last_seen": "2027-01-01",
+  "keyword": "노즈픽션",
+  "search_volume": 5490,
+  "source": "shopping",
+  "shopping_rank": 156,
+  "shopping_move": "최근 진입",
+  "pharma_value": 2,
+  "blog_position_y": 6313
  }
 }

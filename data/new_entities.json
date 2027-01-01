@@ -3980,16 +3980,17 @@
   "first_seen": "2026-12-12",
   "seen_days": [
    "2026-12-12",
-   "2026-12-15"
+   "2026-12-15",
+   "2027-01-01"
   ],
-  "last_seen": "2026-12-15",
+  "last_seen": "2027-01-01",
   "keyword": "보라지유",
-  "search_volume": 8720,
+  "search_volume": 7510,
   "source": "shopping",
-  "shopping_rank": 166,
+  "shopping_rank": 281,
   "shopping_move": "급상승",
   "pharma_value": 4,
-  "blog_position_y": 8041
+  "blog_position_y": 7403
  },
  "L-라이신": {
   "first_seen": "2026-12-12",
@@ -5078,5 +5079,47 @@
   "shopping_move": "최근 진입",
   "pharma_value": 2,
   "blog_position_y": 6313
+ },
+ "꽃송이버섯": {
+  "first_seen": "2027-01-01",
+  "seen_days": [
+   "2027-01-01"
+  ],
+  "last_seen": "2027-01-01",
+  "keyword": "꽃송이버섯",
+  "search_volume": 3990,
+  "source": "shopping",
+  "shopping_rank": null,
+  "shopping_move": null,
+  "pharma_value": 3,
+  "blog_position_y": 9137
+ },
+ "만성염증": {
+  "first_seen": "2027-01-01",
+  "seen_days": [
+   "2027-01-01"
+  ],
+  "last_seen": "2027-01-01",
+  "keyword": "염증 영양제",
+  "search_volume": 4540,
+  "source": "shopping",
+  "shopping_rank": 231,
+  "shopping_move": null,
+  "pharma_value": 4,
+  "blog_position_y": 7768
+ },
+ "혈액순환": {
+  "first_seen": "2027-01-01",
+  "seen_days": [
+   "2027-01-01"
+  ],
+  "last_seen": "2027-01-01",
+  "keyword": "혈액순환 영양제",
+  "search_volume": 11620,
+  "source": "shopping",
+  "shopping_rank": 135,
+  "shopping_move": null,
+  "pharma_value": 5,
+  "blog_position_y": 8079
  }
 }
